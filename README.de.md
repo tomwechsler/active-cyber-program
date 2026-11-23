@@ -140,7 +140,7 @@ Aktuelle Version: **ACP Framework Version 2.3**. Änderungen sind im [CHANGELOG.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
-Herausgeber: **Wechsler Information Solution**, Tom Wechsler, Hofackerstrasse 8, 4625 Oberbuchsiten, Schweiz. Für Organisationen in Deutschland, der Schweiz und Österreich. [Über den Autor](./docs/author.md)
+Herausgeber: **Wechsler Information Solution**, Tom Wechsler, Hofackerstrasse 8, 4625 Oberbuchsiten, Schweiz. Für Organisationen in Deutschland, der Schweiz und Österreich. [Über den Autor](./docs/author.de.md)
 
 ---
 

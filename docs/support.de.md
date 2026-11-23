@@ -31,4 +31,4 @@ Siehe [Governance](./governance.md#impartiality) (Englisch).
 
 Das erste Gespräch ist kostenlos und unverbindlich: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
-Tom Wechsler, Wechsler Information Solution, Oberbuchsiten, Schweiz. [Über den Autor](./author.md) (Englisch)
+Tom Wechsler, Wechsler Information Solution, Oberbuchsiten, Schweiz. [Über den Autor](./author.de.md)

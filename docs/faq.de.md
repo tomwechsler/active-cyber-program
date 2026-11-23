@@ -57,7 +57,7 @@ Sie bestätigt, dass Ihre Organisation zum Zeitpunkt des Assessments ein aktives
 
 ACP wird von Wechsler Information Solution, Oberbuchsiten (Schweiz), entwickelt und gepflegt. Die Assessments führt derzeit Tom Wechsler durch.
 
-Siehe [Autor](./author.md) und [Governance](./governance.md) (Englisch).
+Siehe [Über den Autor](./author.de.md) und [Governance](./governance.md) (Englisch).
 
 ## Dürfen wir ACP kostenlos nutzen?
 

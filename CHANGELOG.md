@@ -10,6 +10,10 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ### Added
 - Support page (English and German): what Wechsler Information Solution offers, that ACP can be used without support, which services count as consulting and what the 24-month cooling-off period means while all assessments are performed by one person. Linked from both READMEs, the FAQ (English and German) and the self-assessment guide (English and German)
+- German version of the author page (`docs/author.de.md`), linked from the German README, the German FAQ and the German support page
+
+### Changed
+- Author page restructured: short introduction, why ACP was created, focus areas, role in ACP including the separation of consulting and certification, certifications grouped by topic with the issuer of the framework and standards certifications, and contact
 
 ### Fixed
 - Control mapping, note for Switzerland: the Federal Office for Cybersecurity (BACS) has been responsible for the ICT minimum standard since March 2024; it was developed by the Federal Office for National Economic Supply (FONES). The 2023 edition is still current
