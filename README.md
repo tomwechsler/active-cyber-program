@@ -28,6 +28,17 @@ ACP assesses whether an organization operates an **active** cybersecurity progra
 
 ---
 
+## Start Here
+
+You do not need to read all documents to get started with ACP:
+
+1. Do the self-assessment in the free [web app](https://acp.videotrainer.ch/) (in German, 45–60 minutes) or with the [questionnaire as a PDF](./templates/acp-assessment-questionnaire.pdf).
+2. Plan the next steps with the [improvement plan](./templates/improvement-plan-template.md).
+
+More in the [3-minute quick start](./docs/quick-start.md) ([German](./docs/quick-start.de.md)).
+
+---
+
 ## What ACP Gives You
 
 **Management and CEOs**
@@ -49,7 +60,7 @@ ACP shows the implementation status of cybersecurity. It does not check every in
 
 ---
 
-## How to Get Started
+## What a Result Proves
 
 How much a result can prove depends on how it was created:
 
@@ -101,6 +112,7 @@ The ACP Certification is issued only by Wechsler Information Solution. It is not
 
 | Topic | Documents |
 | ----- | --------- |
+| Getting started | [Quick start](./docs/quick-start.md) ([German](./docs/quick-start.de.md)) · [Web app](https://acp.videotrainer.ch/) (in German) |
 | Overview | [Framework overview and methodology](./docs/overview.md) · [Principles](./framework/acp-principles.md) · [Control domains](./framework/control-domains.md) · [Maturity levels](./framework/maturity-levels.md) |
 | Assessment | [Checklist](./assessment/assessment-checklist.md) (authoritative list of controls) · [Questionnaire](./assessment/assessment-questionnaire.md) ([PDF](./templates/acp-assessment-questionnaire.pdf), German: [Markdown](./assessment/assessment-questionnaire.de.md), [PDF](./templates/acp-assessment-questionnaire-de.pdf)) · [Scoring model](./assessment/scoring-model.md) · [Evidence requirements](./assessment/evidence-requirements.md) |
 | Standards | [Control mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |
@@ -115,8 +127,9 @@ The ACP Certification is issued only by Wechsler Information Solution. It is not
 ```
 active-cyber-program/
 ├── README.md, README.de.md, VERSION, CHANGELOG.md, SECURITY.md, LICENSE
-├── docs/            overview, assessment process, self-assessment guide, certification,
-│                    trust label, trademark, governance, glossary, FAQ, support, author
+├── docs/            quick start, overview, assessment process, self-assessment guide,
+│                    certification, trust label, trademark, governance, glossary, FAQ,
+│                    support, author
 ├── framework/       principles, control domains, maturity levels, control mapping
 ├── assessment/      checklist, questionnaire, scoring model, evidence requirements
 ├── templates/       report, certificate, improvement plan, questionnaire PDFs

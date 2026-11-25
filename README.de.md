@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 83fbbb6526a4ee2d -->
+<!-- translation-of: README.md | source-sha256: bcdb9fa98d40843b -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -31,6 +31,17 @@ ACP beurteilt, ob eine Organisation ein **aktives** Cybersecurity-Programm betre
 
 ---
 
+## Hier starten
+
+Sie müssen nicht alle Dokumente lesen, um mit ACP zu beginnen:
+
+1. Machen Sie die Selbstbewertung in der kostenlosen [Web-App](https://acp.videotrainer.ch/) (45–60 Minuten) oder mit dem [Fragenkatalog als PDF](./templates/acp-assessment-questionnaire-de.pdf).
+2. Planen Sie die nächsten Schritte mit dem [Massnahmenplan](./templates/improvement-plan-template.de.md).
+
+Mehr dazu im [Schnellstart in 3 Minuten](./docs/quick-start.de.md).
+
+---
+
 ## Was ACP Ihnen bringt
 
 **Geschäftsleitungen und CEOs**
@@ -52,7 +63,7 @@ ACP zeigt den Umsetzungsstand der Cybersecurity. Es prüft nicht jede einzelne K
 
 ---
 
-## So starten Sie
+## Was ein Resultat belegt
 
 Wie viel ein Resultat belegt, hängt davon ab, wie es entstanden ist:
 
@@ -104,6 +115,7 @@ Die ACP-Zertifizierung stellt ausschliesslich Wechsler Information Solution aus.
 
 | Thema | Dokumente |
 | ----- | --------- |
+| Einstieg | [Schnellstart](./docs/quick-start.de.md) auf Deutsch ([Englisch](./docs/quick-start.md)) · [Web-App](https://acp.videotrainer.ch/) |
 | Überblick | [Framework-Übersicht und Methodik](./docs/overview.md) · [Prinzipien](./framework/acp-principles.md) · [Control-Domänen](./framework/control-domains.md) · [Reifegrade](./framework/maturity-levels.md) |
 | Assessment | [Checkliste](./assessment/assessment-checklist.md) (massgebende Liste der Controls) · [Fragenkatalog](./assessment/assessment-questionnaire.de.md) auf Deutsch ([PDF](./templates/acp-assessment-questionnaire-de.pdf), Englisch: [Markdown](./assessment/assessment-questionnaire.md), [PDF](./templates/acp-assessment-questionnaire.pdf)) · [Scoring-Modell](./assessment/scoring-model.md) · [Anforderungen an Nachweise](./assessment/evidence-requirements.md) |
 | Standards | [Control-Mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |
@@ -118,8 +130,9 @@ Die ACP-Zertifizierung stellt ausschliesslich Wechsler Information Solution aus.
 ```
 active-cyber-program/
 ├── README.md, README.de.md, VERSION, CHANGELOG.md, SECURITY.md, LICENSE
-├── docs/            Übersicht, Ablauf, Leitfaden zur Selbstbewertung, Zertifizierung,
-│                    Trust Label, Marke, Governance, Glossar, häufige Fragen, Unterstützung, Autor
+├── docs/            Schnellstart, Übersicht, Ablauf, Leitfaden zur Selbstbewertung,
+│                    Zertifizierung, Trust Label, Marke, Governance, Glossar, häufige Fragen,
+│                    Unterstützung, Autor
 ├── framework/       Prinzipien, Control-Domänen, Reifegrade, Control-Mapping
 ├── assessment/      Checkliste, Fragenkatalog, Scoring-Modell, Anforderungen an Nachweise
 ├── templates/       Bericht, Zertifikat, Massnahmenplan, Fragenkatalog als PDF
