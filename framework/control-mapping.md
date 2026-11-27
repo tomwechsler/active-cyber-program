@@ -5,7 +5,7 @@ This document maps the controls of the **Active Cyber Program (ACP)** to the fol
 | Reference          | Version                                                                 |
 | ------------------ | ----------------------------------------------------------------------- |
 | **NIS2**           | Directive (EU) 2022/2555, in particular Articles 20, 21 and 23          |
-| **ISO/IEC 27001**  | ISO/IEC 27001:2022, clauses 4–10 and Annex A                            |
+| **ISO/IEC 27001**  | ISO/IEC 27001:2022 including Amendment 1:2024, clauses 4–10 and Annex A |
 | **NIST CSF 2.0**   | NIST Cybersecurity Framework 2.0 (NIST CSWP 29, February 2024)          |
 | **NIST AI RMF**    | NIST AI Risk Management Framework 1.0 (NIST AI 100-1, January 2023)     |
 | **DORA**           | Regulation (EU) 2022/2554 (Digital Operational Resilience Act), see the DORA overview below |
@@ -28,6 +28,8 @@ The mapping helps organizations to:
 * NIS2 is implemented through national law in the EU member states. National requirements and implementing acts, such as Commission Implementing Regulation (EU) 2024/2690 for certain digital service providers, may contain additional or more detailed requirements.
 * DORA is not shown in the domain tables because its articles are broader than individual controls. The [DORA overview](#dora-overview) lists the ACP controls for each DORA article.
 * Control IDs refer to the ACP assessment checklist (`assessment/assessment-checklist.md`). Titles of the referenced requirements are listed in the reference index at the end of this document.
+* Amendment 1:2024 to ISO/IEC 27001:2022 adds climate change as a topic to clauses 4.1 and 4.2. The clause and control numbers used in this mapping remain unchanged.
+* NIST is revising the AI RMF 1.0 ([NIST AI RMF page](https://www.nist.gov/itl/ai-risk-management-framework)). As of November 2026, no new version has been published. Until then, ACP refers to version 1.0 and will review the mapping of Domain 11 once a new version is available.
 
 ## Notation
 

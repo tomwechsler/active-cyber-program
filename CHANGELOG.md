@@ -16,6 +16,7 @@ The purpose of this changelog is to provide transparency regarding updates to th
 ### Changed
 - Author page restructured: short introduction, why ACP was created, focus areas, role in ACP including the separation of consulting and certification, certifications grouped by topic with the issuer of the framework and standards certifications, and contact
 - README (English and German): new "Start Here" section at the top; the former section "How to Get Started" is now "What a Result Proves", with the same content
+- Control mapping: ISO/IEC 27001 is now stated as ISO/IEC 27001:2022 including Amendment 1:2024 (climate change in clauses 4.1 and 4.2; clause and control numbers unchanged). New note that NIST is revising the AI RMF 1.0; ACP refers to version 1.0 until a new version is published
 
 ### Removed
 - `docs/methodology.md` and `docs/certification-process.md`, which only referred to `docs/overview.md` and `docs/assessment-process.md`
