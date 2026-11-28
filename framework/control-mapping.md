@@ -56,7 +56,7 @@ The mapping helps organizations to:
 | ACP  | Control | NIS2 | ISO/IEC 27001:2022 | NIST CSF 2.0 |
 | ---- | ------- | ---- | ------------------ | ------------ |
 | 1.1 | A cybersecurity strategy is documented | Art. 20(1), Art. 21(2)(a) | Cl. 5.1, 5.2, 6.2 | GV.OC-01, GV.RM-01 |
-| 1.2 | Cybersecurity objectives are defined and aligned with business goals | Art. 20(1) | Cl. 6.2 | GV.OC-01, GV.RM-01 |
+| 1.2 | Cybersecurity objectives are defined and aligned with business goals | Art. 20(1) | Cl. 6.2 | GV.OC-01, GV.OC-04, GV.RM-01 |
 | 1.3 | Security responsibilities are assigned within the organization | Art. 20(1) | Cl. 5.3; A.5.2 | GV.RR-01, GV.RR-02 |
 | 1.4 | Security topics are discussed at management level | Art. 20(1) | Cl. 5.1, 9.3 | GV.RR-01, GV.OV-01 |
 | 1.5 | Security initiatives are planned and tracked | Art. 21(1) | Cl. 6.2, 8.1 | GV.RR-03, ID.RA-06 |
@@ -70,7 +70,7 @@ The mapping helps organizations to:
 | ---- | ------- | ---- | ------------------ | ------------ |
 | 2.1 | Cybersecurity risks are formally identified | Art. 21(2)(a) | Cl. 6.1.2, 8.2; A.5.8 | ID.RA-03, ID.RA-07 |
 | 2.2 | A risk register exists | Art. 21(2)(a) | Cl. 6.1.2, 8.2 | GV.RM-06 |
-| 2.3 | Risks are evaluated based on impact and likelihood | Art. 21(2)(a) | Cl. 6.1.2 | ID.RA-04, ID.RA-05 |
+| 2.3 | Risks are evaluated based on impact and likelihood | Art. 21(2)(a) | Cl. 6.1.2 | GV.RM-02, ID.RA-04, ID.RA-05 |
 | 2.4 | Risk mitigation measures are defined | Art. 21(1), Art. 21(2)(a) | Cl. 6.1.3, 8.3 | ID.RA-06 |
 | 2.5 | Risk reviews are conducted periodically | Art. 21(2)(a), Art. 21(2)(f) | Cl. 8.2 | GV.OV-02, ID.RA-05 |
 | 2.6 | Supply chain risks are assessed and security requirements are agreed with critical suppliers | Art. 21(2)(d), Art. 21(3) | A.5.19, A.5.20, A.5.21, A.5.22 | GV.SC-04, GV.SC-05, GV.SC-07 |
@@ -236,8 +236,8 @@ The number of referenced subcategories shows the breadth of the mapping, not the
 
 | Function | Category | ACP controls | Subcategories referenced | Not addressed by ACP (examples) |
 | -------- | -------- | ------------ | ------------------------ | ------------------------------- |
-| Govern | GV.OC Organizational Context | 1.1, 1.2 | 1 of 5 | Stakeholder needs, legal requirements (GV.OC-03) and dependencies are not assessed separately; notification obligations are covered in 9.6 |
-| Govern | GV.RM Risk Management Strategy | 1.1, 1.2, 2.2 | 2 of 7 | Risk appetite and risk tolerance (GV.RM-02) are not required |
+| Govern | GV.OC Organizational Context | 1.1, 1.2 | 2 of 5 | Stakeholder needs, legal requirements (GV.OC-03) and dependencies are not assessed separately; notification obligations are covered in 9.6 |
+| Govern | GV.RM Risk Management Strategy | 1.1, 1.2, 2.2, 2.3 | 3 of 7 | Integration into enterprise risk management (GV.RM-03) and strategic opportunities (GV.RM-07) are not assessed separately |
 | Govern | GV.RR Roles, Responsibilities, and Authorities | 1.3, 1.4, 1.5, 3.6, 11.1 | 4 of 4 | – |
 | Govern | GV.PO Policy | 3.1, 3.2, 11.3 | 2 of 2 | – |
 | Govern | GV.OV Oversight | 1.4, 1.6, 2.5, 10.6, 11.6 | 3 of 3 | – |
@@ -259,7 +259,7 @@ The number of referenced subcategories shows the breadth of the mapping, not the
 | Recover | RC.RP Incident Recovery Plan Execution | 8.4, 8.7 | 2 of 6 | Recovery after incidents is assessed through continuity and recovery plans (8.7), not in detail |
 | Recover | RC.CO Incident Recovery Communication | 8.8 | 1 of 2 | Public updates on recovery (RC.CO-04) are not required |
 
-In total, the mapping references **61 of 106** NIST CSF 2.0 subcategories in **21 of 22** categories.
+In total, the mapping references **63 of 106** NIST CSF 2.0 subcategories in **21 of 22** categories.
 
 ---
 
@@ -570,9 +570,12 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | --------- | ----- |
 | GV.OC-01 | The organizational mission is understood and informs cybersecurity risk management |
 | GV.OC-03 | Legal, regulatory, and contractual requirements regarding cybersecurity — including privacy and civil liberties obligations — are understood and managed |
+| GV.OC-04 | Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated |
 | GV.RM-01 | Risk management objectives are established and agreed to by organizational stakeholders |
 | GV.RM-02 | Risk appetite and risk tolerance statements are established, communicated, and maintained |
+| GV.RM-03 | Cybersecurity risk management activities and outcomes are included in enterprise risk management processes |
 | GV.RM-06 | A standardized method for calculating, documenting, categorizing, and prioritizing cybersecurity risks is established and communicated |
+| GV.RM-07 | Strategic opportunities (i.e., positive risks) are characterized and are included in organizational cybersecurity risk discussions |
 | GV.RR-01 | Organizational leadership is responsible and accountable for cybersecurity risk and fosters a culture that is risk-aware, ethical, and continually improving |
 | GV.RR-02 | Roles, responsibilities, and authorities related to cybersecurity risk management are established, communicated, understood, and enforced |
 | GV.RR-03 | Adequate resources are allocated commensurate with the cybersecurity risk strategy, roles, responsibilities, and policies |
