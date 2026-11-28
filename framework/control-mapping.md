@@ -55,7 +55,7 @@ The mapping helps organizations to:
 
 | ACP  | Control | NIS2 | ISO/IEC 27001:2022 | NIST CSF 2.0 |
 | ---- | ------- | ---- | ------------------ | ------------ |
-| 1.1 | A cybersecurity strategy is documented | Art. 20(1), Art. 21(2)(a) | Cl. 5.1, 5.2, 6.2 | GV.OC-01, GV.RM-01 |
+| 1.1 | A cybersecurity strategy is documented | Art. 20(1), Art. 21(2)(a) | Cl. 5.1, 5.2, 6.2; A.5.31 | GV.OC-01, GV.OC-03, GV.RM-01 |
 | 1.2 | Cybersecurity objectives are defined and aligned with business goals | Art. 20(1) | Cl. 6.2 | GV.OC-01, GV.OC-04, GV.RM-01 |
 | 1.3 | Security responsibilities are assigned within the organization | Art. 20(1) | Cl. 5.3; A.5.2 | GV.RR-01, GV.RR-02 |
 | 1.4 | Security topics are discussed at management level | Art. 20(1) | Cl. 5.1, 9.3 | GV.RR-01, GV.OV-01 |
@@ -73,7 +73,7 @@ The mapping helps organizations to:
 | 2.3 | Risks are evaluated based on impact and likelihood | Art. 21(2)(a) | Cl. 6.1.2 | GV.RM-02, ID.RA-04, ID.RA-05 |
 | 2.4 | Risk mitigation measures are defined | Art. 21(1), Art. 21(2)(a) | Cl. 6.1.3, 8.3 | ID.RA-06 |
 | 2.5 | Risk reviews are conducted periodically | Art. 21(2)(a), Art. 21(2)(f) | Cl. 8.2 | GV.OV-02, ID.RA-05 |
-| 2.6 | Supply chain risks are assessed and security requirements are agreed with critical suppliers | Art. 21(2)(d), Art. 21(3) | A.5.19, A.5.20, A.5.21, A.5.22 | GV.SC-04, GV.SC-05, GV.SC-07 |
+| 2.6 | Supply chain risks are assessed and security requirements are agreed with critical suppliers | Art. 21(2)(d), Art. 21(3) | A.5.19, A.5.20, A.5.21, A.5.22 | GV.SC-04, GV.SC-05, GV.SC-07, GV.SC-10 |
 
 For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 
@@ -87,7 +87,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 3.2 | Acceptable use policies are defined | Art. 21(2)(g) | A.5.10, A.6.7 | GV.PO-01 |
 | 3.3 | Backup policies are documented | Art. 21(2)(c) | A.8.13 | PR.DS-11 |
 | 3.4 | Patch management procedures exist | Art. 21(2)(e) | A.8.8 | PR.PS-02 |
-| 3.5 | Incident response procedures are defined | Art. 21(2)(b) | A.5.24 | ID.IM-04 |
+| 3.5 | Incident response procedures are defined | Art. 21(2)(b) | A.5.24, A.5.26, A.5.28 | GV.SC-08, ID.IM-04, RS.AN-07, RS.MI-01 |
 | 3.6 | Security responsibilities are agreed with employees, and security procedures are communicated to them | Art. 21(2)(g), Art. 21(2)(i) | Cl. 7.3, 7.4; A.6.1, A.6.2, A.6.3, A.6.6 | PR.AT-01, GV.RR-04 |
 | 3.7 | Payment approvals and changes to bank details are protected against fraud (four-eyes principle, verification through a known contact) | Art. 21(2)(g) | A.5.3, A.6.3 | PR.AA-05, PR.AT-01 |
 
@@ -97,7 +97,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 
 | ACP  | Control | NIS2 | ISO/IEC 27001:2022 | NIST CSF 2.0 |
 | ---- | ------- | ---- | ------------------ | ------------ |
-| 4.1 | User account management is controlled | Art. 21(2)(i) | A.5.16, A.5.17, A.5.18 | PR.AA-01 |
+| 4.1 | User account management is controlled | Art. 21(2)(i) | A.5.16, A.5.17, A.5.18 | PR.AA-01, PR.AA-02 |
 | 4.2 | Role-based access control is implemented | Art. 21(2)(i) | A.5.15, A.5.18, A.8.3 | PR.AA-05 |
 | 4.3 | Multi-factor authentication is used for remote access, cloud services and administrative accounts **[KO]** | Art. 21(2)(j) | A.5.17, A.8.5 | PR.AA-03 |
 | 4.4 | Privileged accounts are restricted and monitored **[KO]** | Art. 21(2)(i) | A.5.17, A.8.2, A.8.18 | PR.AA-05, DE.CM-03 |
@@ -110,7 +110,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 
 | ACP  | Control | NIS2 | ISO/IEC 27001:2022 | NIST CSF 2.0 |
 | ---- | ------- | ---- | ------------------ | ------------ |
-| 5.1 | An inventory of systems and servers exists | Art. 21(2)(i) | A.5.9 | ID.AM-01, ID.AM-02 |
+| 5.1 | An inventory of systems and servers exists | Art. 21(2)(i) | A.5.9 | ID.AM-01, ID.AM-02, ID.AM-04 |
 | 5.2 | Secure configuration standards are defined | Art. 21(2)(e) | A.8.9 | PR.PS-01 |
 | 5.3 | Systems are regularly patched and updated **[KO]** | Art. 21(2)(e) | A.8.8 | ID.RA-01, PR.PS-02 |
 | 5.4 | Administrative access to systems is restricted | Art. 21(2)(i) | A.8.2, A.8.18 | PR.AA-05, PR.IR-01 |
@@ -157,7 +157,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 8.4 | Backup procedures are implemented and tested **[KO]** | Art. 21(2)(c) | A.8.13 | PR.DS-11, RC.RP-03 |
 | 8.5 | Backup data is protected from unauthorized access and tampering **[KO]** | Art. 21(2)(c) | A.8.13 | PR.DS-11 |
 | 8.6 | Files exchanged or archived outside protected systems are encrypted using current algorithms (e.g., AES-256) | Art. 21(2)(h) | A.5.14, A.8.24 | PR.DS-01, PR.DS-02 |
-| 8.7 | Business continuity and disaster recovery plans are documented and tested | Art. 21(2)(c) | A.5.29, A.5.30, A.8.14 | ID.IM-04, PR.IR-03, RC.RP-01 |
+| 8.7 | Business continuity and disaster recovery plans are documented and tested | Art. 21(2)(c) | A.5.29, A.5.30, A.8.14 | ID.IM-04, PR.IR-03, RC.RP-01, RC.RP-05 |
 | 8.8 | Crisis management and emergency communication are defined | Art. 21(2)(c), Art. 21(2)(j) | A.5.24, A.5.29 | RS.CO-03, RC.CO-03 |
 
 ---
@@ -171,7 +171,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 9.3 | Security alerts are reviewed regularly | Art. 21(2)(b) | A.5.25, A.8.16 | DE.AE-02, DE.AE-06 |
 | 9.4 | Incident response procedures are documented and operational **[KO]** | Art. 21(2)(b) | A.5.24, A.5.26 | ID.IM-04, RS.MA-01 |
 | 9.5 | Security incidents are recorded and investigated | Art. 21(2)(b) | A.5.25, A.5.27, A.5.28 | RS.MA-02, RS.AN-03 |
-| 9.6 | Incident escalation and reporting paths, including regulatory reporting obligations, are defined | Art. 21(2)(b), Art. 23 | A.5.5, A.5.24, A.6.8 | RS.MA-04, RS.CO-02 |
+| 9.6 | Incident escalation and reporting paths, including regulatory reporting obligations, are defined | Art. 21(2)(b), Art. 23 | A.5.5, A.5.24, A.5.25, A.6.8 | DE.AE-08, RS.MA-04, RS.CO-02 |
 
 ---
 
@@ -236,30 +236,30 @@ The number of referenced subcategories shows the breadth of the mapping, not the
 
 | Function | Category | ACP controls | Subcategories referenced | Not addressed by ACP (examples) |
 | -------- | -------- | ------------ | ------------------------ | ------------------------------- |
-| Govern | GV.OC Organizational Context | 1.1, 1.2 | 2 of 5 | Stakeholder needs, legal requirements (GV.OC-03) and dependencies are not assessed separately; notification obligations are covered in 9.6 |
+| Govern | GV.OC Organizational Context | 1.1, 1.2 | 3 of 5 | Stakeholder needs (GV.OC-02) and dependencies (GV.OC-05) are not assessed separately |
 | Govern | GV.RM Risk Management Strategy | 1.1, 1.2, 2.2, 2.3 | 3 of 7 | Integration into enterprise risk management (GV.RM-03) and strategic opportunities (GV.RM-07) are not assessed separately |
 | Govern | GV.RR Roles, Responsibilities, and Authorities | 1.3, 1.4, 1.5, 3.6, 11.1 | 4 of 4 | – |
 | Govern | GV.PO Policy | 3.1, 3.2, 11.3 | 2 of 2 | – |
 | Govern | GV.OV Oversight | 1.4, 1.6, 2.5, 10.6, 11.6 | 3 of 3 | – |
-| Govern | GV.SC Cybersecurity Supply Chain Risk Management | 2.6, 11.8 | 3 of 10 | No complete supply chain risk management program (GV.SC-01); supplier security is assessed at a basic level in 2.6 |
-| Identify | ID.AM Asset Management | 5.1, 5.7, 8.1, 11.1 | 4 of 7 | Network data flows (ID.AM-03) and asset life cycle management (ID.AM-08) are not required |
+| Govern | GV.SC Cybersecurity Supply Chain Risk Management | 2.6, 3.5, 11.8 | 5 of 10 | No complete supply chain risk management program (GV.SC-01); supplier security is assessed at a basic level in 2.6 |
+| Identify | ID.AM Asset Management | 5.1, 5.7, 8.1, 11.1 | 5 of 7 | Network data flows (ID.AM-03) and asset life cycle management (ID.AM-08) are not required |
 | Identify | ID.RA Risk Assessment | 1.5, 2.1, 2.3, 2.4, 2.5, 5.3, 5.5, 5.7, 10.3, 11.2 | 7 of 10 | Threat intelligence (ID.RA-02) is not required |
 | Identify | ID.IM Improvement | 3.5, 8.7, 9.4, 10.1, 10.2, 10.3, 10.4, 11.6 | 4 of 4 | – |
-| Protect | PR.AA Identity Management, Authentication, and Access Control | 3.7, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.4, 7.3, 7.6, 11.3, 11.7 | 3 of 6 | Identity proofing (PR.AA-02) and physical access (PR.AA-06) are not covered |
+| Protect | PR.AA Identity Management, Authentication, and Access Control | 3.7, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.4, 7.3, 7.6, 11.3, 11.7 | 4 of 6 | Physical access (PR.AA-06) is not covered |
 | Protect | PR.AT Awareness and Training | 3.6, 3.7, 10.5 | 2 of 2 | – |
 | Protect | PR.DS Data Security | 3.3, 6.3, 6.6, 7.7, 8.2, 8.3, 8.4, 8.5, 8.6 | 3 of 4 | Protection of data in use (PR.DS-10) is not covered |
 | Protect | PR.PS Platform Security | 3.4, 5.2, 5.3, 5.5, 5.6, 6.2, 6.4, 6.5, 6.6, 9.1 | 6 of 6 | Hardware life cycle (PR.PS-03) is addressed through secure disposal (6.6), not in full |
 | Protect | PR.IR Technology Infrastructure Resilience | 5.4, 5.7, 7.1, 7.2, 7.3, 7.5, 7.6, 8.7 | 2 of 4 | Capacity management (PR.IR-04) is not covered |
 | Detect | DE.CM Continuous Monitoring | 4.4, 6.1, 7.4, 7.7, 9.2, 11.4 | 3 of 5 | Monitoring of the physical environment (DE.CM-02) and of external service providers (DE.CM-06) is not explicitly required |
-| Detect | DE.AE Adverse Event Analysis | 9.2, 9.3 | 3 of 6 | Integration of threat intelligence into the analysis (DE.AE-07) is not required |
+| Detect | DE.AE Adverse Event Analysis | 9.2, 9.3, 9.6 | 4 of 6 | Integration of threat intelligence into the analysis (DE.AE-07) is not required |
 | Respond | RS.MA Incident Management | 9.4, 9.5, 9.6 | 3 of 5 | Categorization and prioritization of incidents (RS.MA-03) and criteria for initiating recovery (RS.MA-05) are not assessed separately |
-| Respond | RS.AN Incident Analysis | 9.5, 11.5 | 1 of 4 | Detailed investigation and forensic requirements are not assessed separately |
+| Respond | RS.AN Incident Analysis | 3.5, 9.5, 11.5 | 2 of 4 | Detailed investigation and forensic requirements are not assessed separately; 3.5 only asks whether evidence is preserved |
 | Respond | RS.CO Incident Response Reporting and Communication | 8.8, 9.6 | 2 of 2 | – |
-| Respond | RS.MI Incident Mitigation | – | 0 of 2 | Containment and eradication (RS.MI-01, RS.MI-02) are part of the incident response procedure (9.4) but not assessed separately |
-| Recover | RC.RP Incident Recovery Plan Execution | 8.4, 8.7 | 2 of 6 | Recovery after incidents is assessed through continuity and recovery plans (8.7), not in detail |
+| Respond | RS.MI Incident Mitigation | 3.5 | 1 of 2 | Eradication (RS.MI-02) is not assessed separately |
+| Recover | RC.RP Incident Recovery Plan Execution | 8.4, 8.7 | 3 of 6 | Recovery after incidents is assessed through continuity and recovery plans (8.7), not in detail |
 | Recover | RC.CO Incident Recovery Communication | 8.8 | 1 of 2 | Public updates on recovery (RC.CO-04) are not required |
 
-In total, the mapping references **63 of 106** NIST CSF 2.0 subcategories in **21 of 22** categories.
+In total, the mapping references **72 of 106** NIST CSF 2.0 subcategories in **22 of 22** categories.
 
 ---
 
@@ -415,7 +415,7 @@ Organizations that must comply with NIS2 or seek ISO/IEC 27001 certification sho
 | Detailed secure development requirements (e.g., application security requirements, secure coding, security testing, outsourced development) | Art. 21(2)(e) | A.8.26 – A.8.31 | PR.PS-06 |
 | Disciplinary process for security violations | – | A.6.4 | – |
 | Physical and environmental security (except security of devices off-premises and secure disposal, see 6.6) | – | A.7.1 – A.7.8, A.7.10 – A.7.13 | DE.CM-02 |
-| Legal, regulatory and contractual requirements, privacy | – | A.5.31 – A.5.34 | GV.OC-03 |
+| Compliance with legal, regulatory and contractual requirements, privacy (ACP only asks whether the applicable requirements are known, see 1.1) | – | A.5.32 – A.5.34 | – |
 | Threat intelligence | – | A.5.7 | ID.RA-02 |
 | Management system scope and documented information | – | Cl. 4.3, 7.5 | – |
 | Further Annex A controls that are not referenced in the domain tables: management responsibilities, contact with special interest groups, documented operating procedures, access to source code, capacity management, data masking, data leakage prevention, installation of software on operational systems, test information, protection of information systems during audit testing | – | A.5.4, A.5.6, A.5.37, A.8.4, A.8.6, A.8.11, A.8.12, A.8.19, A.8.33, A.8.34 | PR.IR-04 |
@@ -520,7 +520,8 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | A.5.28 | Collection of evidence |
 | A.5.29 | Information security during disruption |
 | A.5.30 | ICT readiness for business continuity |
-| A.5.31 – A.5.34 | Legal, statutory, regulatory and contractual requirements; intellectual property rights; protection of records; privacy and protection of PII |
+| A.5.31 | Legal, statutory, regulatory and contractual requirements |
+| A.5.32 – A.5.34 | Intellectual property rights; protection of records; privacy and protection of PII |
 | A.5.35 | Independent review of information security |
 | A.5.36 | Compliance with policies, rules and standards for information security |
 | A.5.37 | Documented operating procedures |
@@ -569,8 +570,10 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | Reference | Title |
 | --------- | ----- |
 | GV.OC-01 | The organizational mission is understood and informs cybersecurity risk management |
+| GV.OC-02 | Internal and external stakeholders are understood, and their needs and expectations regarding cybersecurity risk management are understood and considered |
 | GV.OC-03 | Legal, regulatory, and contractual requirements regarding cybersecurity — including privacy and civil liberties obligations — are understood and managed |
 | GV.OC-04 | Critical objectives, capabilities, and services that external stakeholders depend on or expect from the organization are understood and communicated |
+| GV.OC-05 | Outcomes, capabilities, and services that the organization depends on are understood and communicated |
 | GV.RM-01 | Risk management objectives are established and agreed to by organizational stakeholders |
 | GV.RM-02 | Risk appetite and risk tolerance statements are established, communicated, and maintained |
 | GV.RM-03 | Cybersecurity risk management activities and outcomes are included in enterprise risk management processes |
@@ -589,9 +592,12 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | GV.SC-04 | Suppliers are known and prioritized by criticality |
 | GV.SC-05 | Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties |
 | GV.SC-07 | The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship |
+| GV.SC-08 | Relevant suppliers and other third parties are included in incident planning, response, and recovery activities |
+| GV.SC-10 | Cybersecurity supply chain risk management plans include provisions for activities that occur after the conclusion of a partnership or service agreement |
 | ID.AM-01 | Inventories of hardware managed by the organization are maintained |
 | ID.AM-02 | Inventories of software, services, and systems managed by the organization are maintained |
 | ID.AM-03 | Representations of the organization’s authorized network communication and internal and external network data flows are maintained |
+| ID.AM-04 | Inventories of services provided by suppliers are maintained |
 | ID.AM-05 | Assets are prioritized based on classification, criticality, resources, and impact on the mission |
 | ID.AM-07 | Inventories of data and corresponding metadata for designated data types are maintained |
 | ID.AM-08 | Systems, hardware, software, services, and data are managed throughout their life cycles |
@@ -636,18 +642,21 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | DE.AE-03 | Information is correlated from multiple sources |
 | DE.AE-06 | Information on adverse events is provided to authorized staff and tools |
 | DE.AE-07 | Cyber threat intelligence and other contextual information are integrated into the analysis |
+| DE.AE-08 | Incidents are declared when adverse events meet the defined incident criteria |
 | RS.MA-01 | The incident response plan is executed in coordination with relevant third parties once an incident is declared |
 | RS.MA-02 | Incident reports are triaged and validated |
 | RS.MA-03 | Incidents are categorized and prioritized |
 | RS.MA-04 | Incidents are escalated or elevated as needed |
 | RS.MA-05 | The criteria for initiating incident recovery are applied |
 | RS.AN-03 | Analysis is performed to establish what has taken place during an incident and the root cause of the incident |
+| RS.AN-07 | Incident data and metadata are collected, and their integrity and provenance are preserved |
 | RS.CO-02 | Internal and external stakeholders are notified of incidents |
 | RS.CO-03 | Information is shared with designated internal and external stakeholders |
 | RS.MI-01 | Incidents are contained |
 | RS.MI-02 | Incidents are eradicated |
 | RC.RP-01 | The recovery portion of the incident response plan is executed once initiated from the incident response process |
 | RC.RP-03 | The integrity of backups and other restoration assets is verified before using them for restoration |
+| RC.RP-05 | The integrity of restored assets is verified, systems and services are restored, and normal operating status is confirmed |
 | RC.CO-03 | Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders |
 | RC.CO-04 | Public updates on incident recovery are shared using approved methods and messaging |
 
