@@ -27,9 +27,9 @@ The framework is designed to support organizations in building **sustainable and
 
 ## ACP Principles
 
-The ACP principles define the fundamental philosophy behind the framework. Cybersecurity must be:
+The ACP principles define the fundamental philosophy behind the framework. Cybersecurity starts with management, not with the IT team or the IT service provider: tasks can be delegated, accountability cannot. Cybersecurity must be:
 
-* business-driven
+* led by management
 * risk-based
 * actively managed
 * continuously improved
@@ -39,6 +39,8 @@ See `framework/acp-principles.md`.
 ## Control Domains and Controls
 
 The framework defines **eleven control domains** covering governance, operational processes, and technical protection mechanisms. Each domain contains concrete controls, for example "Multi-factor authentication is used for remote access, cloud services and administrative accounts".
+
+![The eleven ACP control domains in six groups; Domains 1, 4, 8, 9 and 11 are critical](../assets/acp-framework-diagram.svg)
 
 See `framework/control-domains.md`. The authoritative list of controls is `assessment/assessment-checklist.md`.
 
@@ -76,7 +78,7 @@ ACP evaluates cybersecurity programs using a combination of:
 * evidence-based validation
 * maturity assessment
 
-This approach ensures that cybersecurity is assessed **holistically across the organization**.
+The aim is to assess cybersecurity **across the whole organization**, not only its technology.
 
 ## Evidence-Based Validation
 
@@ -91,7 +93,7 @@ A control without evidence is scored 0. See `assessment/evidence-requirements.md
 
 ## Scoring and Evaluation
 
-Each control receives one score from 0 (not implemented) to 3 (actively managed). Domain scores and the overall score are averages of the control scores. Certification additionally requires minimum scores for critical domains and that no knock-out control is scored 0.
+Each control receives one score from 0 (not implemented) to 3 (actively managed). A domain score is the average of its control scores, and the overall score is the average of the domain scores. Certification additionally requires minimum scores for critical domains and that no knock-out control is scored 0.
 
 The scoring model measures both the **existence of controls** and the **active management of cybersecurity processes**. The single authoritative source for scoring and certification requirements is `assessment/scoring-model.md`.
 
@@ -116,7 +118,7 @@ The steps from the first contact to the certification decision are described in 
 
 ## Methodological Principles
 
-* **Structured evaluation:** cybersecurity is evaluated using clearly defined domains and controls, which ensures consistency across assessments.
+* **Structured evaluation:** cybersecurity is evaluated using clearly defined domains and controls, which supports consistent assessments.
 * **Evidence-based assessment:** assessments rely on documented evidence and operational validation rather than assumptions.
 * **Practical applicability:** the methodology is applicable to organizations of different sizes and industries; requirements are applied proportionately to small organizations.
 * **Continuous improvement:** organizations are encouraged to use assessment results to strengthen their cybersecurity programs over time.
@@ -141,15 +143,14 @@ Only assessments performed under the authority of Wechsler Information Solution 
 
 # Target Organizations
 
-The ACP framework is designed for organizations of all sizes, including:
+The ACP framework is designed mainly for small and medium-sized enterprises (SMEs), for example:
 
-* small and medium-sized enterprises (SMEs)
-* technology companies
-* service providers
+* companies in all industries, including technology companies
+* IT service providers
 * public sector organizations
 * suppliers in security-sensitive industries
 
-The framework is designed to be **practical, scalable, and applicable across industries**.
+Larger organizations can also apply ACP. Requirements are applied proportionately: small organizations do not need extensive documentation.
 
 ---
 

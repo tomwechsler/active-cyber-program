@@ -1,4 +1,4 @@
-<!-- translation-of: docs/self-assessment-guide.md | source-sha256: 819a1eeb5e777a5b -->
+<!-- translation-of: docs/self-assessment-guide.md | source-sha256: b1ad3adca3cd65e0 -->
 # Leitfaden zur ACP-Selbstbewertung
 
 > Übersetzung der englischen Fassung (`docs/self-assessment-guide.md`). Bei Abweichungen gilt die englische Fassung.
@@ -38,10 +38,10 @@ Legen Sie fest, welcher Teil der Organisation beurteilt wird.
 
 Das kann sein:
 
-• die gesamte Organisation  
-• einzelne Geschäftsbereiche  
-• bestimmte IT-Systeme oder Umgebungen  
-• Cloud- oder lokale Infrastruktur  
+* die gesamte Organisation
+* einzelne Geschäftsbereiche
+* bestimmte IT-Systeme oder Umgebungen
+* Cloud- oder lokale Infrastruktur
 
 Ein klar festgelegter Umfang sorgt für aussagekräftige Ergebnisse.
 
@@ -53,10 +53,10 @@ Bestimmen Sie die wichtigsten Personen, die mit Cybersecurity zu tun haben.
 
 Typische Rollen:
 
-• IT-Leitung  
-• Sicherheitsverantwortliche  
-• Systemadministratoren  
-• Vertreterinnen und Vertreter der Fachbereiche  
+* IT-Leitung
+* Sicherheitsverantwortliche
+* Systemadministratoren
+* Vertreterinnen und Vertreter der Fachbereiche
 
 ---
 
@@ -66,10 +66,10 @@ Stellen Sie die relevanten Unterlagen und Informationen zusammen.
 
 Beispiele:
 
-• Richtlinien und Abläufe  
-• Systemdokumentation  
-• Netzwerk- und Architekturpläne  
-• Sicherheitsberichte  
+* Richtlinien und Abläufe
+* Systemdokumentation
+* Netzwerk- und Architekturpläne
+* Sicherheitsberichte
 
 ---
 
@@ -81,9 +81,9 @@ Seien Sie ehrlich zu sich selbst: Die Bewertungshilfe zeigt, was Score 2 typisch
 
 Für jedes Control:
 
-• den aktuellen Stand der Umsetzung prüfen  
-• mit den zuständigen Personen besprechen  
-• Feststellungen festhalten  
+* den aktuellen Stand der Umsetzung prüfen
+* mit den zuständigen Personen besprechen
+* Feststellungen festhalten
 
 ---
 
@@ -93,10 +93,10 @@ Sammeln Sie Nachweise, die jede Bewertung belegen.
 
 Beispiele:
 
-• Richtlinien  
-• Systemkonfigurationen  
-• Screenshots  
-• Protokolle und Berichte  
+* Richtlinien
+* Systemkonfigurationen
+* Screenshots
+* Protokolle und Berichte
 
 Ohne Nachweis wird ein Control mit 0 (Nicht umgesetzt) bewertet.
 
@@ -115,9 +115,9 @@ Wenden Sie das ACP-Scoring-Modell an:
 
 Berechnen Sie:
 
-• die Scores der Controls  
-• die Scores der Domänen  
-• den ACP-Gesamtscore  
+* die Scores der Controls
+* die Scores der Domänen
+* den ACP-Gesamtscore
 
 Kennzeichnen Sie die Domäne KI-Sicherheit nur dann als nicht anwendbar, wenn im Umfang keine KI-Systeme genutzt werden. Dazu gehören auch KI-Dienste wie KI-Assistenten oder Chat-Tools, die Mitarbeitende verwenden. Die Regeln zu Anwendbarkeit, Rundung und Berechnung sind in `assessment/scoring-model.md` (Englisch) festgelegt.
 
@@ -127,9 +127,9 @@ Kennzeichnen Sie die Domäne KI-Sicherheit nur dann als nicht anwendbar, wenn im
 
 Erkennen Sie Bereiche, in denen:
 
-• Controls fehlen  
-• die Umsetzung unvollständig ist  
-• Risiken nicht behandelt werden  
+* Controls fehlen
+* die Umsetzung unvollständig ist
+* Risiken nicht behandelt werden
 
 Diese Lücken zeigen, wo Verbesserungen möglich sind.
 
@@ -141,10 +141,10 @@ Legen Sie konkrete Massnahmen fest, um die Cybersecurity zu verbessern.
 
 Beispiele:
 
-• fehlende Controls umsetzen  
-• Abläufe verbessern  
-• Überwachung einführen  
-• Governance stärken  
+* fehlende Controls umsetzen
+* Abläufe verbessern
+* Überwachung einführen
+* Governance stärken
 
 Planen Sie die Massnahmen mit der Vorlage für den Massnahmenplan (`templates/improvement-plan-template.de.md`, englische Fassung `templates/improvement-plan-template.md`). Sie ordnet die Massnahmen nach Priorität: zuerst Knock-out-Controls, dann kritische Domänen, schnelle Erfolge und weitere Verbesserungen. Wenn Sie dabei Unterstützung möchten, siehe [Unterstützung](./support.de.md).
 
@@ -156,10 +156,10 @@ Organisationen können die Selbstbewertung nutzen, um sich auf ein offizielles A
 
 Bevor Sie eine Zertifizierung anfragen, stellen Sie sicher, dass:
 
-• der ACP-Gesamtscore mindestens 2.00 beträgt  
-• jede anwendbare kritische Domäne mindestens 2.00 erreicht  
-• kein Knock-out-Control (4.3, 4.4, 5.3, 8.4, 8.5, 9.4) mit 0 bewertet ist  
-• die Nachweise vollständig sind  
+* der ACP-Gesamtscore mindestens 2.00 beträgt
+* jede anwendbare kritische Domäne mindestens 2.00 erreicht
+* kein Knock-out-Control (4.3, 4.4, 5.3, 8.4, 8.5, 9.4) mit 0 bewertet ist
+* die Nachweise vollständig sind
 
 ---
 
@@ -169,9 +169,9 @@ Cybersecurity ist ein fortlaufender Prozess.
 
 Organisationen sollten:
 
-• die Bewertung regelmässig wiederholen  
-• Verbesserungen verfolgen  
-• Controls bei Bedarf anpassen  
+* die Bewertung regelmässig wiederholen
+* Verbesserungen verfolgen
+* Controls bei Bedarf anpassen
 
 ---
 
@@ -179,9 +179,9 @@ Organisationen sollten:
 
 Mit der ACP-Selbstbewertung können Organisationen:
 
-• ihren Cybersecurity-Reifegrad verstehen  
-• Schwachstellen erkennen  
-• die Sicherheit systematisch verbessern  
-• sich auf die Zertifizierung vorbereiten  
+* ihren Cybersecurity-Reifegrad verstehen
+* Schwachstellen erkennen
+* die Sicherheit systematisch verbessern
+* sich auf die Zertifizierung vorbereiten
 
 Das ACP-Framework ist praxisnah, strukturiert und für Organisationen jeder Grösse anwendbar.

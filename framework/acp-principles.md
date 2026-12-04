@@ -6,13 +6,19 @@ These principles define the philosophy behind the ACP framework and support a pr
 
 ---
 
-# 1. Cybersecurity is a Business Responsibility
+# 1. Cybersecurity Starts with Management
 
-Cybersecurity is not only a technical function.
+**Cybersecurity starts with management, not with the IT team or the IT service provider.**
 
-Organizations must integrate cybersecurity into business governance, strategic decision making, and operational management.
+**Tasks can be delegated. Accountability cannot.**
 
-Leadership involvement is essential to ensure that cybersecurity supports business objectives and organizational resilience.
+Management may assign security tasks to the IT team or to an IT service provider, but it remains accountable for the result. In practice, management:
+
+* makes the decisions that only it can make: what is truly worth protecting, how much risk the organization deliberately accepts and how long critical processes may be unavailable at most
+* assigns responsibilities clearly, internally and to service providers
+* oversees how delegated tasks are fulfilled, for example through regular reporting
+
+NIS2 (Art. 20) and DORA (Art. 5) also place this accountability with the management body. ACP assesses it in Domain 1 (Business & Security Governance), which is a critical domain.
 
 ---
 
@@ -106,6 +112,7 @@ The ACP principles form the foundation of the **Active Cyber Program framework**
 
 They guide organizations in developing cybersecurity programs that are:
 
+* led by management
 * structured
 * actively managed
 * risk-driven

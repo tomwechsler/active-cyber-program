@@ -13,7 +13,7 @@ The ACP certification is based on the following principles:
 * transparency
 * evidence-based evaluation
 * practical applicability
-* scalability for organizations of all sizes
+* proportionate requirements for small and medium-sized organizations
 * continuous improvement
 
 Certification does not guarantee the absence of security incidents. It confirms that an organization operates an **active cybersecurity management program**.
@@ -82,6 +82,8 @@ The ACP assessment produces the following deliverables:
 * ACP Certification decision
 
 Organizations that meet the certification criteria receive the **Active Cyber Program (ACP) Certification**.
+
+The certificate confirms that the certification requirements are met. It is not a rating: scores and the maturity level are documented in the assessment report, not on the certificate.
 
 ---
 

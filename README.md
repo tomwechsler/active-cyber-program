@@ -18,13 +18,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.4-blue" alt="Framework version ACP 2.4">
+  <img src="https://img.shields.io/badge/framework-ACP%202.5-blue" alt="Framework version ACP 2.5">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="License CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Maintainer Wechsler Information Solution">
 </p>
 
 ACP assesses whether an organization operates an **active** cybersecurity program: not only whether security measures exist, but whether they are applied, checked and improved. Small organizations do not need extensive documentation. Short, clear rules are sufficient if they are applied in practice and can be shown.
+
+What ACP stands for: **Cybersecurity starts with management, not with the IT team or the IT service provider. Tasks can be delegated. Accountability cannot.**
 
 ---
 
@@ -146,7 +148,7 @@ active-cyber-program/
 
 ## Version, Feedback and Contact
 
-Current version: **ACP Framework Version 2.4**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
+Current version: **ACP Framework Version 2.5**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
 
 Questions, suggestions and experience from practice are welcome: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

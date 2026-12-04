@@ -18,7 +18,7 @@ has successfully demonstrated that it operates an
 
 ## Active Cyber Program (ACP)
 
-in accordance with the **Active Cyber Program Framework Version 2.4**.
+in accordance with the **Active Cyber Program Framework Version 2.5**.
 
 The organization has been evaluated across governance, operational cybersecurity processes, and technical security controls.
 
@@ -33,14 +33,13 @@ Organization: ExampleTech GmbH
 Certified Scope: Corporate IT infrastructure and operational processes  
 Industry: Software Services  
 Headquarters: Munich, Germany  
-ACP Framework Version: 2.4  
+ACP Framework Version: 2.5  
 
-Assessment Date: 7 December 2026  
-Certification Date: 14 December 2026  
-Certification Valid Until: 14 December 2028  
+Assessment Date: 14 December 2026  
+Certification Date: 21 December 2026  
+Certification Valid Until: 21 December 2028  
 
-Overall ACP Score: 2.14  
-ACP Maturity Level: Level 3 – Defined  
+The certificate confirms that the certification requirements are met. Scores and the maturity level are documented in the assessment report (see `examples/example-assessment.md`).
 
 ---
 
@@ -70,7 +69,7 @@ Certification Authority Representative
 
 Wechsler Information Solution
 
-Date: 14 December 2026
+Date: 21 December 2026
 
 ---
 

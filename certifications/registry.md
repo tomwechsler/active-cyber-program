@@ -22,7 +22,7 @@ The following entry illustrates the registry format only. **It is not a valid AC
 
 | Certificate ID   | Organization     | Country | Scope                                    | Framework | Certification Date | Valid Until | Status |
 | ---------------- | ---------------- | ------- | ---------------------------------------- | --------- | ------------------ | ----------- | ------ |
-| ACP-EXAMPLE-001  | ExampleTech GmbH | Germany | Corporate IT infrastructure and processes | ACP 2.4   | 2026-12-14         | 2028-12-14  | Example |
+| ACP-EXAMPLE-001  | ExampleTech GmbH | Germany | Corporate IT infrastructure and processes | ACP 2.5   | 2026-12-21         | 2028-12-21  | Example |
 
 ---
 

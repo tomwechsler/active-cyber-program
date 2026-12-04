@@ -23,7 +23,7 @@ Tom Wechsler hat das Active Cyber Program (ACP) entwickelt und pflegt es. Er arb
 
 ## Rolle bei ACP
 
-Tom Wechsler hat das Framework geschrieben, pflegt es und führt die offiziellen ACP-Assessments derzeit alle selbst durch. Wechsler Information Solution bietet zudem Beratung und Schulungen an. Beratung und Zertifizierung bleiben getrennt: Eine Organisation, die er in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten hat, kann er nicht assessieren. Siehe [Unterstützung](./support.de.md) und [Governance](./governance.md#impartiality) (Englisch).
+Tom Wechsler hat das Framework geschrieben, pflegt es und führt die offiziellen ACP-Assessments derzeit alle selbst durch. Wechsler Information Solution bietet zudem Beratung und Schulungen an. Beratung und Zertifizierung bleiben getrennt: Eine Organisation, die er in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten hat, kann er kein Assessment durchführen. Siehe [Unterstützung](./support.de.md) und [Governance](./governance.md#impartiality) (Englisch).
 
 ## Zertifizierungen
 

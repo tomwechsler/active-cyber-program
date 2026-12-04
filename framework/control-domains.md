@@ -48,7 +48,9 @@ Organizations must demonstrate that cybersecurity is not only a technical functi
 ## Evidence Examples
 
 * Security strategy document
+* Overview of the most important processes, data and systems
 * Organizational structure
+* Overview of delegated security tasks and reports from the IT service provider
 * Management reporting
 * Security roadmap
 
@@ -75,6 +77,7 @@ Organizations must demonstrate that cyber risks are actively monitored and mitig
 
 * Risk register
 * Risk assessment reports
+* Risk appetite set by management
 * Risk treatment plans
 * Third-party risk evaluations
 * Critical supplier list and supplier contracts
@@ -163,6 +166,7 @@ Infrastructure security provides the foundation for protecting organizational sy
 * Change records and secure development guidelines
 * List of internet-facing systems and external scan results
 * Cloud security settings
+* Location of servers and network devices (e.g., locked room or cabinet)
 
 ---
 
@@ -246,7 +250,9 @@ This domain includes encryption, backup, secure data handling, business continui
 * Backup and restore test reports
 * Secure transfer procedures
 * Business impact analysis with recovery objectives (RTO/RPO)
+* Overview of single points of failure
 * Business continuity and disaster recovery plans and test reports
+* Emergency access to the most important systems with securely stored credentials
 * Crisis management plan and emergency contact lists
 
 ---
@@ -274,6 +280,7 @@ Organizations must be able to identify suspicious activities and respond appropr
 * Incident reports
 * Incident response procedures
 * Security event records
+* Overview of reporting obligations, deadlines and responsibilities
 
 ---
 
@@ -300,6 +307,7 @@ An active cybersecurity program evolves over time and adapts to new threats and 
 * Vulnerability scan reports and vulnerability disclosure process
 * Security improvement plans
 * Training records, including management training
+* Security metrics or KPI reports
 
 ---
 

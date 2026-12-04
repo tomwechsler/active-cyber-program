@@ -1,4 +1,4 @@
-<!-- translation-of: docs/support.md | source-sha256: e5c5c41b1eaed72b -->
+<!-- translation-of: docs/support.md | source-sha256: 969caab7be255aa2 -->
 # Unterstützung durch Wechsler Information Solution
 
 > Übersetzung der englischen Fassung (`docs/support.md`). Bei Abweichungen gilt die englische Fassung.
@@ -13,6 +13,10 @@ Manchmal hilft ein Blick von aussen. Dafür biete ich mit Wechsler Information S
 * **Schulungen:** für IT-Teams, Mitarbeitende und Geschäftsleitungen.
 * **Offizielles ACP-Assessment:** wenn Sie ein unabhängig geprüftes Resultat und die ACP-Zertifizierung möchten. Siehe [Ablauf von Assessment und Zertifizierung](./assessment-process.md) (Englisch).
 
+## Preise
+
+Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen finden Sie auf der Seite [Unterstützung und Preise](https://acp.videotrainer.ch/unterstuetzung.html). Verbindlich ist erst das schriftliche Angebot.
+
 ## Für IT-Dienstleister
 
 Sie dürfen die Selbstbewertung ohne mich mit Ihren Kunden durchführen. Bewerten Sie dabei Ihre eigene Arbeit, ist das Resultat kein unabhängiger Beweis, und ACP-Zertifizierungen stellt nur Wechsler Information Solution aus (siehe [Häufige Fragen](./faq.de.md)). Auf Wunsch führe ich Ihr Team in ACP ein oder begleite die ersten Kundengespräche.
@@ -21,7 +25,7 @@ Sie dürfen die Selbstbewertung ohne mich mit Ihren Kunden durchführen. Bewerte
 
 Begleitete Selbstbewertung, Massnahmenplan, Umsetzungsbegleitung und die Begleitung von Kundengesprächen gelten für die betreffende Organisation als Beratung. Dasselbe gilt für Hilfe beim Beheben von Feststellungen aus einem ACP-Assessment.
 
-Hat Wechsler Information Solution eine Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie diese Organisation nicht assessieren. Weil ich die Assessments derzeit alle selbst durchführe, ist ein offizielles Assessment bei mir erst 24 Monate nach der letzten Beratung möglich. Wenn Sie beides planen, besprechen wir das im ersten Gespräch.
+Hat Wechsler Information Solution eine Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie bei dieser Organisation kein Assessment durchführen. Weil ich die Assessments derzeit alle selbst durchführe, ist ein offizielles Assessment bei mir erst 24 Monate nach der letzten Beratung möglich. Wenn Sie beides planen, besprechen wir das im ersten Gespräch.
 
 Allgemeine Schulungen, die nicht auf Ihr Cybersecurity-Programm zugeschnitten sind, gelten nicht als Beratung.
 

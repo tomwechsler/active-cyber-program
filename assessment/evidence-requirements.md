@@ -98,7 +98,9 @@ The following examples illustrate typical evidence for each ACP control domain.
 Possible evidence:
 
 * cybersecurity strategy
+* overview of the most important processes, data and systems
 * security governance structure
+* overview of delegated security tasks and reports from the IT service provider
 * management reporting
 * security planning documents
 
@@ -110,6 +112,7 @@ Possible evidence:
 
 * risk register
 * risk assessment reports
+* risk appetite set by management
 * risk mitigation plans
 * third-party risk evaluations
 * list of critical suppliers and supplier security requirements in contracts
@@ -152,6 +155,7 @@ Possible evidence:
 * change records and secure development guidelines (where software is developed or commissioned)
 * cloud security configuration
 * list of internet-facing systems and external scan results
+* location of servers and network devices (e.g., locked room or cabinet)
 
 ---
 
@@ -188,7 +192,9 @@ Possible evidence:
 * secure file transfer processes
 * encrypted file exchange and archives (e.g., AES-256)
 * business impact analysis with recovery objectives (RTO/RPO)
+* overview of single points of failure
 * business continuity and disaster recovery plans and test reports
+* emergency access to the most important systems with securely stored credentials
 * crisis management plan and emergency contact lists
 
 ---
@@ -201,6 +207,7 @@ Possible evidence:
 * SIEM dashboards
 * incident response reports
 * escalation procedures
+* overview of reporting obligations, deadlines and responsibilities
 
 ---
 
@@ -213,6 +220,7 @@ Possible evidence:
 * vulnerability disclosure process or security contact
 * security training records, including training of management
 * improvement plans
+* security metrics or KPI reports
 
 ---
 
@@ -225,10 +233,10 @@ Possible evidence:
 * AI security control documentation
 * AI security monitoring reports
 * AI technical guardrails configuration
-* Overview of AI agents and integrations with their access rights and approval settings
-* Assessment of AI providers, contract or terms of use, data processing agreement
-* List of approved AI services and models, including the sources of locally operated models
-* Rules for the human review of AI-generated results
+* overview of AI agents and integrations with their access rights and approval settings
+* assessment of AI providers, contract or terms of use, data processing agreement
+* list of approved AI services and models, including the sources of locally operated models
+* rules for the human review of AI-generated results
 
 ---
 

@@ -10,7 +10,7 @@ The label communicates that the organization has successfully completed an ACP a
 
 The ACP Trust Label helps organizations:
 
-* demonstrate cybersecurity maturity
+* show that the requirements of the ACP Certification are met
 * build trust with customers and partners
 * communicate security posture
 * support supplier security requirements

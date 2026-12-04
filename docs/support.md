@@ -10,6 +10,10 @@ Sometimes an outside view helps. For this, I offer the following with Wechsler I
 * **Training:** for IT teams, employees and management.
 * **Official ACP assessment:** if you want an independently verified result and the ACP Certification. See [assessment process](./assessment-process.md).
 
+## Prices
+
+Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services are on the page [support and prices](https://acp.videotrainer.ch/unterstuetzung.html) (in German). Only the written offer is binding.
+
 ## For IT Service Providers
 
 You may perform the self-assessment with your customers without me. If you assess your own work, the result is not independent proof, and only Wechsler Information Solution issues ACP certifications (see [FAQ](./faq.md)). On request, I introduce your team to ACP or accompany your first customer meetings.

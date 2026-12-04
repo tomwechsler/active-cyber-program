@@ -20,6 +20,20 @@ Mainly small and medium-sized organizations that want a practical and understand
 
 Small organizations do not need extensive documentation. Short, clear rules are sufficient if they are applied in practice and can be shown.
 
+## Is ACP suitable for very small organizations?
+
+Yes. In small organizations, the IT service provider often implements many controls, for example multi-factor authentication, patching, backups or monitoring. Involve the provider in the self-assessment and ask to be shown the evidence.
+
+Some controls are demanding for very small organizations, for example network traffic monitoring (7.4) or network access control (7.6). A score of 1 is normal there. It does not prevent certification as long as the overall score and the critical domains reach at least 2.00 and no knock-out control is scored 0. Controls whose subject does not exist in your organization, for example a wireless network, can be marked N/A.
+
+## Who is accountable if our IT is outsourced?
+
+Your management. Tasks can be delegated to the IT team or to an IT service provider, accountability cannot. Management decides what is truly worth protecting, how much risk the organization deliberately accepts and how long critical processes may be unavailable at most. It assigns the tasks and oversees how they are fulfilled, for example through a regular report from the IT service provider.
+
+That is why ACP starts with governance (Domain 1), which is a critical domain. ACP assesses the controls including the work of the IT service provider.
+
+See [principles](../framework/acp-principles.md).
+
 ## How can we show our work with ACP as an IT service provider?
 
 Go through the self-assessment together with your customer and present the evidence for each control. The scoring guidance in the [questionnaire](../assessment/assessment-questionnaire.md) lists under "Show" what is typically presented. This makes your work transparent and gives you a shared basis for planning the next steps.
@@ -171,9 +185,9 @@ Certified organizations are listed in the public [ACP Certification Registry](..
 
 ## What does an assessment cost?
 
-The cost depends on the effort. After a free and non-binding preliminary call, you receive a written offer before any work begins. Fees do not depend on the assessment result or the certification decision.
+Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services, including the official assessment by size of the organization, are on the page [support and prices](https://acp.videotrainer.ch/unterstuetzung.html) (in German).
 
-Prices on request: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+After a free and non-binding preliminary call, you receive a written offer before any work begins. Only this offer is binding. Fees do not depend on the assessment result or the certification decision.
 
 ## What determines the effort?
 

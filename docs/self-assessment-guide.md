@@ -35,10 +35,10 @@ Define what part of the organization will be assessed.
 
 This may include:
 
-• entire organization  
-• specific business units  
-• IT systems or environments  
-• cloud or on-premise infrastructure  
+* entire organization
+* specific business units
+* IT systems or environments
+* cloud or on-premise infrastructure
 
 A clearly defined scope ensures meaningful results.
 
@@ -50,10 +50,10 @@ Identify key stakeholders involved in cybersecurity.
 
 Typical roles include:
 
-• IT management  
-• security responsible persons  
-• system administrators  
-• business representatives  
+* IT management
+* security responsible persons
+* system administrators
+* business representatives
 
 ---
 
@@ -63,10 +63,10 @@ Gather relevant documentation and information.
 
 Examples:
 
-• policies and procedures  
-• system documentation  
-• architecture diagrams  
-• security reports  
+* policies and procedures
+* system documentation
+* architecture diagrams
+* security reports
 
 ---
 
@@ -78,9 +78,9 @@ Be honest with yourself: the scoring guidance shows what typically distinguishes
 
 For each control:
 
-• review current implementation  
-• discuss with relevant stakeholders  
-• document findings  
+* review current implementation
+* discuss with relevant stakeholders
+* document findings
 
 ---
 
@@ -90,10 +90,10 @@ Collect evidence supporting each assessment result.
 
 Examples:
 
-• policies  
-• system configurations  
-• screenshots  
-• logs and reports  
+* policies
+* system configurations
+* screenshots
+* logs and reports
 
 Without evidence, a control is scored 0 – Not Implemented.
 
@@ -112,9 +112,9 @@ Apply the ACP scoring model:
 
 Calculate:
 
-• control scores  
-• domain scores  
-• overall ACP score  
+* control scores
+* domain scores
+* overall ACP score
 
 Mark the AI Security domain as not applicable only if no AI systems are used within the scope. This includes AI services such as AI assistants or chat tools used by employees. Applicability, rounding and calculation rules are defined in `assessment/scoring-model.md`.
 
@@ -124,9 +124,9 @@ Mark the AI Security domain as not applicable only if no AI systems are used wit
 
 Identify areas where:
 
-• controls are missing  
-• implementation is incomplete  
-• risks are not addressed  
+* controls are missing
+* implementation is incomplete
+* risks are not addressed
 
 These gaps represent improvement opportunities.
 
@@ -138,10 +138,10 @@ Define concrete actions to improve cybersecurity.
 
 Examples:
 
-• implement missing controls  
-• improve processes  
-• introduce monitoring  
-• strengthen governance  
+* implement missing controls
+* improve processes
+* introduce monitoring
+* strengthen governance
 
 Plan the actions with the improvement plan template (`templates/improvement-plan-template.md`, German: `templates/improvement-plan-template.de.md`). It sorts the actions by priority: knock-out controls first, then critical domains, quick wins and further improvements. If you would like support with this, see [support](./support.md).
 
@@ -153,10 +153,10 @@ Organizations may use the self-assessment to prepare for an official ACP assessm
 
 Before requesting certification:
 
-• ensure the overall ACP score is at least 2.00  
-• ensure every applicable critical domain scores at least 2.00  
-• ensure no knock-out control (4.3, 4.4, 5.3, 8.4, 8.5, 9.4) is scored 0  
-• collect complete evidence  
+* ensure the overall ACP score is at least 2.00
+* ensure every applicable critical domain scores at least 2.00
+* ensure no knock-out control (4.3, 4.4, 5.3, 8.4, 8.5, 9.4) is scored 0
+* collect complete evidence
 
 ---
 
@@ -166,9 +166,9 @@ Cybersecurity is an ongoing process.
 
 Organizations should:
 
-• repeat assessments periodically  
-• track improvements  
-• update controls as needed  
+* repeat assessments periodically
+* track improvements
+* update controls as needed
 
 ---
 
@@ -176,9 +176,9 @@ Organizations should:
 
 The ACP self-assessment enables organizations to:
 
-• understand their cybersecurity maturity  
-• identify weaknesses  
-• improve security systematically  
-• prepare for certification  
+* understand their cybersecurity maturity
+* identify weaknesses
+* improve security systematically
+* prepare for certification
 
 The ACP framework is designed to be practical, structured, and applicable to organizations of any size.

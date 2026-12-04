@@ -4,7 +4,7 @@ The **Active Cyber Program (ACP)** scoring model defines how cybersecurity contr
 
 This document is the **authoritative source** for ACP scoring rules and certification requirements. Other ACP documents summarize these rules and refer to this document.
 
-The scoring model ensures that assessments are **consistent, transparent and comparable across organizations**.
+The scoring model is intended to make assessments **consistent, transparent and comparable across organizations**.
 
 The model evaluates both the **implementation** and the **active management** of cybersecurity controls.
 
@@ -27,7 +27,7 @@ If a control covers several aspects, the **weakest essential aspect** determines
 
 **Proportionality:** Small organizations do not need extensive documentation. Short, clear rules are sufficient for score 2 if they are applied in practice and can be shown.
 
-**Outsourced IT:** If IT operations are outsourced, controls are assessed including the work of the IT service provider. The organization remains responsible.
+**Outsourced IT:** If IT operations are outsourced, controls are assessed including the work of the IT service provider. Tasks can be delegated, accountability cannot: it remains with the management of the organization.
 
 The goal of the ACP framework is to identify organizations that **actively operate their cybersecurity program**, not only implement isolated controls.
 

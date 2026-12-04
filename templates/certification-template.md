@@ -26,9 +26,7 @@ Assessment Date:
 Certification Date:  
 Certification Valid Until:  
 
-ACP Maturity Level:
-
-Overall ACP Score:
+The certificate confirms that the certification requirements are met. Scores and the maturity level are documented in the assessment report.
 
 ---
 

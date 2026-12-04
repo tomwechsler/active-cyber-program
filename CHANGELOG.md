@@ -6,6 +6,31 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.5] - 2026-12-04
+
+### Added
+- Principles, overview and README (English and German): ACP's core conviction "Cybersecurity starts with management, not with the IT team or the IT service provider. Tasks can be delegated. Accountability cannot." Principle 1 explains what this means in practice: decisions that only management can make, clear assignment of tasks and oversight of delegated tasks. The questionnaire instructions and the scoring model use the same wording for outsourced IT
+- Governance: section on continuity, stating openly what happens to certificates, the registry and the framework if Wechsler Information Solution can no longer operate the certification program
+- FAQ (English and German): who is accountable if IT is outsourced, and whether ACP is suitable for very small organizations
+- Glossary (English and German): business impact analysis, emergency access, risk appetite and single point of failure
+- Questionnaire (English and German): field for the assessment scope in the assessment information
+
+### Changed
+- Questionnaire (English and German): new guiding questions. 1.3: management knows which security tasks are delegated to the IT team or the IT service provider and how it oversees their fulfilment. 5.4: servers, network devices and backup media are protected against unauthorized physical access. 8.7: single points of failure of the critical systems are known (e.g., internet connection, firewall, server, power supply), and it is clear how quickly a replacement is available. The evidence hints are extended accordingly. Score levels and scoring rules are unchanged; because the weakest essential aspect determines the score, assessments of these controls can become somewhat stricter. Questionnaire PDFs regenerated
+- Control mapping: 1.3 additionally mapped to NIST CSF GV.SC-02, 5.4 to ISO/IEC 27001 A.7.2, A.7.3 and A.7.8 and to NIST CSF PR.AA-06, and 8.7 to ISO/IEC 27001 A.7.11. The mapping now references 74 of 106 NIST CSF 2.0 subcategories. Topics not covered: the row on physical and environmental security lists only what ACP does not assess. Reference index: the Annex A controls A.7 are listed individually and A.8.25 separately
+- Control mapping: the NIS2 note names the implementation laws in Germany (NIS-2-Umsetzungsgesetz) and Austria (NISG 2026); the note for Switzerland states that the sector-specific ICT minimum standards are mandatory for electricity and gas and that ACP does not replace them; the status of the NIST AI RMF revision was checked in December 2026
+- Certificate template and example certification: the overall score and the maturity level are no longer shown on the certificate. The certificate confirms that the requirements are met; scores and the maturity level are documented in the assessment report. Certification rules and trust label updated accordingly
+- FAQ and support page (English and German): hourly rate and link to the indicative prices on the support and prices page instead of "prices on request"
+- Overview and certification rules: the target group is stated consistently as mainly small and medium-sized organizations; the framework diagram is included in the overview
+- Evidence examples in the control domains and the evidence requirements extended for 1.2, 1.3, 2.3, 5.4, 8.7, 9.6 and 10.6
+- Examples and registry refer to framework version 2.5; the dates of the example assessment and certification are after the release of version 2.5
+- Wording: "ensures" replaced where a document cannot guarantee the result (overview, scoring model); "unless otherwise stated" removed from the validity of certifications (trademark); German FAQ, support page and author page use "Assessment durchführen" instead of "assessieren"; the self-assessment guide uses standard lists
+
+### Fixed
+- Overview: the overall score is the average of the domain scores, not of the control scores
+
+---
+
 ## [2.4] - 2026-11-28
 
 ### Added

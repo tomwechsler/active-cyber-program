@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 04e9bc9ac5f8725d -->
+<!-- translation-of: README.md | source-sha256: ba77344c93878f2d -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.4-blue" alt="Framework-Version ACP 2.4">
+  <img src="https://img.shields.io/badge/framework-ACP%202.5-blue" alt="Framework-Version ACP 2.5">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="Lizenz CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Herausgeber Wechsler Information Solution">
@@ -28,6 +28,8 @@
 > Übersetzung der englischen Fassung ([README.md](README.md)). Bei Abweichungen gilt die englische Fassung. Die verlinkten Detaildokumente sind, wo nicht anders angegeben, auf Englisch.
 
 ACP beurteilt, ob eine Organisation ein **aktives** Cybersecurity-Programm betreibt: nicht nur, ob Sicherheitsmassnahmen vorhanden sind, sondern ob sie angewendet, überprüft und verbessert werden. Kleine Organisationen brauchen keine umfangreiche Dokumentation. Kurze, klare Regeln genügen, wenn sie gelebt werden und gezeigt werden können.
+
+Wofür ACP steht: **Cybersecurity beginnt bei der Geschäftsleitung, nicht beim IT-Team oder beim IT-Dienstleister. Aufgaben lassen sich delegieren, die Verantwortung nicht.**
 
 ---
 
@@ -149,7 +151,7 @@ active-cyber-program/
 
 ## Version, Feedback und Kontakt
 
-Aktuelle Version: **ACP Framework Version 2.4**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
+Aktuelle Version: **ACP Framework Version 2.5**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

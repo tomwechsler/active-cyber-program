@@ -114,6 +114,17 @@ Organizations may appeal certification decisions (see `docs/certification.md`). 
 
 ---
 
+# Continuity
+
+ACP currently depends on one person. This section states openly what happens if Wechsler Information Solution can no longer operate the certification program.
+
+* Valid certificates remain valid until their expiry date. No new certificates are issued and no certificates are renewed.
+* Annual confirmations and notifications can then no longer be processed. Certified organizations should plan in good time how they will demonstrate their cybersecurity after the expiry date.
+* The framework, the questionnaire and the certification registry remain publicly available in this repository. The framework may still be used for internal assessments under its license (CC BY-ND 4.0). The license does not allow others to publish modified versions.
+* The self-assessment web app may no longer be available. The questionnaire is also available as a PDF in `templates/`.
+
+---
+
 # Framework Development
 
 The ACP framework is continuously developed and improved.

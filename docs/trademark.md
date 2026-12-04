@@ -62,7 +62,7 @@ The trust label must not be:
 
 # Certification Validity
 
-ACP certifications are valid for **24 months** unless otherwise stated.
+ACP certifications are valid for **24 months**.
 
 Organizations must undergo reassessment to maintain certification and continue using the ACP Trust Label.
 

@@ -25,11 +25,11 @@ The mapping helps organizations to:
 
 * The mapping shows **thematic relationships**. A referenced requirement may be covered only partially by the ACP control.
 * An ACP Certification **does not** constitute NIS2 compliance, DORA compliance, an ISO/IEC 27001 or ISO/IEC 42001 certification, or conformity with the NIST CSF or the NIST AI RMF.
-* NIS2 is implemented through national law in the EU member states. National requirements and implementing acts, such as Commission Implementing Regulation (EU) 2024/2690 for certain digital service providers, may contain additional or more detailed requirements.
+* NIS2 is implemented through national law in the EU member states, for example in Germany by the NIS-2-Umsetzungsgesetz (in force since 6 December 2025) and in Austria by the NISG 2026 (in force since 1 October 2026). National requirements and implementing acts, such as Commission Implementing Regulation (EU) 2024/2690 for certain digital service providers, may contain additional or more detailed requirements.
 * DORA is not shown in the domain tables because its articles are broader than individual controls. The [DORA overview](#dora-overview) lists the ACP controls for each DORA article.
 * Control IDs refer to the ACP assessment checklist (`assessment/assessment-checklist.md`). Titles of the referenced requirements are listed in the reference index at the end of this document.
 * Amendment 1:2024 to ISO/IEC 27001:2022 adds climate change as a topic to clauses 4.1 and 4.2. The clause and control numbers used in this mapping remain unchanged.
-* NIST is revising the AI RMF 1.0 ([NIST AI RMF page](https://www.nist.gov/itl/ai-risk-management-framework)). As of November 2026, no new version has been published. Until then, ACP refers to version 1.0 and will review the mapping of Domain 11 once a new version is available.
+* NIST is revising the AI RMF 1.0 ([NIST AI RMF page](https://www.nist.gov/itl/ai-risk-management-framework)). As of December 2026, no new version has been published. Until then, ACP refers to version 1.0 and will review the mapping of Domain 11 once a new version is available.
 
 ## Notation
 
@@ -57,7 +57,7 @@ The mapping helps organizations to:
 | ---- | ------- | ---- | ------------------ | ------------ |
 | 1.1 | A cybersecurity strategy is documented | Art. 20(1), Art. 21(2)(a) | Cl. 5.1, 5.2, 6.2; A.5.31 | GV.OC-01, GV.OC-03, GV.RM-01 |
 | 1.2 | Cybersecurity objectives are defined and aligned with business goals | Art. 20(1) | Cl. 6.2 | GV.OC-01, GV.OC-04, GV.RM-01 |
-| 1.3 | Security responsibilities are assigned within the organization | Art. 20(1) | Cl. 5.3; A.5.2 | GV.RR-01, GV.RR-02 |
+| 1.3 | Security responsibilities are assigned within the organization | Art. 20(1) | Cl. 5.3; A.5.2 | GV.RR-01, GV.RR-02, GV.SC-02 |
 | 1.4 | Security topics are discussed at management level | Art. 20(1) | Cl. 5.1, 9.3 | GV.RR-01, GV.OV-01 |
 | 1.5 | Security initiatives are planned and tracked | Art. 21(1) | Cl. 6.2, 8.1 | GV.RR-03, ID.RA-06 |
 | 1.6 | Security reporting to leadership exists | Art. 20(1) | Cl. 9.3 | GV.OV-01, GV.OV-03 |
@@ -113,7 +113,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 5.1 | An inventory of systems and servers exists | Art. 21(2)(i) | A.5.9 | ID.AM-01, ID.AM-02, ID.AM-04 |
 | 5.2 | Secure configuration standards are defined | Art. 21(2)(e) | A.8.9 | PR.PS-01 |
 | 5.3 | Systems are regularly patched and updated **[KO]** | Art. 21(2)(e) | A.8.8 | ID.RA-01, PR.PS-02 |
-| 5.4 | Administrative access to systems is restricted | Art. 21(2)(i) | A.8.2, A.8.18 | PR.AA-05, PR.IR-01 |
+| 5.4 | Administrative access to systems is restricted | Art. 21(2)(i) | A.7.2, A.7.3, A.7.8, A.8.2, A.8.18 | PR.AA-05, PR.AA-06, PR.IR-01 |
 | 5.5 | System and software changes are documented and approved, following secure development practices where software is developed or commissioned | Art. 21(2)(e) | A.8.25, A.8.32 | ID.RA-07, PR.PS-01, PR.PS-06 |
 | 5.6 | Cloud infrastructure follows secure configuration practices | Art. 21(2)(d), Art. 21(2)(e) | A.5.23 | PR.PS-01 |
 | 5.7 | Internet-facing systems are known, limited to what is needed and patched with priority | Art. 21(2)(e) | A.5.9, A.8.8, A.8.20 | ID.AM-02, ID.RA-01, PR.IR-01 |
@@ -157,7 +157,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 8.4 | Backup procedures are implemented and tested **[KO]** | Art. 21(2)(c) | A.8.13 | PR.DS-11, RC.RP-03 |
 | 8.5 | Backup data is protected from unauthorized access and tampering **[KO]** | Art. 21(2)(c) | A.8.13 | PR.DS-11 |
 | 8.6 | Files exchanged or archived outside protected systems are encrypted using current algorithms (e.g., AES-256) | Art. 21(2)(h) | A.5.14, A.8.24 | PR.DS-01, PR.DS-02 |
-| 8.7 | Business continuity and disaster recovery plans are documented and tested | Art. 21(2)(c) | A.5.29, A.5.30, A.8.14 | ID.IM-04, PR.IR-03, RC.RP-01, RC.RP-05 |
+| 8.7 | Business continuity and disaster recovery plans are documented and tested | Art. 21(2)(c) | A.5.29, A.5.30, A.7.11, A.8.14 | ID.IM-04, PR.IR-03, RC.RP-01, RC.RP-05 |
 | 8.8 | Crisis management and emergency communication are defined | Art. 21(2)(c), Art. 21(2)(j) | A.5.24, A.5.29 | RS.CO-03, RC.CO-03 |
 
 ---
@@ -241,11 +241,11 @@ The number of referenced subcategories shows the breadth of the mapping, not the
 | Govern | GV.RR Roles, Responsibilities, and Authorities | 1.3, 1.4, 1.5, 3.6, 11.1 | 4 of 4 | – |
 | Govern | GV.PO Policy | 3.1, 3.2, 11.3 | 2 of 2 | – |
 | Govern | GV.OV Oversight | 1.4, 1.6, 2.5, 10.6, 11.6 | 3 of 3 | – |
-| Govern | GV.SC Cybersecurity Supply Chain Risk Management | 2.6, 3.5, 11.8 | 5 of 10 | No complete supply chain risk management program (GV.SC-01); supplier security is assessed at a basic level in 2.6 |
+| Govern | GV.SC Cybersecurity Supply Chain Risk Management | 1.3, 2.6, 3.5, 11.8 | 6 of 10 | No complete supply chain risk management program (GV.SC-01); supplier security is assessed at a basic level in 2.6 |
 | Identify | ID.AM Asset Management | 5.1, 5.7, 8.1, 11.1 | 5 of 7 | Network data flows (ID.AM-03) and asset life cycle management (ID.AM-08) are not required |
 | Identify | ID.RA Risk Assessment | 1.5, 2.1, 2.3, 2.4, 2.5, 5.3, 5.5, 5.7, 10.3, 11.2 | 7 of 10 | Threat intelligence (ID.RA-02) is not required |
 | Identify | ID.IM Improvement | 3.5, 8.7, 9.4, 10.1, 10.2, 10.3, 10.4, 11.6 | 4 of 4 | – |
-| Protect | PR.AA Identity Management, Authentication, and Access Control | 3.7, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.4, 7.3, 7.6, 11.3, 11.7 | 4 of 6 | Physical access (PR.AA-06) is not covered |
+| Protect | PR.AA Identity Management, Authentication, and Access Control | 3.7, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 5.4, 7.3, 7.6, 11.3, 11.7 | 5 of 6 | Protection of identity assertions (PR.AA-04) is not assessed separately; physical access (PR.AA-06) is assessed only for servers, network devices and backup media (5.4) |
 | Protect | PR.AT Awareness and Training | 3.6, 3.7, 10.5 | 2 of 2 | – |
 | Protect | PR.DS Data Security | 3.3, 6.3, 6.6, 7.7, 8.2, 8.3, 8.4, 8.5, 8.6 | 3 of 4 | Protection of data in use (PR.DS-10) is not covered |
 | Protect | PR.PS Platform Security | 3.4, 5.2, 5.3, 5.5, 5.6, 6.2, 6.4, 6.5, 6.6, 9.1 | 6 of 6 | Hardware life cycle (PR.PS-03) is addressed through secure disposal (6.6), not in full |
@@ -259,7 +259,7 @@ The number of referenced subcategories shows the breadth of the mapping, not the
 | Recover | RC.RP Incident Recovery Plan Execution | 8.4, 8.7 | 3 of 6 | Recovery after incidents is assessed through continuity and recovery plans (8.7), not in detail |
 | Recover | RC.CO Incident Recovery Communication | 8.8 | 1 of 2 | Public updates on recovery (RC.CO-04) are not required |
 
-In total, the mapping references **72 of 106** NIST CSF 2.0 subcategories in **22 of 22** categories.
+In total, the mapping references **74 of 106** NIST CSF 2.0 subcategories in **22 of 22** categories.
 
 ---
 
@@ -414,7 +414,7 @@ Organizations that must comply with NIS2 or seek ISO/IEC 27001 certification sho
 | ----- | ---- | ------------------ | ------------ |
 | Detailed secure development requirements (e.g., application security requirements, secure coding, security testing, outsourced development) | Art. 21(2)(e) | A.8.26 – A.8.31 | PR.PS-06 |
 | Disciplinary process for security violations | – | A.6.4 | – |
-| Physical and environmental security (except security of devices off-premises and secure disposal, see 6.6) | – | A.7.1 – A.7.8, A.7.10 – A.7.13 | DE.CM-02 |
+| Physical and environmental security beyond the protection of servers, network devices and backup media against unauthorized physical access (5.4), the power supply as a single point of failure (8.7) and devices off-premises and secure disposal (6.6), for example security perimeters, monitoring of premises, protection against environmental threats, storage media and cabling | – | A.7.1, A.7.4 – A.7.7, A.7.10, A.7.12 – A.7.13 | DE.CM-02 |
 | Compliance with legal, regulatory and contractual requirements, privacy (ACP only asks whether the applicable requirements are known, see 1.1) | – | A.5.32 – A.5.34 | – |
 | Threat intelligence | – | A.5.7 | ID.RA-02 |
 | Management system scope and documented information | – | Cl. 4.3, 7.5 | – |
@@ -432,7 +432,7 @@ ACP also does not assess attacks on AI models and training data and their techni
 
 NIS2 does not apply directly in Switzerland. Operators of critical infrastructure in Switzerland are subject to the reporting obligation for cyberattacks under the Swiss Information Security Act (ISG), which requires reports to the Federal Office for Cybersecurity (BACS) within 24 hours of discovery. Smaller firms are exempt under certain conditions. Control 9.6 asks whether this reporting obligation is known. Swiss organizations that provide services in the EU may fall under national NIS2 laws of EU member states.
 
-The ICT minimum standard of the Swiss Confederation (IKT-Minimalstandard), developed by the Federal Office for National Economic Supply (FONES) and maintained by the Federal Office for Cybersecurity (BACS) since March 2024, is based on the NIST Cybersecurity Framework. Its 2023 edition follows the structure of NIST CSF 1.1 with the functions Identify, Protect, Detect, Respond and Recover. NIST CSF 2.0 keeps these functions and adds Govern. The NIST CSF 2.0 mapping and coverage overview in this document can therefore serve as orientation for organizations that apply the ICT minimum standard. Individual subcategory IDs differ between CSF 1.1 and CSF 2.0, so a detailed comparison should be based on the current edition of the ICT minimum standard.
+The ICT minimum standard of the Swiss Confederation (IKT-Minimalstandard), developed by the Federal Office for National Economic Supply (FONES) and maintained by the Federal Office for Cybersecurity (BACS) since March 2024, is based on the NIST Cybersecurity Framework. Its 2023 edition follows the structure of NIST CSF 1.1 with the functions Identify, Protect, Detect, Respond and Recover. NIST CSF 2.0 keeps these functions and adds Govern. The NIST CSF 2.0 mapping and coverage overview in this document can therefore serve as orientation for organizations that apply the ICT minimum standard. Individual subcategory IDs differ between CSF 1.1 and CSF 2.0, so a detailed comparison should be based on the current edition of the ICT minimum standard. For the electricity sector (since 1 July 2024) and the gas sector (since 1 July 2025), the sector-specific ICT minimum standard is mandatory. An ACP assessment does not replace it.
 
 DORA does not apply in Switzerland. For banks, FINMA Circular 2023/1 "Operational risks and resilience – banks", in force since 1 January 2024, contains comparable requirements on ICT risks and operational resilience. Swiss ICT service providers with customers in the EU financial sector may be affected by DORA through their contracts.
 
@@ -533,8 +533,15 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | A.6.6 | Confidentiality or non-disclosure agreements |
 | A.6.7 | Remote working |
 | A.6.8 | Information security event reporting |
-| A.7.1 – A.7.14 | Physical controls |
+| A.7.1 | Physical security perimeters |
+| A.7.2 | Physical entry |
+| A.7.3 | Securing offices, rooms and facilities |
+| A.7.4 – A.7.7 | Physical security monitoring; protecting against physical and environmental threats; working in secure areas; clear desk and clear screen |
+| A.7.8 | Equipment siting and protection |
 | A.7.9 | Security of assets off-premises |
+| A.7.10 | Storage media |
+| A.7.11 | Supporting utilities |
+| A.7.12 – A.7.13 | Cabling security; equipment maintenance |
 | A.7.14 | Secure disposal or re-use of equipment |
 | A.8.1 | User endpoint devices |
 | A.8.2 | Privileged access rights |
@@ -560,7 +567,8 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | A.8.22 | Segregation of networks |
 | A.8.23 | Web filtering |
 | A.8.24 | Use of cryptography |
-| A.8.25 – A.8.31 | Secure development controls |
+| A.8.25 | Secure development life cycle |
+| A.8.26 – A.8.31 | Further secure development controls |
 | A.8.32 | Change management |
 | A.8.33 | Test information |
 | A.8.34 | Protection of information systems during audit testing |
@@ -589,6 +597,7 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | GV.OV-02 | The cybersecurity risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks |
 | GV.OV-03 | Organizational cybersecurity risk management performance is evaluated and reviewed for adjustments needed |
 | GV.SC-01 | A cybersecurity supply chain risk management program, strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders |
+| GV.SC-02 | Cybersecurity roles and responsibilities for suppliers, customers, and partners are established, communicated, and coordinated internally and externally |
 | GV.SC-04 | Suppliers are known and prioritized by criticality |
 | GV.SC-05 | Requirements to address cybersecurity risks in supply chains are established, prioritized, and integrated into contracts and other types of agreements with suppliers and other relevant third parties |
 | GV.SC-07 | The risks posed by a supplier, their products and services, and other third parties are understood, recorded, prioritized, assessed, responded to, and monitored over the course of the relationship |
@@ -616,6 +625,7 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | PR.AA-01 | Identities and credentials for authorized users, services, and hardware are managed by the organization |
 | PR.AA-02 | Identities are proofed and bound to credentials based on the context of interactions |
 | PR.AA-03 | Users, services, and hardware are authenticated |
+| PR.AA-04 | Identity assertions are protected, conveyed, and verified |
 | PR.AA-05 | Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties |
 | PR.AA-06 | Physical access to assets is managed, monitored, and enforced commensurate with risk |
 | PR.AT-01 | Personnel are provided with awareness and training so that they possess the knowledge and skills to perform general tasks with cybersecurity risks in mind |

@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: 3944762303836285 -->
+<!-- translation-of: docs/faq.md | source-sha256: b409108ed8ba1c33 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -22,6 +22,20 @@ Siehe [Framework-Übersicht](./overview.md) (Englisch).
 Vor allem für kleine und mittlere Organisationen, die ein praxisnahes und verständliches Bild ihrer Cybersecurity möchten, etwa um Fragebogen von Kunden zu beantworten, sich auf Anforderungen wie NIS2 vorzubereiten oder die nächsten Schritte zu planen.
 
 Kleine Organisationen brauchen keine umfangreiche Dokumentation. Kurze, klare Regeln genügen, wenn sie gelebt werden und gezeigt werden können.
+
+## Eignet sich ACP auch für sehr kleine Organisationen?
+
+Ja. In kleinen Organisationen setzt oft der IT-Dienstleister viele Controls um, etwa Multi-Faktor-Authentifizierung, Patching, Backups oder Überwachung. Beziehen Sie ihn in die Selbstbewertung ein und lassen Sie sich die Nachweise zeigen.
+
+Einige Controls sind für sehr kleine Organisationen anspruchsvoll, etwa die Überwachung des Netzwerkverkehrs (7.4) oder die Netzwerkzugangskontrolle (7.6). Ein Score von 1 ist dort normal. Er verhindert keine Zertifizierung, solange der Gesamtscore und die kritischen Domänen mindestens 2.00 erreichen und kein Knock-out-Control mit 0 bewertet ist. Controls, deren Thema es in Ihrer Organisation nicht gibt, zum Beispiel ein WLAN, können Sie als N/A markieren.
+
+## Wer ist verantwortlich, wenn unsere IT ausgelagert ist?
+
+Ihre Geschäftsleitung. Aufgaben lassen sich an das IT-Team oder an einen IT-Dienstleister delegieren, die Verantwortung nicht. Die Geschäftsleitung entscheidet, was für das Geschäft wirklich schützenswert ist, wie viel Risiko die Organisation bewusst tragen will und wie lange die wichtigsten Abläufe höchstens ausfallen dürfen. Sie verteilt die Aufgaben und überwacht, wie sie erfüllt werden, zum Beispiel mit einem regelmässigen Bericht des IT-Dienstleisters.
+
+Deshalb beginnt ACP mit der Governance (Domäne 1), einer kritischen Domäne. ACP bewertet die Controls einschliesslich der Arbeit des IT-Dienstleisters.
+
+Siehe [Prinzipien](../framework/acp-principles.md) (Englisch).
 
 ## Wie können wir als IT-Dienstleister unsere Arbeit mit ACP zeigen?
 
@@ -87,7 +101,7 @@ Je nach Erfahrung rund 45 bis 60 Minuten für alle Domänen. Einzelne Domänen s
 
 Die Selbstbewertung zeigt, wo Sie stehen und wo Sie ansetzen sollten. Sie wird nicht überprüft. Im offiziellen Assessment muss jede Bewertung mit Nachweisen belegt sein, und ein Control ohne Nachweis wird mit 0 bewertet. Das offizielle Resultat kann deshalb tiefer ausfallen, wenn Nachweise fehlen.
 
-Tipp: Bewerten Sie jedes Control so, wie Sie es belegen könnten, nicht so, wie es gedacht ist.
+Tipp: Bewerten Sie jedes Control so, wie Sie es belegen könnten, nicht so, wie Sie es vorhaben.
 
 ## Was machen wir mit dem Resultat?
 
@@ -160,7 +174,7 @@ Siehe [Zertifizierung](./certification.md) (Englisch).
 
 ## Kann Wechsler Information Solution uns beraten und zertifizieren?
 
-Nicht innerhalb von 24 Monaten. Hat Wechsler Information Solution Ihre Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie Ihre Organisation nicht assessieren. Allgemeine Schulungen, etwa öffentliche Kurse, gelten nicht als Beratung. Diese Regel schützt die Glaubwürdigkeit der Zertifizierung.
+Nicht innerhalb von 24 Monaten. Hat Wechsler Information Solution Ihre Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie bei Ihrer Organisation kein Assessment durchführen. Allgemeine Schulungen, etwa öffentliche Kurse, gelten nicht als Beratung. Diese Regel schützt die Glaubwürdigkeit der Zertifizierung.
 
 Siehe [Unterstützung](./support.de.md) und [Governance](./governance.md#impartiality) (Englisch).
 
@@ -174,9 +188,9 @@ Zertifizierte Organisationen werden im öffentlichen [ACP-Zertifizierungsregiste
 
 ## Was kostet ein Assessment?
 
-Die Kosten richten sich nach dem Aufwand. Nach einem kostenlosen und unverbindlichen Vorgespräch erhalten Sie ein schriftliches Angebot, bevor irgendeine Arbeit beginnt. Die Kosten hängen nicht vom Ergebnis des Assessments oder vom Zertifizierungsentscheid ab.
+Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen, auch für das offizielle Assessment nach Grösse der Organisation, finden Sie auf der Seite [Unterstützung und Preise](https://acp.videotrainer.ch/unterstuetzung.html).
 
-Preise auf Anfrage: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+Nach einem kostenlosen und unverbindlichen Vorgespräch erhalten Sie ein schriftliches Angebot, bevor irgendeine Arbeit beginnt. Verbindlich ist erst dieses Angebot. Die Kosten hängen nicht vom Ergebnis des Assessments oder vom Zertifizierungsentscheid ab.
 
 ## Wovon hängt der Aufwand ab?
 
