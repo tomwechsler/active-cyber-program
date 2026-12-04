@@ -9,7 +9,7 @@ Short explanations of terms used in the ACP framework, the assessment questionna
 | Assessment | A structured review of how well an organization implements the ACP controls. In an official ACP assessment, each score must be supported by evidence. |
 | Backup (offline, immutable) | A copy of data that can be restored after loss or an attack. An offline copy is disconnected from the network; an immutable copy cannot be changed or deleted for a defined period. Both protect backups against ransomware. |
 | Business continuity and disaster recovery | Plans that keep critical business processes running during a disruption (business continuity) and restore IT systems afterwards (disaster recovery). |
-| Business impact analysis (BIA) | Analysis of which business processes, data and systems are most important and what a disruption would cost. It is the basis for deciding how long they may be unavailable at most (RTO) and how much data may be lost (RPO). |
+| Business impact analysis (BIA) | Analysis of which business processes, data and systems are most important and what consequences a disruption would have. It is the basis for deciding how long they may be unavailable at most (RTO) and how much data may be lost (RPO). |
 | CEO fraud | Fraud in which criminals pose as a manager or supplier, usually by email or phone, to trigger an urgent payment or a change of bank details. |
 | Control | A concrete security measure evaluated by ACP, for example "Multi-factor authentication is used". Each control receives a score from 0 to 3. |
 | Critical domain | An ACP domain that must reach a score of at least 2.00 for certification. |
@@ -35,7 +35,7 @@ Short explanations of terms used in the ACP framework, the assessment questionna
 | Phishing | Fraudulent emails or messages that aim to steal passwords, money or data, or to install malware. |
 | Prompt injection | Attack in which manipulated input causes an AI system to ignore its rules or reveal data. |
 | Ransomware | Malware that encrypts data and demands a ransom, often combined with data theft. |
-| Risk appetite | How much risk management deliberately accepts. It determines at what point measures are required. Only management can decide this. |
+| Risk appetite | How much risk the management deliberately accepts. It determines at what point measures are required. Only management can decide this. |
 | RTO / RPO | Recovery time objective: how long a system may be unavailable. Recovery point objective: how much data loss, measured in time, is acceptable. |
 | SBOM (software bill of materials) | List of all components of a software product, including libraries from third parties. It shows quickly whether a newly known vulnerability affects the product. |
 | Segmentation | Dividing a network into separate zones, for example for servers, clients, guests and devices, so that an attack cannot spread freely. |

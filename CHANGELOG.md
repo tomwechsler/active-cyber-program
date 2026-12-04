@@ -6,6 +6,25 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.5.1] - 2026-12-04
+
+Corrections after a sentence-by-sentence review. Controls, guiding questions, scoring and certification requirements are unchanged.
+
+### Fixed
+- German author page: grammar in the sentence on the separation of consulting and certification
+- Governance, continuity: the registry is then no longer updated; the valid-until date of each entry shows whether a certificate is still valid
+- Overview: the target group is "small and medium-sized organizations", which includes smaller public sector organizations such as municipalities
+- FAQ (English and German), very small organizations: the certification requirements are stated completely, including evidence; "a score of 1 is normal" replaced by "a low score is common"
+- Glossary: the entry on risk appetite can no longer be misread; the business impact analysis is about the consequences of a disruption, not only its cost (English and German)
+
+### Changed
+- Wording: remaining statements that a document "ensures" a result replaced by more precise wording (principles, assessment process, governance, self-assessment guide in English and German)
+- American English spelling in ACP's own text: "fulfillment" (questionnaire 1.3, control mapping) and "program" (DORA overview); quoted titles of DORA, NIS2 and ISO keep their original spelling
+- German README: the trademark policy is consistently called "Richtlinie zur Nutzung von Marke und Zertifizierung"
+- Version references, examples and registry refer to framework version 2.5.1; questionnaire PDFs regenerated
+
+---
+
 ## [2.5] - 2026-12-04
 
 ### Added
@@ -16,7 +35,7 @@ The purpose of this changelog is to provide transparency regarding updates to th
 - Questionnaire (English and German): field for the assessment scope in the assessment information
 
 ### Changed
-- Questionnaire (English and German): new guiding questions. 1.3: management knows which security tasks are delegated to the IT team or the IT service provider and how it oversees their fulfilment. 5.4: servers, network devices and backup media are protected against unauthorized physical access. 8.7: single points of failure of the critical systems are known (e.g., internet connection, firewall, server, power supply), and it is clear how quickly a replacement is available. The evidence hints are extended accordingly. Score levels and scoring rules are unchanged; because the weakest essential aspect determines the score, assessments of these controls can become somewhat stricter. Questionnaire PDFs regenerated
+- Questionnaire (English and German): new guiding questions. 1.3: management knows which security tasks are delegated to the IT team or the IT service provider and how it oversees their fulfillment. 5.4: servers, network devices and backup media are protected against unauthorized physical access. 8.7: single points of failure of the critical systems are known (e.g., internet connection, firewall, server, power supply), and it is clear how quickly a replacement is available. The evidence hints are extended accordingly. Score levels and scoring rules are unchanged; because the weakest essential aspect determines the score, assessments of these controls can become somewhat stricter. Questionnaire PDFs regenerated
 - Control mapping: 1.3 additionally mapped to NIST CSF GV.SC-02, 5.4 to ISO/IEC 27001 A.7.2, A.7.3 and A.7.8 and to NIST CSF PR.AA-06, and 8.7 to ISO/IEC 27001 A.7.11. The mapping now references 74 of 106 NIST CSF 2.0 subcategories. Topics not covered: the row on physical and environmental security lists only what ACP does not assess. Reference index: the Annex A controls A.7 are listed individually and A.8.25 separately
 - Control mapping: the NIS2 note names the implementation laws in Germany (NIS-2-Umsetzungsgesetz) and Austria (NISG 2026); the note for Switzerland states that the sector-specific ICT minimum standards are mandatory for electricity and gas and that ACP does not replace them; the status of the NIST AI RMF revision was checked in December 2026
 - Certificate template and example certification: the overall score and the maturity level are no longer shown on the certificate. The certificate confirms that the requirements are met; scores and the maturity level are documented in the assessment report. Certification rules and trust label updated accordingly

@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: b409108ed8ba1c33 -->
+<!-- translation-of: docs/faq.md | source-sha256: 0d610ed95d016cd8 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -27,7 +27,7 @@ Kleine Organisationen brauchen keine umfangreiche Dokumentation. Kurze, klare Re
 
 Ja. In kleinen Organisationen setzt oft der IT-Dienstleister viele Controls um, etwa Multi-Faktor-Authentifizierung, Patching, Backups oder Überwachung. Beziehen Sie ihn in die Selbstbewertung ein und lassen Sie sich die Nachweise zeigen.
 
-Einige Controls sind für sehr kleine Organisationen anspruchsvoll, etwa die Überwachung des Netzwerkverkehrs (7.4) oder die Netzwerkzugangskontrolle (7.6). Ein Score von 1 ist dort normal. Er verhindert keine Zertifizierung, solange der Gesamtscore und die kritischen Domänen mindestens 2.00 erreichen und kein Knock-out-Control mit 0 bewertet ist. Controls, deren Thema es in Ihrer Organisation nicht gibt, zum Beispiel ein WLAN, können Sie als N/A markieren.
+Einige Controls sind für sehr kleine Organisationen anspruchsvoll, etwa die Überwachung des Netzwerkverkehrs (7.4) oder die Netzwerkzugangskontrolle (7.6). Ein tiefer Score ist dort häufig. Für sich allein verhindert er keine Zertifizierung: Entscheidend ist, dass der Gesamtscore und jede kritische Domäne mindestens 2.00 erreichen, kein Knock-out-Control mit 0 bewertet ist und alle Bewertungen mit Nachweisen belegt sind. Controls, deren Thema es in Ihrer Organisation nicht gibt, zum Beispiel ein WLAN, können Sie als N/A markieren.
 
 ## Wer ist verantwortlich, wenn unsere IT ausgelagert ist?
 

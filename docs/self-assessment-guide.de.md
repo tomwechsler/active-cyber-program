@@ -1,4 +1,4 @@
-<!-- translation-of: docs/self-assessment-guide.md | source-sha256: b1ad3adca3cd65e0 -->
+<!-- translation-of: docs/self-assessment-guide.md | source-sha256: 244ff375e300d5e5 -->
 # Leitfaden zur ACP-Selbstbewertung
 
 > Übersetzung der englischen Fassung (`docs/self-assessment-guide.md`). Bei Abweichungen gilt die englische Fassung.
@@ -43,7 +43,7 @@ Das kann sein:
 * bestimmte IT-Systeme oder Umgebungen
 * Cloud- oder lokale Infrastruktur
 
-Ein klar festgelegter Umfang sorgt für aussagekräftige Ergebnisse.
+Ein klar festgelegter Umfang ist die Grundlage für aussagekräftige Ergebnisse.
 
 ---
 

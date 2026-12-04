@@ -2,7 +2,7 @@
 
 This document describes the path from the first contact to an **Active Cyber Program (ACP) Certification** and what happens during the validity period.
 
-The process ensures a **structured, transparent, and consistent evaluation** of an organization's cybersecurity program.
+The process is designed for a **structured, transparent, and consistent evaluation** of an organization's cybersecurity program.
 
 The rules referred to in this document are defined in:
 

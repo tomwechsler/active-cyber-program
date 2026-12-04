@@ -143,11 +143,11 @@ Only assessments performed under the authority of Wechsler Information Solution 
 
 # Target Organizations
 
-The ACP framework is designed mainly for small and medium-sized enterprises (SMEs), for example:
+The ACP framework is designed mainly for small and medium-sized organizations, for example:
 
-* companies in all industries, including technology companies
+* small and medium-sized enterprises (SMEs) in all industries, including technology companies
 * IT service providers
-* public sector organizations
+* smaller public sector organizations, such as municipalities
 * suppliers in security-sensitive industries
 
 Larger organizations can also apply ACP. Requirements are applied proportionately: small organizations do not need extensive documentation.

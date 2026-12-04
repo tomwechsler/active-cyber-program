@@ -40,7 +40,7 @@ This may include:
 * IT systems or environments
 * cloud or on-premise infrastructure
 
-A clearly defined scope ensures meaningful results.
+A clearly defined scope is the basis for meaningful results.
 
 ---
 

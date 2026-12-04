@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: ba77344c93878f2d -->
+<!-- translation-of: README.md | source-sha256: 7e81b5835e13e038 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.5-blue" alt="Framework-Version ACP 2.5">
+  <img src="https://img.shields.io/badge/framework-ACP%202.5.1-blue" alt="Framework-Version ACP 2.5.1">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="Lizenz CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Herausgeber Wechsler Information Solution">
@@ -151,7 +151,7 @@ active-cyber-program/
 
 ## Version, Feedback und Kontakt
 
-Aktuelle Version: **ACP Framework Version 2.5**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
+Aktuelle Version: **ACP Framework Version 2.5.1**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
@@ -168,6 +168,6 @@ Die Dokumentation des ACP-Frameworks steht unter der Lizenz [Creative Commons Na
 * Veränderte Fassungen des Frameworks selbst dürfen nicht verbreitet werden.
 * Die Skripte in `tools/` sind von dieser Lizenz nicht erfasst. Sie dürfen ausgeführt werden, um dieses Repository zu erstellen und zu prüfen; alle weiteren Rechte sind vorbehalten.
 
-Die Namen «Active Cyber Program» und «ACP», das ACP-Logo, die ACP-Zertifizierung und das ACP Trust Label sind von dieser Lizenz nicht erfasst. Ihre Verwendung regelt die [Richtlinie zur Verwendung von Marke und Zertifizierung](./docs/trademark.md) (Englisch).
+Die Namen «Active Cyber Program» und «ACP», das ACP-Logo, die ACP-Zertifizierung und das ACP Trust Label sind von dieser Lizenz nicht erfasst. Ihre Verwendung regelt die [Richtlinie zur Nutzung von Marke und Zertifizierung](./docs/trademark.md) (Englisch).
 
 Massgeblich ist der englische Lizenztext: [LICENSE](./LICENSE).

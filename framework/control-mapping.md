@@ -232,7 +232,7 @@ The following table shows how the NIS2 cybersecurity risk-management and governa
 
 This overview summarizes the mapping above at the level of the 22 NIST CSF 2.0 categories. It shows which ACP controls relate to each category and how many of the category's subcategories are referenced in the mapping.
 
-The number of referenced subcategories shows the breadth of the mapping, not the degree of fulfilment. ACP is a practical framework for small and medium-sized organizations and deliberately does not cover every subcategory.
+The number of referenced subcategories shows the breadth of the mapping, not the degree of fulfillment. ACP is a practical framework for small and medium-sized organizations and deliberately does not cover every subcategory.
 
 | Function | Category | ACP controls | Subcategories referenced | Not addressed by ACP (examples) |
 | -------- | -------- | ------------ | ------------------------ | ------------------------------- |
@@ -379,7 +379,7 @@ ACP is designed for small and medium-sized organizations. An ACP Certification *
 | Art. 13 | Learning and evolving, security awareness and training (Art. 13(6)) | 9.5, 10.1, 10.5 | Partial – assessed at a basic level |
 | Art. 14 | Communication | 8.8 | Partial – crisis communication only |
 | Art. 17–19 | ICT-related incident management, classification and reporting of major incidents to authorities | 3.5, 9.4, 9.5, 9.6 | Partial – DORA classification criteria and reporting templates are not assessed |
-| Art. 24–25 | Digital operational resilience testing | 8.4, 8.7, 10.3 | Partial – no structured testing programme required |
+| Art. 24–25 | Digital operational resilience testing | 8.4, 8.7, 10.3 | Partial – no structured testing program required |
 | Art. 26–27 | Advanced testing based on threat-led penetration testing (TLPT) | – | Not covered |
 | Art. 28 | ICT third-party risk: policy, register of information (Art. 28(3)), exit strategies (Art. 28(8)) | 2.6 | Partial – register of information and exit strategies are not required |
 | Art. 29 | ICT concentration risk | – | Not covered |
@@ -396,7 +396,7 @@ Many small and medium-sized organizations are affected by DORA indirectly, as IC
 | Art. 30(2)(b) | Name the locations of service provision and data processing and notify changes in advance | 2.6 |
 | Art. 30(2)(d) | Return data in an easily accessible format, also at the end of the contract | 2.6 |
 | Art. 30(2)(f) | Assist the customer in ICT incidents related to the service | 9.6 |
-| Art. 30(2)(i) | Participate in the customer's security awareness programmes and training where agreed | – |
+| Art. 30(2)(i) | Participate in the customer's security awareness programs and training where agreed | – |
 | Art. 30(3)(c) | Implement and test business contingency plans (for critical or important functions) | 8.7 |
 | Art. 30(3)(d) | Participate in the customer's threat-led penetration testing | 10.3 |
 | Art. 30(3)(e) | Grant access, inspection and audit rights | 2.6 |

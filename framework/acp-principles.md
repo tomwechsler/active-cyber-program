@@ -42,7 +42,7 @@ Cybersecurity should be guided by risk management.
 
 Organizations must identify and evaluate cyber risks and prioritize security measures based on potential impact and likelihood.
 
-Risk-driven security ensures that cybersecurity investments focus on protecting critical assets and operations.
+Risk-driven security helps to focus cybersecurity investments on protecting critical assets and operations.
 
 ---
 
@@ -59,7 +59,7 @@ Evidence may include:
 * system configurations
 * monitoring reports
 
-Evidence-based assessment ensures transparency and objectivity.
+Evidence-based assessment makes results transparent and verifiable.
 
 ---
 

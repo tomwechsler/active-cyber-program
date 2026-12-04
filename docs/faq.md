@@ -24,7 +24,7 @@ Small organizations do not need extensive documentation. Short, clear rules are 
 
 Yes. In small organizations, the IT service provider often implements many controls, for example multi-factor authentication, patching, backups or monitoring. Involve the provider in the self-assessment and ask to be shown the evidence.
 
-Some controls are demanding for very small organizations, for example network traffic monitoring (7.4) or network access control (7.6). A score of 1 is normal there. It does not prevent certification as long as the overall score and the critical domains reach at least 2.00 and no knock-out control is scored 0. Controls whose subject does not exist in your organization, for example a wireless network, can be marked N/A.
+Some controls are demanding for very small organizations, for example network traffic monitoring (7.4) or network access control (7.6). A low score is common there. On its own, it does not prevent certification: what counts is that the overall score and every critical domain reach at least 2.00, that no knock-out control is scored 0 and that all scores are supported by evidence. Controls whose subject does not exist in your organization, for example a wireless network, can be marked N/A.
 
 ## Who is accountable if our IT is outsourced?
 

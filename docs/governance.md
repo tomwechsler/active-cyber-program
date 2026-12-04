@@ -84,7 +84,7 @@ Authorized assessors must follow:
 
 # Impartiality
 
-Wechsler Information Solution provides consulting, training and ACP certification. The following rules ensure that certification decisions remain impartial.
+Wechsler Information Solution provides consulting, training and ACP certification. The following rules are intended to keep certification decisions impartial.
 
 ## Cooling-off Period
 
@@ -120,6 +120,7 @@ ACP currently depends on one person. This section states openly what happens if 
 
 * Valid certificates remain valid until their expiry date. No new certificates are issued and no certificates are renewed.
 * Annual confirmations and notifications can then no longer be processed. Certified organizations should plan in good time how they will demonstrate their cybersecurity after the expiry date.
+* The certification registry is then no longer updated. The valid-until date of each entry shows whether a certificate is still valid.
 * The framework, the questionnaire and the certification registry remain publicly available in this repository. The framework may still be used for internal assessments under its license (CC BY-ND 4.0). The license does not allow others to publish modified versions.
 * The self-assessment web app may no longer be available. The questionnaire is also available as a PDF in `templates/`.
 

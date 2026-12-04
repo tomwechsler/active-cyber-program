@@ -1,4 +1,4 @@
-<!-- translation-of: docs/glossary.md | source-sha256: de4bf0e55c94fd09 -->
+<!-- translation-of: docs/glossary.md | source-sha256: 952065b3f007e235 -->
 # ACP-Glossar
 
 > Übersetzung der englischen Fassung (`docs/glossary.md`). Bei Abweichungen gilt die englische Fassung.
@@ -11,7 +11,7 @@ Kurze Erklärungen der Begriffe, die im ACP-Framework, im Fragenkatalog und in d
 | Assessment | Strukturierte Prüfung, wie gut eine Organisation die ACP-Controls umsetzt. Bei einem offiziellen ACP-Assessment muss jede Bewertung mit Nachweisen belegt sein. |
 | Backup (offline, unveränderbar) | Kopie von Daten, die nach einem Verlust oder Angriff wiederhergestellt werden kann. Eine Offline-Kopie ist vom Netzwerk getrennt, eine unveränderbare Kopie kann während einer festgelegten Zeit weder geändert noch gelöscht werden. Beides schützt Backups vor Ransomware. |
 | Business Continuity und Disaster Recovery | Pläne, mit denen kritische Geschäftsprozesse während einer Störung weiterlaufen (Business Continuity) und IT-Systeme danach wiederhergestellt werden (Disaster Recovery). |
-| Business-Impact-Analyse (BIA) | Analyse, welche Geschäftsprozesse, Daten und Systeme am wichtigsten sind und was ein Ausfall kosten würde. Sie ist die Grundlage für den Entscheid, wie lange sie höchstens ausfallen (RTO) und wie viele Daten verloren gehen dürfen (RPO). |
+| Business-Impact-Analyse (BIA) | Analyse, welche Geschäftsprozesse, Daten und Systeme am wichtigsten sind und welche Folgen ein Ausfall hätte. Sie ist die Grundlage für den Entscheid, wie lange sie höchstens ausfallen (RTO) und wie viele Daten verloren gehen dürfen (RPO). |
 | CEO-Fraud | Betrug, bei dem sich Kriminelle als Vorgesetzte oder Lieferanten ausgeben, meist per E-Mail oder Telefon, um eine dringende Zahlung oder eine Änderung der Bankverbindung auszulösen. |
 | Control | Konkrete Sicherheitsmassnahme, die ACP bewertet, zum Beispiel «Multi-Faktor-Authentifizierung wird eingesetzt». Jedes Control erhält eine Bewertung von 0 bis 3. |
 | Cyber Resilience Act (CRA) | EU-Verordnung zur Cybersicherheit von Produkten mit digitalen Elementen, etwa Software und vernetzten Geräten. Die Meldepflichten für Hersteller gelten seit dem 11. September 2026, die übrigen Anforderungen ab dem 11. Dezember 2027. |
