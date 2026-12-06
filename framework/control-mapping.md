@@ -353,9 +353,9 @@ Attacks on models and training data (Cl. 6.2 to 6.8, for example data poisoning,
 
 ## Further References
 
-* **ISO/IEC 23894:2023** provides guidance on AI risk management based on ISO 31000. It supports 11.1 (inventory of AI development and use, Cl. 6.3.1), 11.2 (AI risk assessment, with a catalogue of risk sources in Annex B) and 11.6 (monitoring, review and recording, Cl. 6.6, 6.7). Its broader objectives, such as fairness or environmental impact (Annex A), are outside the scope of ACP.
+* **ISO/IEC 23894:2023** provides guidance on AI risk management based on ISO 31000. It supports 11.1 (inventory of AI development and use, Cl. 6.3.1), 11.2 (AI risk assessment, with a catalog of risk sources in Annex B) and 11.6 (monitoring, review and recording, Cl. 6.6, 6.7). Its broader objectives, such as fairness or environmental impact (Annex A), are outside the scope of ACP.
 * **MITRE ATLAS** is a knowledge base of attack techniques against AI systems. It is useful for threat modelling and for testing own AI applications (11.2). It is not mapped to individual controls because it describes attack techniques, not requirements.
-* **BSI AIC4** is a criteria catalogue for providers of AI cloud services, building on BSI C5. It is not mapped because it addresses providers; an AIC4 attestation can serve as evidence when assessing an AI provider (11.8).
+* **BSI AIC4** is a criteria catalog for providers of AI cloud services, building on BSI C5. It is not mapped because it addresses providers; an AIC4 attestation can serve as evidence when assessing an AI provider (11.8).
 
 ---
 
@@ -545,7 +545,7 @@ NIS2 titles are given in short form. ISO/IEC 27001 clauses and controls are list
 | A.7.11 | Supporting utilities |
 | A.7.12 – A.7.13 | Cabling security; equipment maintenance |
 | A.7.14 | Secure disposal or re-use of equipment |
-| A.8.1 | User endpoint devices |
+| A.8.1 | User end point devices |
 | A.8.2 | Privileged access rights |
 | A.8.3 | Information access restriction |
 | A.8.4 | Access to source code |

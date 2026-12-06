@@ -13,7 +13,7 @@ Short explanations of terms used in the ACP framework, the assessment questionna
 | CEO fraud | Fraud in which criminals pose as a manager or supplier, usually by email or phone, to trigger an urgent payment or a change of bank details. |
 | Control | A concrete security measure evaluated by ACP, for example "Multi-factor authentication is used". Each control receives a score from 0 to 3. |
 | Critical domain | An ACP domain that must reach a score of at least 2.00 for certification. |
-| Cyber Resilience Act (CRA) | EU regulation on the cybersecurity of products with digital elements, such as software and connected devices. Its reporting obligations for manufacturers apply since 11 September 2026, the other requirements from 11 December 2027. |
+| Cyber Resilience Act (CRA) | EU regulation on the cybersecurity of products with digital elements, such as software and connected devices. Its reporting obligations for manufacturers have applied since 11 September 2026; the other requirements apply from 11 December 2027. |
 | Data loss prevention (DLP) | Technical measures that detect or prevent sensitive data from leaving the organization, for example by email, upload or AI tools. |
 | Deepfake | Realistic but fake audio, images or videos created with AI, for example the imitated voice of a manager on the phone. |
 | DORA | Digital Operational Resilience Act: EU regulation on the digital operational resilience of financial entities, applicable since 17 January 2025. |

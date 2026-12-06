@@ -1,4 +1,4 @@
-<!-- translation-of: docs/glossary.md | source-sha256: 952065b3f007e235 -->
+<!-- translation-of: docs/glossary.md | source-sha256: 52d4a66ec4d3d676 -->
 # ACP-Glossar
 
 > Übersetzung der englischen Fassung (`docs/glossary.md`). Bei Abweichungen gilt die englische Fassung.

@@ -6,6 +6,20 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.5.3] - 2026-12-06
+
+Corrections of titles and spelling. Controls, guiding questions, scoring and certification requirements are unchanged.
+
+### Fixed
+- Control mapping, reference index: the title of ISO/IEC 27001:2022 control A.8.1 is "User end point devices"
+- Control mapping: American English spelling "catalog" in ACP's own text
+- English glossary, Cyber Resilience Act: grammar of the sentence on the reporting obligations
+
+### Changed
+- Version references, examples and registry refer to framework version 2.5.3; questionnaire PDFs regenerated
+
+---
+
 ## [2.5.2] - 2026-12-06
 
 Additions after a complete review of the repository. Controls, guiding questions, scoring and certification requirements are unchanged.
