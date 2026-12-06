@@ -17,7 +17,7 @@ Headquarters: Munich, Germany
 
 Assessment Date: 14 December 2026  
 Assessment Scope: Corporate IT infrastructure and operational processes  
-Framework Version: ACP 2.5.1  
+Framework Version: ACP 2.5.2  
 
 ---
 

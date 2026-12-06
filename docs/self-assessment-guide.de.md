@@ -1,4 +1,4 @@
-<!-- translation-of: docs/self-assessment-guide.md | source-sha256: 244ff375e300d5e5 -->
+<!-- translation-of: docs/self-assessment-guide.md | source-sha256: 735e3f3689b2bd26 -->
 # Leitfaden zur ACP-Selbstbewertung
 
 > Übersetzung der englischen Fassung (`docs/self-assessment-guide.md`). Bei Abweichungen gilt die englische Fassung.
@@ -53,10 +53,14 @@ Bestimmen Sie die wichtigsten Personen, die mit Cybersecurity zu tun haben.
 
 Typische Rollen:
 
+* Geschäftsleitung, mindestens für die Governance (Domäne 1) und für die Entscheide zu Risiko und Ausfallzeiten
 * IT-Leitung
+* IT-Dienstleister, wenn der IT-Betrieb ausgelagert ist
 * Sicherheitsverantwortliche
 * Systemadministratoren
 * Vertreterinnen und Vertreter der Fachbereiche
+
+Aufgaben lassen sich delegieren, die Verantwortung nicht: Sie bleibt bei der Geschäftsleitung.
 
 ---
 

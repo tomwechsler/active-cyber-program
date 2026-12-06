@@ -6,6 +6,19 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.5.2] - 2026-12-06
+
+Additions after a complete review of the repository. Controls, guiding questions, scoring and certification requirements are unchanged.
+
+### Added
+- Control mapping, note for Switzerland: the Cybersecurity and Resilience Method (CSRM 1.0) and the Cyber Resilience Assessment (CyRA) published by the Federal Office for Cybersecurity (BACS) in December 2026, and how ACP relates to them
+
+### Changed
+- Self-assessment guide (English and German), step 2: management and, if IT operations are outsourced, the IT service provider are named as typical participants; accountability remains with management
+- Version references, examples and registry refer to framework version 2.5.2; questionnaire PDFs regenerated
+
+---
+
 ## [2.5.1] - 2026-12-04
 
 Corrections after a sentence-by-sentence review. Controls, guiding questions, scoring and certification requirements are unchanged.

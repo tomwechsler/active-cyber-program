@@ -50,10 +50,14 @@ Identify key stakeholders involved in cybersecurity.
 
 Typical roles include:
 
+* management, at least for governance (Domain 1) and for decisions on risk and downtime
 * IT management
+* the IT service provider, if IT operations are outsourced
 * security responsible persons
 * system administrators
 * business representatives
+
+Tasks can be delegated, accountability cannot: it remains with management.
 
 ---
 
