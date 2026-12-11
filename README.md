@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.5.3-blue" alt="Framework version ACP 2.5.3">
+  <img src="https://img.shields.io/badge/framework-ACP%202.6-blue" alt="Framework version ACP 2.6">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="License CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Maintainer Wechsler Information Solution">
@@ -106,6 +106,8 @@ Organizations that meet the requirements receive the ACP Certification for 24 mo
 
 The ACP Certification is issued only by Wechsler Information Solution. It is not accredited and does not constitute ISO/IEC 27001 certification or NIS2 compliance. Anyone may use the framework for internal assessments, but may not issue ACP certifications.
 
+The first authorized ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once Wechsler Information Solution has authorized them; until then, all assessments are performed by Wechsler Information Solution. Certification decisions always remain with Wechsler Information Solution.
+
 [Assessment and certification process](./docs/assessment-process.md) · [Certification rules](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Certification Registry](./certifications/registry.md)
 
 ---
@@ -148,7 +150,7 @@ active-cyber-program/
 
 ## Version, Feedback and Contact
 
-Current version: **ACP Framework Version 2.5.3**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
+Current version: **ACP Framework Version 2.6**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
 
 Questions, suggestions and experience from practice are welcome: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

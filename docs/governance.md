@@ -44,7 +44,7 @@ Only assessments performed under the authority of **Wechsler Information Solutio
 
 ACP assessments are conducted by authorized assessors following the ACP methodology.
 
-**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). There are no authorized partners yet.
+**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). The first authorized ACP partner, crOSS Technologies, has no authorized assessors yet (see Authorized Partners below).
 
 Assessors may include:
 
@@ -71,6 +71,12 @@ Partners perform assessments with their own authorized assessors. Wechsler Infor
 
 Authorized partners may use the **ACP Partner** label for the duration of the partner agreement.
 
+Current partners:
+
+| Partner | Location | Partner since | Official ACP assessments |
+| ------- | -------- | ------------- | ------------------------ |
+| [crOSS Technologies UG (haftungsbeschränkt)](https://cross-technologies.de/) | Hüttlingen, Germany | December 2026 | Not yet: possible once its assessors have been authorized |
+
 ## Assessor Obligations
 
 Authorized assessors must follow:
@@ -90,7 +96,7 @@ Wechsler Information Solution provides consulting, training and ACP certificatio
 
 An assessor must not assess an organization if the assessor or the assessor's organization has provided **consulting** on the design, implementation or operation of that organization's cybersecurity program within the **previous 24 months**.
 
-Consulting includes support in remediating findings of an ACP assessment.
+Consulting includes support in remediating findings of an ACP assessment. For this rule, operating IT systems or security controls for the organization, for example as its IT service provider, also counts as consulting. An authorized partner therefore cannot assess organizations whose IT it operates.
 
 General training, such as public courses or training not tailored to the design of the organization's cybersecurity program, is not considered consulting.
 

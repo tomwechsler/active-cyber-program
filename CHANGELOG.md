@@ -6,6 +6,23 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.6] - 2026-12-11
+
+The first authorized ACP partner. Controls, guiding questions, scoring and certification requirements are unchanged.
+
+### Added
+- Governance: list of the current authorized ACP partners. The first partner is crOSS Technologies UG (haftungsbeschränkt), Hüttlingen, Germany. Its assessors can perform official assessments once they have been authorized; until then, all assessments are performed by Wechsler Information Solution.
+- Trademark and certification usage: rules for the designation "ACP Partner" and the ACP Partner label
+- README (English and German), FAQ (English and German) and assessment process: the first ACP partner
+
+### Changed
+- Governance, impartiality: operating IT systems or security controls for an organization, for example as its IT service provider, counts as consulting for the 24-month rule. An authorized partner therefore cannot assess organizations whose IT it operates. The FAQ for IT service providers (English and German) says so.
+- Trust Label: the ACP Partner label describes an organization with a partner agreement that may perform ACP assessments with its authorized assessors
+- Trademark and certification usage: the ACP Trust Label for certified organizations is the variant "ACP Certified"
+- Version references, examples and registry refer to framework version 2.6; questionnaire PDFs regenerated
+
+---
+
 ## [2.5.3] - 2026-12-06
 
 Corrections of titles and spelling. Controls, guiding questions, scoring and certification requirements are unchanged.

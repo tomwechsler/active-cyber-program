@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: e8bf4f7824e147af -->
+<!-- translation-of: README.md | source-sha256: 4c00665659a60b38 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.5.3-blue" alt="Framework-Version ACP 2.5.3">
+  <img src="https://img.shields.io/badge/framework-ACP%202.6-blue" alt="Framework-Version ACP 2.6">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="Lizenz CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Herausgeber Wechsler Information Solution">
@@ -109,6 +109,8 @@ Organisationen, die die Anforderungen erfüllen, erhalten die ACP-Zertifizierung
 
 Die ACP-Zertifizierung stellt ausschliesslich Wechsler Information Solution aus. Sie ist nicht akkreditiert und ist weder eine ISO/IEC-27001-Zertifizierung noch ein Nachweis der NIS2-Konformität. Alle dürfen das Framework für interne Assessments nutzen, aber keine ACP-Zertifizierungen ausstellen.
 
+Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Die Assessoren von crOSS Technologies können offizielle Assessments durchführen, sobald Wechsler Information Solution sie autorisiert hat; bis dahin führt Wechsler Information Solution alle Assessments durch. Über die Zertifizierung entscheidet immer Wechsler Information Solution.
+
 [Ablauf von Assessment und Zertifizierung](./docs/assessment-process.md) · [Zertifizierungsregeln](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Zertifizierungsregister](./certifications/registry.md)
 
 ---
@@ -151,7 +153,7 @@ active-cyber-program/
 
 ## Version, Feedback und Kontakt
 
-Aktuelle Version: **ACP Framework Version 2.5.3**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
+Aktuelle Version: **ACP Framework Version 2.6**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

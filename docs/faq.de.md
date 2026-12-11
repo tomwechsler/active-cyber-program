@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: 0d610ed95d016cd8 -->
+<!-- translation-of: docs/faq.md | source-sha256: 292c2ffb846d21c5 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -41,7 +41,7 @@ Siehe [Prinzipien](../framework/acp-principles.md) (Englisch).
 
 Gehen Sie die Selbstbewertung gemeinsam mit Ihrem Kunden durch und legen Sie pro Control die Nachweise vor. Die Bewertungshilfe im [Fragenkatalog](../assessment/assessment-questionnaire.de.md) nennt unter «Zeigen lassen», was typischerweise vorgelegt wird. So wird Ihre Arbeit nachvollziehbar, und Sie haben eine gemeinsame Grundlage, um die nächsten Schritte zu planen.
 
-Wenn Sie Ihre eigene Arbeit bewerten, ist das Resultat kein unabhängiger Beweis, und das sollten Sie offen sagen. Sie dürfen angeben, dass Ihre Sicherheitsleistungen an ACP ausgerichtet sind. «ACP-zertifiziert» oder «ACP-konform» setzt eine gültige ACP-Zertifizierung voraus.
+Wenn Sie Ihre eigene Arbeit bewerten, ist das Resultat kein unabhängiger Beweis, und das sollten Sie offen sagen. Sie dürfen angeben, dass Ihre Sicherheitsleistungen an ACP ausgerichtet sind. «ACP-zertifiziert» oder «ACP-konform» setzt eine gültige ACP-Zertifizierung voraus. Auch ein autorisierter ACP-Partner darf bei Organisationen, deren IT er betreibt, kein offizielles Assessment durchführen (siehe [Governance](./governance.md#impartiality), Englisch).
 
 Siehe [Richtlinie zur Nutzung von Marke und Zertifizierung](./trademark.md) (Englisch).
 
@@ -69,7 +69,7 @@ Sie bestätigt, dass Ihre Organisation zum Zeitpunkt des Assessments ein aktives
 
 ## Wer steht hinter ACP?
 
-ACP wird von Wechsler Information Solution, Oberbuchsiten (Schweiz), entwickelt und gepflegt. Die Assessments führt derzeit Tom Wechsler durch.
+ACP wird von Wechsler Information Solution, Oberbuchsiten (Schweiz), entwickelt und gepflegt. Die Assessments führt derzeit Tom Wechsler durch. Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Dessen Assessoren können offizielle Assessments durchführen, sobald sie autorisiert sind. Über die Zertifizierung entscheidet immer Wechsler Information Solution.
 
 Siehe [Über den Autor](./author.de.md) und [Governance](./governance.md) (Englisch).
 

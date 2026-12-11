@@ -10,7 +10,7 @@ The rules referred to in this document are defined in:
 * `docs/certification.md`: validity, certification pending, obligations, suspension, withdrawal and appeals
 * `docs/governance.md`: assessors and impartiality
 
-All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution).
+All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). The first authorized ACP partner, crOSS Technologies, can perform assessments once its assessors have been authorized (see `docs/governance.md`).
 
 ---
 

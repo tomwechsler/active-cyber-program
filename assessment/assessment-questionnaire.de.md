@@ -1,4 +1,4 @@
-<!-- translation-of: assessment/assessment-questionnaire.md | source-sha256: 33f5167b0af45231 -->
+<!-- translation-of: assessment/assessment-questionnaire.md | source-sha256: 22a65711b20d6a0b -->
 # ACP-Fragenkatalog
 
 > Übersetzung der englischen Fassung (`assessment/assessment-questionnaire.md`). Bei Abweichungen gilt die englische Fassung.
@@ -7,7 +7,7 @@ Dieser Fragenkatalog unterstützt Assessoren und Organisationen bei der Durchfü
 
 Jede Zeile entspricht einem Control der ACP-Checkliste (`assessment/assessment-checklist.md`, Englisch). Die Control-IDs sind in beiden Sprachen identisch. Die Leitfragen helfen, **pro Control eine Bewertung** festzulegen. Die Fragen werden nicht einzeln bewertet.
 
-Framework-Version: **ACP 2.5.3**
+Framework-Version: **ACP 2.6**
 
 ---
 

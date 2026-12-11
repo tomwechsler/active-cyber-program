@@ -38,7 +38,7 @@ See [principles](../framework/acp-principles.md).
 
 Go through the self-assessment together with your customer and present the evidence for each control. The scoring guidance in the [questionnaire](../assessment/assessment-questionnaire.md) lists under "Show" what is typically presented. This makes your work transparent and gives you a shared basis for planning the next steps.
 
-If you assess your own work, the result is not independent proof, and you should say so openly. You may state that your security services are aligned with ACP. "ACP certified" or "ACP compliant" requires a valid ACP Certification.
+If you assess your own work, the result is not independent proof, and you should say so openly. You may state that your security services are aligned with ACP. "ACP certified" or "ACP compliant" requires a valid ACP Certification. Even an authorized ACP partner cannot perform an official assessment for organizations whose IT it operates (see [governance](./governance.md#impartiality)).
 
 See the [trademark and certification usage policy](./trademark.md).
 
@@ -66,7 +66,7 @@ It confirms that your organization operates an active cybersecurity program at t
 
 ## Who is behind ACP?
 
-ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler.
+ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler. The first authorized ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once they have been authorized. Certification decisions are always made by Wechsler Information Solution.
 
 See [author](./author.md) and [governance](./governance.md).
 

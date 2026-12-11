@@ -39,7 +39,7 @@ Unauthorized use of the ACP certification or representation as an ACP certificat
 
 # ACP Trust Label
 
-The **ACP Trust Label** may only be used by organizations that have received a valid **Active Cyber Program Certification**.
+The **ACP Trust Label** in the variant **ACP Certified** may only be used by organizations that have received a valid **Active Cyber Program Certification**.
 
 The trust label may be used in:
 
@@ -57,6 +57,14 @@ The trust label must not be:
 * used during suspension, after withdrawal, or after certification expiration
 * applied to organizational units outside the certified scope
 * used in a misleading manner
+
+---
+
+# ACP Partner
+
+Organizations with a written partner agreement with Wechsler Information Solution may call themselves "ACP Partner" and use the ACP Partner label for the duration of the agreement. The current partners are listed in `docs/governance.md`.
+
+The designation does not mean that the partner itself is ACP certified, and it does not entitle the partner to issue ACP certifications. Official ACP assessments may only be performed by the partner's authorized assessors. Certification decisions are always made by Wechsler Information Solution.
 
 ---
 
