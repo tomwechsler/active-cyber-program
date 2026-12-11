@@ -6,6 +6,22 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.6.1] - 2026-12-11
+
+New design of the ACP Trust Label and a template for the ACP Partner label. Controls, guiding questions, scoring and certification requirements are unchanged.
+
+### Added
+- Template for the ACP Partner label (`assets/acp-partner-label.svg`) with the partner name, the partner-since date and a reference to the list of ACP partners. It shows two linked rings instead of a check, because the label does not indicate that the partner is ACP certified.
+- Trust Label: required fields of the ACP Partner label and a minimum display width of 360 pixels for both labels
+- Trademark and certification usage: the partner name and the partner-since date are the only permitted changes to the ACP Partner label
+
+### Changed
+- ACP Trust Label (`assets/acp-trust-label.svg`) redesigned in the style of the ACP logo: a pulse line leads into the shield and becomes the check. Certificate ID, valid-until date and the reference to the ACP Certification Registry are unchanged.
+- README (English and German): the assets folder contains the trust and partner labels
+- Version references, examples and registry refer to framework version 2.6.1; questionnaire PDFs regenerated
+
+---
+
 ## [2.6] - 2026-12-11
 
 The first authorized ACP partner. Controls, guiding questions, scoring and certification requirements are unchanged.

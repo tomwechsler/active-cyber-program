@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.6-blue" alt="Framework version ACP 2.6">
+  <img src="https://img.shields.io/badge/framework-ACP%202.6.1-blue" alt="Framework version ACP 2.6.1">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="License CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Maintainer Wechsler Information Solution">
@@ -140,7 +140,7 @@ active-cyber-program/
 ├── examples/        example assessment and certification
 ├── certifications/  certification registry
 ├── legal/           assessment agreement template
-├── assets/          logo, framework diagram, trust label
+├── assets/          logo, framework diagram, trust and partner labels
 └── tools/           scripts to build the PDFs and check the translations
 ```
 
@@ -150,7 +150,7 @@ active-cyber-program/
 
 ## Version, Feedback and Contact
 
-Current version: **ACP Framework Version 2.6**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
+Current version: **ACP Framework Version 2.6.1**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
 
 Questions, suggestions and experience from practice are welcome: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

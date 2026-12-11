@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240" role="img" aria-labelledby="acp-partner-title acp-partner-desc">
+  <title id="acp-partner-title">ACP Partner Label</title>
+  <desc id="acp-partner-desc">ACP Partner label for organizations with a partner agreement with Wechsler Information Solution, with fields for the partner name and the partner-since date, verifiable in the list of ACP partners. It does not indicate that the partner itself is ACP certified.</desc>
+  <defs>
+    <linearGradient id="acp-partner-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16345a"/><stop offset="1" stop-color="#0b2240"/>
+    </linearGradient>
+    <linearGradient id="acp-partner-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7fb"/><stop offset="0.5" stop-color="#aab6c4"/><stop offset="1" stop-color="#e3e9f0"/>
+    </linearGradient>
+    <linearGradient id="acp-partner-core" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e2f5e"/><stop offset="0.5" stop-color="#0e2f5e"/><stop offset="0.5" stop-color="#1c5fbf"/><stop offset="1" stop-color="#2f86e8"/>
+    </linearGradient>
+    <linearGradient id="acp-partner-pulse" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="80" y2="0">
+      <stop offset="0" stop-color="#5cc8ff" stop-opacity="0.15"/><stop offset="0.9" stop-color="#5cc8ff"/><stop offset="1" stop-color="#5cc8ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "Segoe UI", "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="537" height="237" rx="18" fill="#ffffff" stroke="#16345a" stroke-width="3"/>
+  <path d="M1.5 19.5 a18 18 0 0 1 18 -18 H196 V238.5 H19.5 a18 18 0 0 1 -18 -18 Z" fill="url(#acp-partner-panel)"/>
+
+  <!-- shield in the style of the ACP logo -->
+  <path d="M120 52 C136 60 152 62 166 62 V112 C166 146 146 166 120 178 C94 166 74 146 74 112 V62 C88 62 104 60 120 52 Z" fill="url(#acp-partner-rim)"/>
+  <path d="M120 61 C134 68 147 70 158 70 V112 C158 141 141 158 120 169 C99 158 82 141 82 112 V70 C93 70 106 68 120 61 Z" fill="url(#acp-partner-core)"/>
+
+  <!-- the pulse line leads into two linked rings: partnership, deliberately no check -->
+  <path d="M14 122 H40 L48 104 L58 140 L66 116 L72 122 H80" fill="none" stroke="url(#acp-partner-pulse)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="rotate(-35 120 116)" fill="none" stroke-width="8">
+    <rect x="92" y="104" width="34" height="24" rx="12" stroke="#ffffff"/>
+    <rect x="114" y="104" width="34" height="24" rx="12" stroke="#5cc8ff"/>
+    <path d="M114 116 a12 12 0 0 1 12 -12" stroke="#ffffff"/>
+  </g>
+
+  <text x="224" y="60" fill="#16345a" style="font-size:30px;font-weight:800;letter-spacing:0.5px">ACP PARTNER</text>
+  <text x="225" y="83" fill="#4a5568" style="font-size:12.5px;letter-spacing:3px">ACTIVE CYBER PROGRAM</text>
+  <line x1="224" y1="101" x2="512" y2="101" stroke="#d5dce8" stroke-width="1.5"/>
+
+  <!-- fields: enter the partner name and the month in which the partner agreement began -->
+  <text x="224" y="126" fill="#4a5568" style="font-size:11.5px;letter-spacing:1.2px">PARTNER</text>
+  <text x="224" y="150" fill="#16345a" style="font-size:18.5px;font-weight:700">Partner name</text>
+  <text x="512" y="126" text-anchor="end" fill="#4a5568" style="font-size:11.5px;letter-spacing:1.2px">PARTNER SINCE</text>
+  <text x="512" y="150" text-anchor="end" fill="#16345a" style="font-size:18.5px;font-weight:700">YYYY-MM</text>
+
+  <line x1="224" y1="170" x2="512" y2="170" stroke="#d5dce8" stroke-width="1.5"/>
+  <text x="224" y="193" fill="#4a5568" style="font-size:12px">Verify in the list of ACP partners:</text>
+  <text x="224" y="213" fill="#16345a" textLength="284" lengthAdjust="spacingAndGlyphs" style="font-size:12.5px;font-weight:600">github.com/tomwechsler/active-cyber-program</text>
+</svg>

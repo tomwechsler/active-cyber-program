@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 4c00665659a60b38 -->
+<!-- translation-of: README.md | source-sha256: 466a59086af1fb56 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.6-blue" alt="Framework-Version ACP 2.6">
+  <img src="https://img.shields.io/badge/framework-ACP%202.6.1-blue" alt="Framework-Version ACP 2.6.1">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="Lizenz CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Herausgeber Wechsler Information Solution">
@@ -143,7 +143,7 @@ active-cyber-program/
 ├── examples/        Beispiel-Assessment und -Zertifikat
 ├── certifications/  Zertifizierungsregister
 ├── legal/           Vorlage für den Assessment-Vertrag
-├── assets/          Logo, Framework-Diagramm, Trust Label
+├── assets/          Logo, Framework-Diagramm, Trust Label und Partner-Label
 └── tools/           Skripte zum Erstellen der PDFs und zum Prüfen der Übersetzungen
 ```
 
@@ -153,7 +153,7 @@ active-cyber-program/
 
 ## Version, Feedback und Kontakt
 
-Aktuelle Version: **ACP Framework Version 2.6**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
+Aktuelle Version: **ACP Framework Version 2.6.1**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
