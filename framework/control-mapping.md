@@ -29,7 +29,7 @@ The mapping helps organizations to:
 * DORA is not shown in the domain tables because its articles are broader than individual controls. The [DORA overview](#dora-overview) lists the ACP controls for each DORA article.
 * Control IDs refer to the ACP assessment checklist (`assessment/assessment-checklist.md`). Titles of the referenced requirements are listed in the reference index at the end of this document.
 * Amendment 1:2024 to ISO/IEC 27001:2022 adds climate change as a topic to clauses 4.1 and 4.2. The clause and control numbers used in this mapping remain unchanged.
-* NIST is revising the AI RMF 1.0 ([NIST AI RMF page](https://www.nist.gov/itl/ai-risk-management-framework)). As of December 2026, no new version has been published. Until then, ACP refers to version 1.0 and will review the mapping of Domain 11 once a new version is available.
+* On 9 December 2026, NIST published the initial public draft of the first revision of the AI RMF, renamed Super Intelligence Risk Management Framework (SI RMF) 2.0 ([NIST page](https://www.nist.gov/itl/ai-risk-management-framework)). Comments are open until 8 February 2027. Until the final version is published, ACP refers to AI RMF 1.0 and will then review the mapping of Domain 11.
 
 ## Notation
 

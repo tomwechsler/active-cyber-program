@@ -197,7 +197,7 @@ The certification must not be used in a misleading way suggesting absolute secur
 
 # Certification Authority
 
-ACP assessments and certification are performed by qualified assessors following the ACP framework methodology.
+ACP assessments are performed by authorized assessors following the ACP methodology (see `docs/governance.md`). Certification decisions are made by Wechsler Information Solution.
 
 The certification program is maintained and developed by:
 

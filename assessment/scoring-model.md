@@ -156,7 +156,7 @@ The following controls are **knock-out (KO) controls**. They are marked **[KO]**
 
 | Control | Description                                                                         |
 | ------- | ----------------------------------------------------------------------------------- |
-| 4.3     | Multi-factor authentication for remote access, cloud services and administrative accounts |
+| 4.3     | Multi-factor authentication is used for remote access, cloud services and administrative accounts |
 | 4.4     | Privileged accounts are restricted and monitored                                    |
 | 5.3     | Systems are regularly patched and updated                                           |
 | 8.4     | Backup procedures are implemented and tested                                        |
