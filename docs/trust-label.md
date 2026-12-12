@@ -65,9 +65,9 @@ The labels should be displayed at least 360 pixels wide so that all fields remai
 Organizations may display the ACP Trust Label on:
 
 * corporate websites
-* marketing material
+* marketing materials
 * security documentation
-* customer security responses
+* responses to customer security questionnaires
 
 Where technically possible, the ACP Certified label should link to the ACP Certification Registry and the ACP Partner label to the list of ACP partners in `docs/governance.md`.
 

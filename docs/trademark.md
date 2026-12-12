@@ -46,7 +46,7 @@ The trust label may be used in:
 * corporate websites
 * marketing materials
 * security documentation
-* supplier security responses
+* responses to customer security questionnaires
 
 The trust label must always show the organization's **certificate ID** and **valid-until date** and should link to the ACP Certification Registry where technically possible. These fields are the only permitted changes to the label.
 
