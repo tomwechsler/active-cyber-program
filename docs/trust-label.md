@@ -27,7 +27,7 @@ Only organizations listed with the status **Valid** in the ACP Certification Reg
 
 ## ACP Partner
 
-Indicates an organization that has a partner agreement with Wechsler Information Solution and may perform ACP assessments with its authorized assessors (see `docs/governance.md`, which also lists the current partners).
+Indicates an organization that has a partner agreement with Wechsler Information Solution. Partners may offer services based on ACP, such as guided self-assessments, and may perform official ACP assessments with their authorized assessors (see `docs/governance.md`, which also lists the current partners).
 
 The ACP Partner label does not indicate that the partner organization itself is ACP certified.
 

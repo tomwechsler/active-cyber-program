@@ -69,6 +69,8 @@ Organizations may become authorized ACP partners based on a written partner agre
 
 Partners perform assessments with their own authorized assessors. Wechsler Information Solution reviews partner assessment reports and makes all certification decisions.
 
+Partners may also offer services based on ACP, such as guided self-assessments, improvement plans and support with implementation. These services count as consulting under the cooling-off period (see Impartiality below). A partner therefore cannot perform an official ACP assessment of an organization that it has supported in this way within the previous 24 months.
+
 Authorized partners may use the **ACP Partner** label for the duration of the partner agreement.
 
 Current partners:
