@@ -208,7 +208,7 @@ Organizations meeting the certification requirements reach at least **Level 3 â€
 
 # Consistency of Assessments
 
-To ensure consistency across assessments:
+To keep assessments consistent:
 
 * the ACP assessment checklist and questionnaire of the applicable framework version must be used
 * the framework version must be stated in the assessment report
@@ -219,7 +219,7 @@ To ensure consistency across assessments:
 
 # Assessment Transparency
 
-The scoring model is designed to ensure that ACP assessments remain:
+The scoring model aims to keep ACP assessments:
 
 * objective
 * transparent

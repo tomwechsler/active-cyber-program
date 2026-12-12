@@ -30,6 +30,6 @@ See [governance](./governance.md#impartiality).
 
 ## Contact
 
-The first meeting is free of charge and without obligation: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+The initial call is free of charge and without obligation: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
 Tom Wechsler, Wechsler Information Solution, Oberbuchsiten, Switzerland. [About the author](./author.md)

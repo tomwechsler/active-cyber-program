@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: 292c2ffb846d21c5 -->
+<!-- translation-of: docs/faq.md | source-sha256: eca1a2b43a3582d9 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -59,6 +59,14 @@ Eine ACP-Zertifizierung begründet keine Konformität mit NIS2 oder DORA und ist
 
 Siehe [Control-Mapping](../framework/control-mapping.md) (Englisch).
 
+## Wie verhält sich ACP zu den BACS-Methoden CSRM und CyRA?
+
+Das Bundesamt für Cybersicherheit (BACS) hat im Dezember 2026 zwei Methoden veröffentlicht: die Cybersicherheits- und Resilienzmethode (CSRM) und das Cyberresilienz-Assessment (CyRA). Die CSRM geht von den geschäftskritischen Prozessen einer Organisation aus und legt Basisanforderungen fest. Das CyRA ist eine Selbsteinschätzung der Voraussetzungen für Cyberresilienz. Beide sind freiwillig. Laut BACS ist die CSRM nicht als Grundlage für Audits oder Zertifizierungen gedacht.
+
+ACP lässt sich ergänzend zu beiden Methoden einsetzen. Es beurteilt anhand von Nachweisen, ob konkrete Controls umgesetzt sind, und kann zu einem unabhängigen Assessment und einer Zertifizierung führen. ACP ist den Basisanforderungen der CSRM nicht zugeordnet.
+
+Siehe den Hinweis für die Schweiz im [Control-Mapping](../framework/control-mapping.md#note-for-switzerland) (Englisch).
+
 ## Ist die ACP-Zertifizierung akkreditiert?
 
 Nein. Die ACP-Zertifizierung wird von Wechsler Information Solution nach den veröffentlichten Regeln dieses Frameworks erteilt. Sie ist nicht von einer nationalen Akkreditierungsstelle akkreditiert und ersetzt keine Zertifizierungen oder Nachweise, die gesetzlich oder vertraglich verlangt sind.
@@ -115,7 +123,7 @@ Siehe auch den [Leitfaden zur Selbstbewertung](./self-assessment-guide.de.md).
 
 ## Wie läuft ein offizielles Assessment ab?
 
-Nach einem kostenlosen Vorgespräch wird der Umfang schriftlich vereinbart. Sie bereiten sich mit der Selbstbewertung vor und stellen die Nachweise zusammen. Das Assessment selbst besteht aus der Prüfung von Unterlagen, Gesprächen und technischen Vorführungen. Sie erhalten einen Bericht mit Bewertungen, Stärken und Verbesserungsempfehlungen, danach folgt der Zertifizierungsentscheid.
+Nach einem kostenlosen Erstgespräch wird der Umfang schriftlich vereinbart. Sie bereiten sich mit der Selbstbewertung vor und stellen die Nachweise zusammen. Das Assessment selbst besteht aus der Prüfung von Unterlagen, Gesprächen und technischen Vorführungen. Sie erhalten einen Bericht mit Bewertungen, Stärken und Verbesserungsempfehlungen, danach folgt der Zertifizierungsentscheid.
 
 Siehe [Assessment- und Zertifizierungsprozess](./assessment-process.md) (Englisch).
 
@@ -162,7 +170,7 @@ Wenn Sie die Lücken schliessen möchten, lautet der Entscheid **ACP Certificati
 
 ## Können wir gegen einen Zertifizierungsentscheid Einsprache erheben?
 
-Ja, schriftlich innerhalb von 30 Tagen nach dem Entscheid. Der Entscheid wird dann anhand der dokumentierten Nachweise und Ihrer Argumente erneut geprüft, und Sie erhalten innerhalb von 60 Tagen eine schriftliche Antwort. Da noch keine unabhängige Person bestimmt ist, prüft Tom Wechsler Einsprachen derzeit selbst und führt auch die Assessments durch.
+Ja, schriftlich innerhalb von 30 Tagen nach dem Entscheid. Der Entscheid wird dann anhand der dokumentierten Nachweise und Ihrer Argumente erneut geprüft, und Sie erhalten innerhalb von 60 Tagen eine schriftliche Antwort. Da noch keine unabhängige Person bestimmt ist, prüft derzeit Tom Wechsler die Einsprachen. Er führt auch die Assessments durch.
 
 Siehe [Zertifizierung](./certification.md) (Englisch).
 
@@ -190,7 +198,7 @@ Zertifizierte Organisationen werden im öffentlichen [ACP-Zertifizierungsregiste
 
 Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen, auch für das offizielle Assessment nach Grösse der Organisation, finden Sie auf der Seite [Unterstützung und Preise](https://acp.videotrainer.ch/unterstuetzung.html).
 
-Nach einem kostenlosen und unverbindlichen Vorgespräch erhalten Sie ein schriftliches Angebot, bevor irgendeine Arbeit beginnt. Verbindlich ist erst dieses Angebot. Die Kosten hängen nicht vom Ergebnis des Assessments oder vom Zertifizierungsentscheid ab.
+Nach einem kostenlosen und unverbindlichen Erstgespräch erhalten Sie ein schriftliches Angebot, bevor irgendeine Arbeit beginnt. Verbindlich ist erst dieses Angebot. Die Kosten hängen nicht vom Ergebnis des Assessments oder vom Zertifizierungsentscheid ab.
 
 ## Wovon hängt der Aufwand ab?
 

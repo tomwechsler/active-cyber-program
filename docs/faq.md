@@ -56,6 +56,14 @@ An ACP Certification does not constitute NIS2 or DORA compliance or an ISO/IEC 2
 
 See the [control mapping](../framework/control-mapping.md).
 
+## How does ACP relate to the BACS methods CSRM and CyRA?
+
+In December 2026, the Swiss Federal Office for Cybersecurity (BACS) published two methods: the Cybersecurity and Resilience Method (CSRM) and the Cyber Resilience Assessment (CyRA). CSRM starts from an organization's business-critical processes and specifies baseline requirements. CyRA is a self-assessment of the prerequisites for cyber resilience. Both are voluntary. According to BACS, CSRM is not designed as a basis for audits or certification.
+
+ACP can be used alongside both methods. It uses evidence to assess whether concrete controls are implemented and can lead to an independent assessment and certification. ACP is not mapped to the CSRM baseline requirements.
+
+See the note for Switzerland in the [control mapping](../framework/control-mapping.md#note-for-switzerland).
+
 ## Is the ACP Certification accredited?
 
 No. The ACP Certification is issued by Wechsler Information Solution under the published rules of this framework. It is not accredited by a national accreditation body and does not replace certifications or evidence required by law or contract.
@@ -112,7 +120,7 @@ See also the [self-assessment guide](./self-assessment-guide.md).
 
 ## How does an official assessment work?
 
-After a free preliminary call, the scope is agreed in writing. You prepare with the self-assessment and collect evidence. The assessment itself consists of document review, interviews and technical demonstrations. You receive a report with scores, strengths and improvement recommendations, followed by the certification decision.
+After a free initial call, the scope is agreed in writing. You prepare with the self-assessment and collect evidence. The assessment itself consists of document review, interviews and technical demonstrations. You receive a report with scores, strengths and improvement recommendations, followed by the certification decision.
 
 See the [assessment and certification process](./assessment-process.md).
 
@@ -187,7 +195,7 @@ Certified organizations are listed in the public [ACP Certification Registry](..
 
 Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services, including the official assessment by size of the organization, are on the page [support and prices](https://acp.videotrainer.ch/unterstuetzung.html) (in German).
 
-After a free and non-binding preliminary call, you receive a written offer before any work begins. Only this offer is binding. Fees do not depend on the assessment result or the certification decision.
+After a free and non-binding initial call, you receive a written offer before any work begins. Only this offer is binding. Fees do not depend on the assessment result or the certification decision.
 
 ## What determines the effort?
 

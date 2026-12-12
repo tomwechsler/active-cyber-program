@@ -50,4 +50,4 @@ Tom Wechsler wrote the framework, maintains it and currently performs all offici
 
 ## Contact
 
-The first meeting is free of charge and without obligation: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+The initial call is free of charge and without obligation: [training@videotrainer.ch](mailto:training@videotrainer.ch)

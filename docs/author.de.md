@@ -1,4 +1,4 @@
-<!-- translation-of: docs/author.md | source-sha256: 603e230b880aa856 -->
+<!-- translation-of: docs/author.md | source-sha256: a6edc6c1ccaf74bf -->
 # Über den Autor
 
 > Übersetzung der englischen Fassung (`docs/author.md`). Bei Abweichungen gilt die englische Fassung.
@@ -53,4 +53,4 @@ Tom Wechsler hat das Framework geschrieben, pflegt es und führt die offiziellen
 
 ## Kontakt
 
-Das erste Gespräch ist kostenlos und unverbindlich: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+Das Erstgespräch ist kostenlos und unverbindlich: [training@videotrainer.ch](mailto:training@videotrainer.ch)

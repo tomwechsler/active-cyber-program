@@ -1,4 +1,4 @@
-<!-- translation-of: docs/support.md | source-sha256: 969caab7be255aa2 -->
+<!-- translation-of: docs/support.md | source-sha256: 240238b092f536d0 -->
 # Unterstützung durch Wechsler Information Solution
 
 > Übersetzung der englischen Fassung (`docs/support.md`). Bei Abweichungen gilt die englische Fassung.
@@ -33,6 +33,6 @@ Siehe [Governance](./governance.md#impartiality) (Englisch).
 
 ## Kontakt
 
-Das erste Gespräch ist kostenlos und unverbindlich: [training@videotrainer.ch](mailto:training@videotrainer.ch)
+Das Erstgespräch ist kostenlos und unverbindlich: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
 Tom Wechsler, Wechsler Information Solution, Oberbuchsiten, Schweiz. [Über den Autor](./author.de.md)
