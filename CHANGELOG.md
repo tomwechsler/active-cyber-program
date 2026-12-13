@@ -6,6 +6,32 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.6.2] - 2026-12-13
+
+Clarifications and a page for ACP partners. This version also records the changes published between 11 and 13 December 2026 without a version number. Controls, knock-out controls, scoring rules and certification requirements are unchanged.
+
+### Added
+- Page for ACP partners in English and German (`docs/partners.md`, `docs/partners.de.md`): what an ACP partner may and may not do, the list of current partners, how to verify the ACP Partner label and how to become a partner. The list of partners has moved there from `docs/governance.md`.
+- Governance: partners may offer services based on ACP, such as guided self-assessments, improvement plans and support with implementation. These services count as consulting under the 24-month cooling-off period.
+- FAQ (English and German): how ACP relates to the BACS methods CSRM and CyRA
+
+### Changed
+- Questionnaire (English and German):
+  - 11.2 refers to the OWASP GenAI LLM Top 10 2026 and, for AI agents, to the OWASP Top 10 for Agentic Applications 2026
+  - 7.5: the guiding question on wireless encryption gives "WPA2 or WPA3" as the example instead of "WPA2/WPA3 Enterprise"
+  - 5.4: the level 2 guidance also covers physical protection of servers, network devices and backup media
+  - German version: "Scope" replaced by "Umfang", "Entscheidungen" by "Entscheide" (including the German title of 11.9)
+- Partner terminology: "ACP partner" for organizations with a partner agreement, "authorized" only for assessors (governance, assessment process, FAQ, assessment agreement template)
+- README (English and German): short note on the first ACP partner with a link to the partner page
+- Certification rules: assessments are performed by authorized assessors; certification decisions are made by Wechsler Information Solution
+- Trademark and trust label rules: the usage lists are unified, the partner label refers to the partner page, and within a partner organization only its authorized assessors may perform official ACP assessments
+- Control mapping: note on the NIST draft "SI RMF 2.0" (revision of the AI RMF, comments until 8 February 2027); ACP refers to AI RMF 1.0 until the final version is published. Wording on MITRE ATLAS and on the BACS CyRA corrected.
+- Scoring model: the description of 4.3 in the knock-out table matches the control title; wording on consistency of assessments toned down
+- Wording: "initial call" ("Erstgespräch") used consistently in the FAQ, support and author pages; links instead of code paths in the overview; registry example scope
+- Version references, examples and registry refer to framework version 2.6.2; questionnaire PDFs regenerated
+
+---
+
 ## [2.6.1] - 2026-12-11
 
 New design of the ACP Trust Label and a template for the ACP Partner label. Controls, guiding questions, scoring and certification requirements are unchanged.

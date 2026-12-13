@@ -26,13 +26,13 @@ ACP partners do not issue ACP certifications. Certification decisions are always
 
 The partnership does not mean that the partner itself is ACP certified.
 
-A partner cannot perform an official ACP assessment of an organization that it has provided with consulting within the previous 24 months. Services based on ACP, such as guided self-assessments, and operating the organization's IT count as consulting (see [impartiality](./governance.md#impartiality)).
+A partner cannot perform an official ACP assessment of an organization if it has provided consulting to that organization within the previous 24 months. Services based on ACP, such as guided self-assessments, and operating the organization's IT also count as consulting (see [impartiality](./governance.md#impartiality)).
 
 ---
 
 # Verification
 
-The ACP Partner label shows the partner name and the partner-since date. Both must match an entry in the table above.
+The ACP Partner label shows the partner name and the partner-since date. Both must correspond to an entry in the table above.
 
 ---
 

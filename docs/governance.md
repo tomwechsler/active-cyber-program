@@ -44,12 +44,12 @@ Only assessments performed under the authority of **Wechsler Information Solutio
 
 ACP assessments are conducted by authorized assessors following the ACP methodology.
 
-**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). The first authorized ACP partner, crOSS Technologies, has no authorized assessors yet (see Authorized Partners below).
+**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). The first ACP partner, crOSS Technologies, has no authorized assessors yet (see ACP Partners below).
 
 Assessors may include:
 
 * assessors from Wechsler Information Solution
-* assessors of authorized ACP partners
+* assessors of ACP partners
 
 ## Assessor Qualification
 
@@ -63,15 +63,17 @@ An assessor must:
 
 Assessor authorizations are valid for 24 months and may be renewed.
 
-## Authorized Partners
+<a id="authorized-partners"></a>
 
-Organizations may become authorized ACP partners based on a written partner agreement with Wechsler Information Solution.
+## ACP Partners
+
+Organizations may become ACP partners based on a written partner agreement with Wechsler Information Solution.
 
 Partners perform assessments with their own authorized assessors. Wechsler Information Solution reviews partner assessment reports and makes all certification decisions.
 
 Partners may also offer services based on ACP, such as guided self-assessments, improvement plans and support with implementation. These services count as consulting under the cooling-off period (see Impartiality below). A partner therefore cannot perform an official ACP assessment of an organization that it has supported in this way within the previous 24 months.
 
-Authorized partners may use the **ACP Partner** label for the duration of the partner agreement.
+Partners may use the **ACP Partner** label for the duration of the partner agreement.
 
 The current partners are listed on the [ACP partners](./partners.md) page.
 
@@ -94,7 +96,7 @@ Wechsler Information Solution provides consulting, training and ACP certificatio
 
 An assessor must not assess an organization if the assessor or the assessor's organization has provided **consulting** on the design, implementation or operation of that organization's cybersecurity program within the **previous 24 months**.
 
-Consulting includes support in remediating findings of an ACP assessment. For this rule, operating IT systems or security controls for the organization, for example as its IT service provider, also counts as consulting. An authorized partner therefore cannot assess organizations whose IT it operates.
+Consulting includes support in remediating findings of an ACP assessment. For this rule, operating IT systems or security controls for the organization, for example as its IT service provider, also counts as consulting. An ACP partner therefore cannot assess organizations whose IT it operates.
 
 General training, such as public courses or training not tailored to the design of the organization's cybersecurity program, is not considered consulting.
 

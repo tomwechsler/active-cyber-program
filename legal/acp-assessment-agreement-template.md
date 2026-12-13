@@ -147,7 +147,7 @@ The Assessment Authority processes personal data only to the extent necessary fo
 
 The Client provides evidence without unnecessary personal data wherever possible.
 
-Personal data is disclosed to third parties only to assessors of authorized ACP partners involved in the engagement, who are bound by equivalent confidentiality and data protection obligations.
+Personal data is disclosed to third parties only to authorized assessors of ACP partners involved in the engagement, who are bound by equivalent confidentiality and data protection obligations.
 
 ---
 

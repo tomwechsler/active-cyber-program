@@ -1,4 +1,4 @@
-<!-- translation-of: docs/partners.md | source-sha256: adb81ca86a3e8ca6 -->
+<!-- translation-of: docs/partners.md | source-sha256: 846f494031dc5afc -->
 # ACP-Partner
 
 > Übersetzung der englischen Fassung (`docs/partners.md`). Bei Abweichungen gilt die englische Fassung.
@@ -35,7 +35,7 @@ Ein Partner darf kein offizielles ACP-Assessment bei einer Organisation durchfü
 
 # Prüfung
 
-Das Partner-Label zeigt den Namen des Partners und das Datum, seit dem er Partner ist. Beides muss mit einem Eintrag in der Tabelle oben übereinstimmen.
+Das Partner-Label zeigt den Namen des Partners und das Datum, seit dem er Partner ist. Beides muss einem Eintrag in der Tabelle oben entsprechen.
 
 ---
 
