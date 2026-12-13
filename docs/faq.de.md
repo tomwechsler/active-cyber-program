@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: eca1a2b43a3582d9 -->
+<!-- translation-of: docs/faq.md | source-sha256: dd903411b6a1dc74 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -79,7 +79,7 @@ Sie bestätigt, dass Ihre Organisation zum Zeitpunkt des Assessments ein aktives
 
 ACP wird von Wechsler Information Solution, Oberbuchsiten (Schweiz), entwickelt und gepflegt. Die Assessments führt derzeit Tom Wechsler durch. Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Dessen Assessoren können offizielle Assessments durchführen, sobald sie autorisiert sind. Über die Zertifizierung entscheidet immer Wechsler Information Solution.
 
-Siehe [Über den Autor](./author.de.md) und [Governance](./governance.md) (Englisch).
+Siehe [Über den Autor](./author.de.md), [ACP-Partner](./partners.de.md) und [Governance](./governance.md) (Englisch).
 
 ## Dürfen wir ACP kostenlos nutzen?
 

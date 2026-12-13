@@ -62,9 +62,9 @@ The trust label must not be:
 
 # ACP Partner
 
-Organizations with a written partner agreement with Wechsler Information Solution may call themselves "ACP Partner" and use the ACP Partner label for the duration of the agreement. The current partners are listed in `docs/governance.md`.
+Organizations with a written partner agreement with Wechsler Information Solution may call themselves "ACP Partner" and use the ACP Partner label for the duration of the agreement. The current partners are listed in `docs/partners.md`.
 
-The ACP Partner label must show the **partner name** and the **partner-since date** and should link to the list of partners in `docs/governance.md` where technically possible. These fields are the only permitted changes to the label.
+The ACP Partner label must show the **partner name** and the **partner-since date** and should link to the list of partners in `docs/partners.md` where technically possible. These fields are the only permitted changes to the label.
 
 The designation does not mean that the partner itself is ACP certified, and it does not entitle the partner to issue ACP certifications. Within a partner organization, only its authorized assessors may perform official ACP assessments. Certification decisions are always made by Wechsler Information Solution.
 

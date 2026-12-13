@@ -76,7 +76,7 @@ It confirms that your organization operates an active cybersecurity program at t
 
 ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler. The first authorized ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once they have been authorized. Certification decisions are always made by Wechsler Information Solution.
 
-See [author](./author.md) and [governance](./governance.md).
+See [author](./author.md), [ACP partners](./partners.md) and [governance](./governance.md).
 
 ## May we use ACP free of charge?
 

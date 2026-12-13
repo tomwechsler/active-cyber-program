@@ -73,11 +73,7 @@ Partners may also offer services based on ACP, such as guided self-assessments, 
 
 Authorized partners may use the **ACP Partner** label for the duration of the partner agreement.
 
-Current partners:
-
-| Partner | Location | Partner since | Official ACP assessments |
-| ------- | -------- | ------------- | ------------------------ |
-| [crOSS Technologies UG (haftungsbeschränkt)](https://cross-technologies.de/) | Hüttlingen, Germany | December 2026 | Not yet: possible once its assessors have been authorized |
+The current partners are listed on the [ACP partners](./partners.md) page.
 
 ## Assessor Obligations
 

@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 466a59086af1fb56 -->
+<!-- translation-of: README.md | source-sha256: f828fa0d05d088e1 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -109,9 +109,9 @@ Organisationen, die die Anforderungen erfüllen, erhalten die ACP-Zertifizierung
 
 Die ACP-Zertifizierung stellt ausschliesslich Wechsler Information Solution aus. Sie ist nicht akkreditiert und ist weder eine ISO/IEC-27001-Zertifizierung noch ein Nachweis der NIS2-Konformität. Alle dürfen das Framework für interne Assessments nutzen, aber keine ACP-Zertifizierungen ausstellen.
 
-Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Die Assessoren von crOSS Technologies können offizielle Assessments durchführen, sobald Wechsler Information Solution sie autorisiert hat; bis dahin führt Wechsler Information Solution alle Assessments durch. Über die Zertifizierung entscheidet immer Wechsler Information Solution.
+Erster ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Das Unternehmen begleitet seine Kunden bei der Selbstbewertung nach ACP.
 
-[Ablauf von Assessment und Zertifizierung](./docs/assessment-process.md) · [Zertifizierungsregeln](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Zertifizierungsregister](./certifications/registry.md)
+[Ablauf von Assessment und Zertifizierung](./docs/assessment-process.md) · [Zertifizierungsregeln](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Zertifizierungsregister](./certifications/registry.md) · [ACP-Partner](./docs/partners.de.md)
 
 ---
 
@@ -124,7 +124,7 @@ Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technolo
 | Assessment | [Checkliste](./assessment/assessment-checklist.md) (massgebende Liste der Controls) · [Fragenkatalog](./assessment/assessment-questionnaire.de.md) auf Deutsch ([PDF](./templates/acp-assessment-questionnaire-de.pdf), Englisch: [Markdown](./assessment/assessment-questionnaire.md), [PDF](./templates/acp-assessment-questionnaire.pdf)) · [Scoring-Modell](./assessment/scoring-model.md) · [Anforderungen an Nachweise](./assessment/evidence-requirements.md) |
 | Standards | [Control-Mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |
 | Selbstbewertung | [Leitfaden zur Selbstbewertung](./docs/self-assessment-guide.de.md) auf Deutsch ([Englisch](./docs/self-assessment-guide.md)) · [Massnahmenplan](./templates/improvement-plan-template.de.md) auf Deutsch ([Englisch](./templates/improvement-plan-template.md)) |
-| Zertifizierung | [Ablauf](./docs/assessment-process.md) · [Zertifizierung](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Nutzung von Marke und Zertifizierung](./docs/trademark.md) · [Governance](./docs/governance.md) |
+| Zertifizierung | [Ablauf](./docs/assessment-process.md) · [Zertifizierung](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Nutzung von Marke und Zertifizierung](./docs/trademark.md) · [Partner](./docs/partners.de.md) auf Deutsch ([Englisch](./docs/partners.md)) · [Governance](./docs/governance.md) |
 | Vorlagen und Beispiele | [Assessment-Vertrag](./legal/acp-assessment-agreement-template.md) · [Assessment-Bericht](./templates/assessment-report-template.md) · [Zertifikat](./templates/certification-template.md) · [Beispiel-Assessment](./examples/example-assessment.md) · [Beispiel-Zertifikat](./examples/example-certification.md) · [Register](./certifications/registry.md) |
 | Hilfe | [Häufige Fragen](./docs/faq.de.md) auf Deutsch ([Englisch](./docs/faq.md)) · [Glossar](./docs/glossary.de.md) auf Deutsch ([Englisch](./docs/glossary.md)) · [Unterstützung](./docs/support.de.md) auf Deutsch ([Englisch](./docs/support.md)) |
 
@@ -135,8 +135,8 @@ Erster autorisierter ACP-Partner ist [crOSS Technologies](https://cross-technolo
 active-cyber-program/
 ├── README.md, README.de.md, VERSION, CHANGELOG.md, SECURITY.md, LICENSE
 ├── docs/            Schnellstart, Übersicht, Ablauf, Leitfaden zur Selbstbewertung,
-│                    Zertifizierung, Trust Label, Marke, Governance, Glossar, häufige Fragen,
-│                    Unterstützung, Autor
+│                    Zertifizierung, Trust Label, Marke, Partner, Governance, Glossar,
+│                    häufige Fragen, Unterstützung, Autor
 ├── framework/       Prinzipien, Control-Domänen, Reifegrade, Control-Mapping
 ├── assessment/      Checkliste, Fragenkatalog, Scoring-Modell, Anforderungen an Nachweise
 ├── templates/       Bericht, Zertifikat, Massnahmenplan, Fragenkatalog als PDF

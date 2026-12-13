@@ -27,7 +27,7 @@ Only organizations listed with the status **Valid** in the ACP Certification Reg
 
 ## ACP Partner
 
-Indicates an organization that has a partner agreement with Wechsler Information Solution. Partners may offer services based on ACP, such as guided self-assessments, and may perform official ACP assessments with their authorized assessors (see `docs/governance.md`, which also lists the current partners).
+Indicates an organization that has a partner agreement with Wechsler Information Solution. Partners may offer services based on ACP, such as guided self-assessments, and may perform official ACP assessments with their authorized assessors (see `docs/governance.md`; the current partners are listed in `docs/partners.md`).
 
 The ACP Partner label does not indicate that the partner organization itself is ACP certified.
 
@@ -52,7 +52,7 @@ Each ACP Partner label must show:
 
 * the **partner name**
 * the **partner-since date** (year and month in which the partner agreement began)
-* a reference to the list of ACP partners in `docs/governance.md`
+* a reference to the list of ACP partners in `docs/partners.md`
 
 The labels do not show scores, star ratings or maturity levels. ACP Certification confirms that the certification requirements are met; it is not a rating.
 
@@ -69,7 +69,7 @@ Organizations may display the ACP Trust Label on:
 * security documentation
 * responses to customer security questionnaires
 
-Where technically possible, the ACP Certified label should link to the ACP Certification Registry and the ACP Partner label to the list of ACP partners in `docs/governance.md`.
+Where technically possible, the ACP Certified label should link to the ACP Certification Registry and the ACP Partner label to the list of ACP partners in `docs/partners.md` (German: `docs/partners.de.md`).
 
 The labels must not be modified, except for entering the fields described under Label Design, and must not be used in a misleading way. The ACP Certified label may only be used for the organizational units within the certified scope. The ACP Partner label may only be used for the duration of the partner agreement.
 

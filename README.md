@@ -106,9 +106,9 @@ Organizations that meet the requirements receive the ACP Certification for 24 mo
 
 The ACP Certification is issued only by Wechsler Information Solution. It is not accredited and does not constitute ISO/IEC 27001 certification or NIS2 compliance. Anyone may use the framework for internal assessments, but may not issue ACP certifications.
 
-The first authorized ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once Wechsler Information Solution has authorized them; until then, all assessments are performed by Wechsler Information Solution. Certification decisions always remain with Wechsler Information Solution.
+The first ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. The company supports its customers with self-assessments based on ACP.
 
-[Assessment and certification process](./docs/assessment-process.md) · [Certification rules](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Certification Registry](./certifications/registry.md)
+[Assessment and certification process](./docs/assessment-process.md) · [Certification rules](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Certification Registry](./certifications/registry.md) · [ACP partners](./docs/partners.md)
 
 ---
 
@@ -121,7 +121,7 @@ The first authorized ACP partner is [crOSS Technologies](https://cross-technolog
 | Assessment | [Checklist](./assessment/assessment-checklist.md) (authoritative list of controls) · [Questionnaire](./assessment/assessment-questionnaire.md) ([PDF](./templates/acp-assessment-questionnaire.pdf), German: [Markdown](./assessment/assessment-questionnaire.de.md), [PDF](./templates/acp-assessment-questionnaire-de.pdf)) · [Scoring model](./assessment/scoring-model.md) · [Evidence requirements](./assessment/evidence-requirements.md) |
 | Standards | [Control mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |
 | Self-assessment | [Self-assessment guide](./docs/self-assessment-guide.md) ([German](./docs/self-assessment-guide.de.md)) · [Improvement plan](./templates/improvement-plan-template.md) ([German](./templates/improvement-plan-template.de.md)) |
-| Certification | [Process](./docs/assessment-process.md) · [Certification](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Trademark and certification usage](./docs/trademark.md) · [Governance](./docs/governance.md) |
+| Certification | [Process](./docs/assessment-process.md) · [Certification](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Trademark and certification usage](./docs/trademark.md) · [Partners](./docs/partners.md) ([German](./docs/partners.de.md)) · [Governance](./docs/governance.md) |
 | Templates and examples | [Assessment agreement](./legal/acp-assessment-agreement-template.md) · [Assessment report](./templates/assessment-report-template.md) · [Certificate](./templates/certification-template.md) · [Example assessment](./examples/example-assessment.md) · [Example certification](./examples/example-certification.md) · [Registry](./certifications/registry.md) |
 | Help | [FAQ](./docs/faq.md) ([German](./docs/faq.de.md)) · [Glossary](./docs/glossary.md) ([German](./docs/glossary.de.md)) · [Support](./docs/support.md) ([German](./docs/support.de.md)) |
 
@@ -132,8 +132,8 @@ The first authorized ACP partner is [crOSS Technologies](https://cross-technolog
 active-cyber-program/
 ├── README.md, README.de.md, VERSION, CHANGELOG.md, SECURITY.md, LICENSE
 ├── docs/            quick start, overview, assessment process, self-assessment guide,
-│                    certification, trust label, trademark, governance, glossary, FAQ,
-│                    support, author
+│                    certification, trust label, trademark, partners, governance,
+│                    glossary, FAQ, support, author
 ├── framework/       principles, control domains, maturity levels, control mapping
 ├── assessment/      checklist, questionnaire, scoring model, evidence requirements
 ├── templates/       report, certificate, improvement plan, questionnaire PDFs
