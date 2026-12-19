@@ -72,6 +72,16 @@ No. The ACP Certification is issued by Wechsler Information Solution under the p
 
 It confirms that your organization operates an active cybersecurity program at the time of the assessment. It does not guarantee the absence of security incidents. That is why the certification is limited to 24 months and includes obligations during the validity period.
 
+## How does ACP help against attacks with AI agents?
+
+Since autumn 2026, attackers have been using freely available frameworks that let AI agents carry out attacks largely on their own. According to the Swiss Federal Office for Cybersecurity (BACS), the German Federal Office for Information Security (BSI), CISA and CERT-EU, these tools do not use new techniques. They exploit known weaknesses, such as unpatched internet-facing systems, default passwords and logins without multi-factor authentication, but at machine speed and at low cost.
+
+The recommended measures are therefore mainly the basics that ACP assesses: internet-facing systems are known and limited to what is needed, and critical updates are applied within 24 hours at the latest (5.7). Multi-factor authentication protects all logins of employees and partners that are reachable from the internet (4.3). Accounts that are no longer needed are disabled (4.6), outgoing connections from servers are restricted (7.2), monitoring detects unusual activity (9.2), and the incident response plan defines who may take systems offline at short notice (9.4). If you use AI agents yourself, Domain 11 assesses whether they have only the rights they need and whether critical actions require human approval (11.7).
+
+An ACP assessment shows whether these basics are in place. It does not guarantee that an attack will fail.
+
+See the warnings of [BACS](https://www.bacs.admin.ch/de/26-ki-agenten-2-de) (in German) and [CISA](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks).
+
 ## Who is behind ACP?
 
 ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler. The first ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once they have been authorized. Certification decisions are always made by Wechsler Information Solution.

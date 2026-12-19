@@ -45,7 +45,7 @@ The mapping helps organizations to:
 
 * **ISO/IEC standards** are protected by the copyright of ISO and IEC. This document refers only to clause and control numbers and their titles and describes the relationships in its own words. It does not reproduce the text of the standards. The standards can be obtained from ISO or from national standards bodies such as SNV, DIN or Austrian Standards.
 * **NIST publications** (NIST CSWP 29, NIST AI 100-1) are public information. Titles are quoted with their source.
-* **Legal texts and official publications** (NIS2, DORA, Cyber Resilience Act, Swiss Information Security Act, FINMA Circular 2023/1, ICT minimum standard, BACS CSRM and CyRA) are referenced by article or title.
+* **Legal texts and official publications** (NIS2, DORA, Cyber Resilience Act, Swiss Information Security Act, FINMA Circular 2023/1, ICT minimum standard, BACS CSRM and CyRA, joint guidance of national cyber security agencies) are referenced by article or title.
 * The **OWASP GenAI LLM Top 10 2026** and the **OWASP Top 10 for Agentic Applications 2026** are published by the [OWASP GenAI Security Project](https://genai.owasp.org/) under the [Creative Commons Attribution-ShareAlike 4.0 license (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). This document uses only the identifiers and names of the risks. The coverage assessments are ACP's own.
 * Names of standards and organizations are used only to identify the referenced documents.
 
@@ -356,6 +356,7 @@ Attacks on models and training data (Cl. 6.2 to 6.8, for example data poisoning,
 * **ISO/IEC 23894:2023** provides guidance on AI risk management based on ISO 31000. It supports 11.1 (inventory of AI development and use, Cl. 6.3.1), 11.2 (AI risk assessment, with a catalog of risk sources in Annex B) and 11.6 (monitoring, review and recording, Cl. 6.6, 6.7). Its broader objectives, such as fairness or environmental impact (Annex A), are outside the scope of ACP.
 * **MITRE ATLAS** is a knowledge base of attack techniques against AI systems. It is useful for threat modeling and for testing the organization's own AI applications (11.2). It is not mapped to individual controls because it describes attack techniques, not requirements.
 * **BSI AIC4** is a criteria catalog for providers of AI cloud services, building on BSI C5. It is not mapped because it addresses providers; an AIC4 attestation can serve as evidence when assessing an AI provider (11.8).
+* **Careful adoption of agentic AI services** is joint guidance from the Australian Cyber Security Centre, CISA, NSA, the Canadian Centre for Cyber Security, NCSC-NZ and NCSC-UK (May 2026, updated December 2026). It describes the risks of AI agents and best practices for organizations that adopt them. It supports 11.1 (a registry of the agents in use), 11.4 (monitoring of agent actions), 11.7 (least privilege, short-lived credentials, human approval limited to high-impact actions, approved tools, the ability to stop agents) and 11.8 (providers of managed AI services). It is not mapped to individual controls because it is guidance, not a set of requirements.
 
 ---
 

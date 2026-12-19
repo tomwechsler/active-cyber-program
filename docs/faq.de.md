@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: be96bf36606a974e -->
+<!-- translation-of: docs/faq.md | source-sha256: 05eb3d039e87914a -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -74,6 +74,16 @@ Nein. Die ACP-Zertifizierung wird von Wechsler Information Solution nach den ver
 ## Heisst eine ACP-Zertifizierung, dass wir sicher sind?
 
 Sie bestätigt, dass Ihre Organisation zum Zeitpunkt des Assessments ein aktives Cybersecurity-Programm betreibt. Sie garantiert nicht, dass keine Sicherheitsvorfälle eintreten. Deshalb ist die Zertifizierung auf 24 Monate befristet und mit Pflichten während der Gültigkeit verbunden.
+
+## Wie hilft ACP gegen Angriffe mit KI-Agenten?
+
+Seit Herbst 2026 setzen Angreifer frei verfügbare Frameworks ein, mit denen KI-Agenten Angriffe weitgehend selbständig durchführen. Laut dem Bundesamt für Cybersicherheit (BACS), dem deutschen Bundesamt für Sicherheit in der Informationstechnik (BSI), CISA und CERT-EU nutzen diese Werkzeuge keine neuen Techniken. Sie nutzen bekannte Schwachstellen aus, etwa nicht gepatchte, aus dem Internet erreichbare Systeme, Standardpasswörter und Anmeldungen ohne Multi-Faktor-Authentifizierung, aber in Maschinengeschwindigkeit und zu tiefen Kosten.
+
+Die empfohlenen Massnahmen sind deshalb vor allem die Grundlagen, die ACP prüft: Aus dem Internet erreichbare Systeme sind bekannt und auf das Nötige beschränkt, und kritische Updates werden spätestens innert 24 Stunden eingespielt (5.7). Multi-Faktor-Authentifizierung schützt alle aus dem Internet erreichbaren Anmeldungen von Mitarbeitenden und Partnern (4.3). Nicht mehr benötigte Konten werden deaktiviert (4.6), ausgehende Verbindungen von Servern sind beschränkt (7.2), die Überwachung erkennt ungewöhnliche Aktivitäten (9.2), und der Notfallplan legt fest, wer Systeme kurzfristig vom Netz nehmen darf (9.4). Wenn Sie selbst KI-Agenten einsetzen, prüft Domäne 11, ob sie nur die nötigen Rechte haben und ob kritische Aktionen eine menschliche Freigabe erfordern (11.7).
+
+Ein ACP-Assessment zeigt, ob diese Grundlagen umgesetzt sind. Es garantiert nicht, dass ein Angriff scheitert.
+
+Siehe die Warnungen des [BACS](https://www.bacs.admin.ch/de/26-ki-agenten-2-de) und von [CISA](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks) (Englisch).
 
 ## Wer steht hinter ACP?
 

@@ -6,6 +6,26 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.7] - 2026-12-19
+
+Response to attacks with AI agents. Since November 2026, BACS, BSI, CISA, NCSC-UK, CERT-EU and ENISA have warned of agentic offensive frameworks: freely available tools with which AI agents exploit known weaknesses largely on their own, at machine speed and at low cost. The guidance of several controls follows their recommendations. Controls, control titles, knock-out controls, scoring rules and certification requirements are unchanged. Because the guidance is stricter, organizations that scored 2 in 3.4, 4.3, 4.6, 5.7 or 9.4 under version 2.6.2 may score lower under version 2.7.
+
+### Changed
+- Questionnaire (English and German), stricter guidance:
+  - 5.7: critical security updates for internet-facing systems within 24 hours at the latest, as recommended by BACS and CERT-EU (previously "within days"). If this is not possible, access is restricted or the system is disconnected until it is patched. Systems with vulnerabilities that were exploited before the update are checked for compromise.
+  - 3.4: patch deadlines also depend on whether a system is reachable from the internet; the example refers to critical vulnerabilities in internet-facing systems within 24 hours
+  - 4.3: MFA for all logins of employees and partners that are reachable from the internet, including web portals; at level 3, phishing-resistant MFA also for remote access
+  - 4.6: test and supplier accounts that are no longer needed are disabled; at level 3, inactive accounts are detected
+  - 9.4: the plan covers very fast automated attacks and defines in advance who may take systems offline, also outside office hours
+- Questionnaire (English and German), examples at level 3: outgoing connections from servers limited to approved destinations (7.2), alerts on bursts of automated requests and from decoys such as canary tokens or honeypots (9.2), short-lived, task-specific credentials for AI agents (11.7)
+- Version references, examples and registry refer to framework version 2.7; questionnaire PDFs regenerated
+
+### Added
+- FAQ (English and German): how ACP helps against attacks with AI agents
+- Control mapping, further references on AI security: the joint guidance "Careful adoption of agentic AI services" of the Five Eyes cyber security agencies (May 2026, updated December 2026)
+
+---
+
 ## [2.6.2] - 2026-12-13
 
 Clarifications and a page for ACP partners. This version also records the changes published between 11 and 13 December 2026 without a version number. Controls, knock-out controls, scoring rules and certification requirements are unchanged.
