@@ -6,6 +6,17 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.7.1] - 2026-12-19
+
+Corrections to the German texts. Controls, guiding questions and scoring guidance of the authoritative English version, knock-out controls, scoring rules and certification requirements are unchanged.
+
+### Fixed
+- German questionnaire: grammar in 4.3 and in the introduction to Domain 11 ("einschliesslich" with the dative plural); "stichprobenartig" in 11.9, as in the other controls
+- German FAQ: wording of the entry on attacks with AI agents
+- Version references, examples and registry refer to framework version 2.7.1; questionnaire PDFs regenerated
+
+---
+
 ## [2.7] - 2026-12-19
 
 Response to attacks with AI agents. Since November 2026, BACS, BSI, CISA, NCSC-UK, CERT-EU and ENISA have warned of agentic offensive frameworks: freely available tools with which AI agents exploit known weaknesses largely on their own, at machine speed and at low cost. The guidance of several controls follows their recommendations. Controls, control titles, knock-out controls, scoring rules and certification requirements are unchanged. Because the guidance is stricter, organizations that scored 2 in 3.4, 4.3, 4.6, 5.7 or 9.4 under version 2.6.2 may score lower under version 2.7.
