@@ -11,7 +11,7 @@ Short explanations of terms used in the ACP framework, the assessment questionna
 | Business continuity and disaster recovery | Plans that keep critical business processes running during a disruption (business continuity) and restore IT systems afterwards (disaster recovery). |
 | Business impact analysis (BIA) | Analysis of which business processes, data and systems are most important and what consequences a disruption would have. It is the basis for deciding how long they may be unavailable at most (RTO) and how much data may be lost (RPO). |
 | CEO fraud | Fraud in which criminals pose as a manager or supplier, usually by email or phone, to trigger an urgent payment or a change of bank details. |
-| Control | A concrete security measure evaluated by ACP, for example "Multi-factor authentication is used". Each control receives a score from 0 to 3. |
+| Control | A concrete security measure evaluated by ACP, for example "Multi-factor authentication is enforced". Each control receives a score from 0 to 3. |
 | Critical domain | An ACP domain that must reach a score of at least 2.00 for certification. |
 | Cyber Resilience Act (CRA) | EU regulation on the cybersecurity of products with digital elements, such as software and connected devices. Its reporting obligations for manufacturers have applied since 11 September 2026; the other requirements apply from 11 December 2027. |
 | Data loss prevention (DLP) | Technical measures that detect or prevent sensitive data from leaving the organization, for example by email, upload or AI tools. |

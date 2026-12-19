@@ -1,4 +1,4 @@
-<!-- translation-of: docs/glossary.md | source-sha256: 52d4a66ec4d3d676 -->
+<!-- translation-of: docs/glossary.md | source-sha256: ef81c84d061eab8d -->
 # ACP-Glossar
 
 > Übersetzung der englischen Fassung (`docs/glossary.md`). Bei Abweichungen gilt die englische Fassung.
@@ -13,7 +13,7 @@ Kurze Erklärungen der Begriffe, die im ACP-Framework, im Fragenkatalog und in d
 | Business Continuity und Disaster Recovery | Pläne, mit denen kritische Geschäftsprozesse während einer Störung weiterlaufen (Business Continuity) und IT-Systeme danach wiederhergestellt werden (Disaster Recovery). |
 | Business-Impact-Analyse (BIA) | Analyse, welche Geschäftsprozesse, Daten und Systeme am wichtigsten sind und welche Folgen ein Ausfall hätte. Sie ist die Grundlage für den Entscheid, wie lange sie höchstens ausfallen (RTO) und wie viele Daten verloren gehen dürfen (RPO). |
 | CEO-Fraud | Betrug, bei dem sich Kriminelle als Vorgesetzte oder Lieferanten ausgeben, meist per E-Mail oder Telefon, um eine dringende Zahlung oder eine Änderung der Bankverbindung auszulösen. |
-| Control | Konkrete Sicherheitsmassnahme, die ACP bewertet, zum Beispiel «Multi-Faktor-Authentifizierung wird eingesetzt». Jedes Control erhält eine Bewertung von 0 bis 3. |
+| Control | Konkrete Sicherheitsmassnahme, die ACP bewertet, zum Beispiel «Multi-Faktor-Authentifizierung ist erzwungen». Jedes Control erhält eine Bewertung von 0 bis 3. |
 | Cyber Resilience Act (CRA) | EU-Verordnung zur Cybersicherheit von Produkten mit digitalen Elementen, etwa Software und vernetzten Geräten. Die Meldepflichten für Hersteller gelten seit dem 11. September 2026, die übrigen Anforderungen ab dem 11. Dezember 2027. |
 | Data Loss Prevention (DLP) | Technische Massnahmen, die erkennen oder verhindern, dass sensible Daten die Organisation verlassen, etwa per E-Mail, Upload oder über KI-Tools. |
 | Deepfake | Täuschend echte, aber gefälschte Tonaufnahmen, Bilder oder Videos, die mit KI erstellt wurden, zum Beispiel die nachgeahmte Stimme einer vorgesetzten Person am Telefon. |
