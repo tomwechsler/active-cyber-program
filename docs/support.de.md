@@ -1,4 +1,4 @@
-<!-- translation-of: docs/support.md | source-sha256: 240238b092f536d0 -->
+<!-- translation-of: docs/support.md | source-sha256: 0bc0b92381b0443a -->
 # Unterstützung durch Wechsler Information Solution
 
 > Übersetzung der englischen Fassung (`docs/support.md`). Bei Abweichungen gilt die englische Fassung.
@@ -25,7 +25,7 @@ Sie dürfen die Selbstbewertung ohne mich mit Ihren Kunden durchführen. Bewerte
 
 Begleitete Selbstbewertung, Massnahmenplan, Umsetzungsbegleitung und die Begleitung von Kundengesprächen gelten für die betreffende Organisation als Beratung. Dasselbe gilt für Hilfe beim Beheben von Feststellungen aus einem ACP-Assessment.
 
-Hat Wechsler Information Solution eine Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie bei dieser Organisation kein Assessment durchführen. Weil ich die Assessments derzeit alle selbst durchführe, ist ein offizielles Assessment bei mir erst 24 Monate nach der letzten Beratung möglich. Wenn Sie beides planen, besprechen wir das im ersten Gespräch.
+Hat Wechsler Information Solution eine Organisation in den letzten 24 Monaten zu ihrem Cybersecurity-Programm beraten, kann sie bei dieser Organisation kein Assessment durchführen. Weil ich die Assessments derzeit alle selbst durchführe, ist ein offizielles Assessment bei mir erst 24 Monate nach der letzten Beratung möglich. Wenn Sie beides planen, besprechen wir das im Erstgespräch.
 
 Allgemeine Schulungen, die nicht auf Ihr Cybersecurity-Programm zugeschnitten sind, gelten nicht als Beratung.
 

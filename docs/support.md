@@ -22,7 +22,7 @@ You may perform the self-assessment with your customers without me. If you asses
 
 A guided self-assessment, an improvement plan, implementation support and accompanying customer meetings count as consulting for the organization concerned. The same applies to help in remediating findings of an ACP assessment.
 
-If Wechsler Information Solution has advised an organization on its cybersecurity program within the previous 24 months, it cannot assess that organization. As I currently perform all assessments myself, an official assessment by me is only possible 24 months after the last consulting. If you are planning both, we will discuss this in the first meeting.
+If Wechsler Information Solution has advised an organization on its cybersecurity program within the previous 24 months, it cannot assess that organization. As I currently perform all assessments myself, an official assessment by me is only possible 24 months after the last consulting. If you are planning both, we will discuss this in the initial call.
 
 General training that is not tailored to your cybersecurity program is not considered consulting.
 
