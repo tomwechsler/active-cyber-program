@@ -99,7 +99,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | ---- | ------- | ---- | ------------------ | ------------ |
 | 4.1 | User account management is controlled | Art. 21(2)(i) | A.5.16, A.5.17, A.5.18 | PR.AA-01, PR.AA-02 |
 | 4.2 | Role-based access control is implemented | Art. 21(2)(i) | A.5.15, A.5.18, A.8.3 | PR.AA-05 |
-| 4.3 | Multi-factor authentication is used for remote access, cloud services and administrative accounts **[KO]** | Art. 21(2)(j) | A.5.17, A.8.5 | PR.AA-03 |
+| 4.3 | Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts **[KO]** | Art. 21(2)(j) | A.5.17, A.8.5 | PR.AA-03 |
 | 4.4 | Privileged accounts are restricted and monitored **[KO]** | Art. 21(2)(i) | A.5.17, A.8.2, A.8.18 | PR.AA-05, DE.CM-03 |
 | 4.5 | Access rights are reviewed periodically | Art. 21(2)(i) | A.5.18 | PR.AA-05 |
 | 4.6 | User accounts are removed when employees leave | Art. 21(2)(i) | A.5.11, A.5.18, A.6.5 | PR.AA-01, PR.AA-05 |

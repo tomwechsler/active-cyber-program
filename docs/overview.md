@@ -38,7 +38,7 @@ See [framework/acp-principles.md](../framework/acp-principles.md).
 
 ## Control Domains and Controls
 
-The framework defines **eleven control domains** covering governance, operational processes, and technical protection mechanisms. Each domain contains concrete controls, for example "Multi-factor authentication is used for remote access, cloud services and administrative accounts".
+The framework defines **eleven control domains** covering governance, operational processes, and technical protection mechanisms. Each domain contains concrete controls, for example "Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts".
 
 ![The eleven ACP control domains in six groups; Domains 1, 4, 8, 9 and 11 are critical](../assets/acp-framework-diagram.svg)
 

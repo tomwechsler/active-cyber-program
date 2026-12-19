@@ -6,6 +6,17 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.7.2] - 2026-12-19
+
+Clarification of knock-out control 4.3. Its title now states what the guidance has required since 2.7, and the questionnaire states when an exception to the MFA requirement is acceptable. Other controls, the knock-out list, scoring rules and certification requirements are unchanged. In individual cases with exceptions, 4.3 may be scored differently than under version 2.7.1.
+
+### Changed
+- Knock-out control 4.3, title in all documents: "Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts" (previously "Multi-factor authentication is used for remote access, cloud services and administrative accounts"). The guidance has covered all logins reachable from the internet since 2.7.
+- Knock-out control 4.3, questionnaire (English and German), guiding question and guidance for score 2: exceptions only for services without MFA support; they are documented, approved and additionally protected, for example by access only from the company network or a unique, strong password
+- Version references, examples and registry refer to framework version 2.7.2; questionnaire PDFs regenerated
+
+---
+
 ## [2.7.1] - 2026-12-19
 
 Corrections to the German texts. Controls, guiding questions and scoring guidance of the authoritative English version, knock-out controls, scoring rules and certification requirements are unchanged.

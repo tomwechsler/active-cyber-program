@@ -63,7 +63,7 @@ Controls marked **[KO]** are knock-out controls. A score of 0 in a knock-out con
 
 4.1 User account management is controlled  
 4.2 Role-based access control is implemented  
-4.3 Multi-factor authentication is used for remote access, cloud services and administrative accounts **[KO]**  
+4.3 Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts **[KO]**  
 4.4 Privileged accounts are restricted and monitored **[KO]**  
 4.5 Access rights are reviewed periodically  
 4.6 User accounts are removed when employees leave  
