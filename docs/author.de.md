@@ -1,4 +1,4 @@
-<!-- translation-of: docs/author.md | source-sha256: a6edc6c1ccaf74bf -->
+<!-- translation-of: docs/author.md | source-sha256: fa18112733318bcd -->
 # Über den Autor
 
 > Übersetzung der englischen Fassung (`docs/author.md`). Bei Abweichungen gilt die englische Fassung.
@@ -38,7 +38,8 @@ Tom Wechsler hat das Framework geschrieben, pflegt es und führt die offiziellen
 
 * Certified NIST CSF 2.0 Lead Implementer und Lead Auditor
 * Certified NIST AI Risk Management Framework (RMF) Architect
-* Certified ISO/IEC 42001 Lead Implementer und Lead Auditor
+* Certified ISO 27001 Lead Implementer
+* Certified ISO 42001 Lead Implementer und Lead Auditor
 * Certified ISO 31000 Internal Controls Risk Analyst (CICRA)
 
 **Cloud und Infrastruktur**

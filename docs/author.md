@@ -35,7 +35,8 @@ Tom Wechsler wrote the framework, maintains it and currently performs all offici
 
 * Certified NIST CSF 2.0 Lead Implementer and Lead Auditor
 * Certified NIST AI Risk Management Framework (RMF) Architect
-* Certified ISO/IEC 42001 Lead Implementer and Lead Auditor
+* Certified ISO 27001 Lead Implementer
+* Certified ISO 42001 Lead Implementer and Lead Auditor
 * Certified ISO 31000 Internal Controls Risk Analyst (CICRA)
 
 **Cloud and infrastructure**
