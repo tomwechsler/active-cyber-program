@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://acp.videotrainer.ch/"><img src="https://img.shields.io/badge/self--assessment-start%20web%20app-2f6db3?style=for-the-badge" alt="Start the ACP self-assessment"></a>
+  <a href="https://www.active-cyber-program.ch/"><img src="https://img.shields.io/badge/self--assessment-start%20web%20app-2f6db3?style=for-the-badge" alt="Start the ACP self-assessment"></a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@ What ACP stands for: **Cybersecurity starts with management, not with the IT tea
 
 You do not need to read all documents to get started with ACP:
 
-1. Do the self-assessment in the free [web app](https://acp.videotrainer.ch/) (in German, 45–60 minutes) or with the [questionnaire as a PDF](./templates/acp-assessment-questionnaire.pdf).
+1. Do the self-assessment in the free [web app](https://www.active-cyber-program.ch/) (in German, 45–60 minutes) or with the [questionnaire as a PDF](./templates/acp-assessment-questionnaire.pdf).
 2. Plan the next steps with the [improvement plan](./templates/improvement-plan-template.md).
 
 More in the [3-minute quick start](./docs/quick-start.md) ([German](./docs/quick-start.de.md)).
@@ -68,11 +68,11 @@ How much a result can prove depends on how it was created:
 
 | Level | What it is | What it shows |
 | ----- | ---------- | ------------- |
-| Self-assessment | Your own assessment, for example with the free [web app](https://acp.videotrainer.ch/) | An overview and a basis for discussion, not proof |
+| Self-assessment | Your own assessment, for example with the free [web app](https://www.active-cyber-program.ch/) | An overview and a basis for discussion, not proof |
 | Self-assessment with evidence | The evidence listed under "Show" in the [questionnaire](./assessment/assessment-questionnaire.md) is presented for each control | A result that the other party can check, but no independent review |
 | Official ACP Assessment | An authorized assessor reviews the evidence | An independently reviewed result and, if the requirements are met, the ACP Certification |
 
-The [web app](https://acp.videotrainer.ch/) (in German) requires no registration and uses no cookies. All entries stay in your browser and are not stored. The result can be saved as a PDF, and your progress can be saved as a file on your own device and loaded again later. The source code is public: [github.com/tomwechsler/acp-app](https://github.com/tomwechsler/acp-app).
+The [web app](https://www.active-cyber-program.ch/) (in German) requires no registration and uses no cookies. All entries stay in your browser and are not stored. The result can be saved as a PDF, and your progress can be saved as a file on your own device and loaded again later. The source code is public: [github.com/tomwechsler/acp-app](https://github.com/tomwechsler/acp-app).
 
 For a step-by-step approach, see the [self-assessment guide](./docs/self-assessment-guide.md). Plan the next steps with the [improvement plan](./templates/improvement-plan-template.md). You can carry out both without outside help. If you would like support, see [support from Wechsler Information Solution](./docs/support.md).
 
@@ -116,7 +116,7 @@ The first ACP partner is [crOSS Technologies](https://cross-technologies.de/) in
 
 | Topic | Documents |
 | ----- | --------- |
-| Getting started | [Quick start](./docs/quick-start.md) ([German](./docs/quick-start.de.md)) · [Web app](https://acp.videotrainer.ch/) (in German) |
+| Getting started | [Quick start](./docs/quick-start.md) ([German](./docs/quick-start.de.md)) · [Web app](https://www.active-cyber-program.ch/) (in German) |
 | Overview | [Framework overview and methodology](./docs/overview.md) · [Principles](./framework/acp-principles.md) · [Control domains](./framework/control-domains.md) · [Maturity levels](./framework/maturity-levels.md) |
 | Assessment | [Checklist](./assessment/assessment-checklist.md) (authoritative list of controls) · [Questionnaire](./assessment/assessment-questionnaire.md) ([PDF](./templates/acp-assessment-questionnaire.pdf), German: [Markdown](./assessment/assessment-questionnaire.de.md), [PDF](./templates/acp-assessment-questionnaire-de.pdf)) · [Scoring model](./assessment/scoring-model.md) · [Evidence requirements](./assessment/evidence-requirements.md) |
 | Standards | [Control mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |

@@ -103,7 +103,7 @@ The scoring model measures both the **existence of controls** and the **active m
 * [assessment/assessment-checklist.md](../assessment/assessment-checklist.md): authoritative list of controls
 * [assessment/evidence-requirements.md](../assessment/evidence-requirements.md): types of evidence
 * [assessment/scoring-model.md](../assessment/scoring-model.md): scoring and certification rules
-* ACP self-assessment web app: [acp.videotrainer.ch](https://acp.videotrainer.ch/)
+* ACP self-assessment web app: [www.active-cyber-program.ch](https://www.active-cyber-program.ch/)
 
 ## Assessment Outcome
 

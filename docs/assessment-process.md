@@ -61,7 +61,7 @@ The scope, the framework version and any additional critical domains are documen
 
 The organization prepares for the assessment. Typical activities:
 
-* completing a self-assessment with the questionnaire (`assessment/assessment-questionnaire.md`) or the [ACP self-assessment web app](https://acp.videotrainer.ch/); this shows early which areas need attention
+* completing a self-assessment with the questionnaire (`assessment/assessment-questionnaire.md`) or the [ACP self-assessment web app](https://www.active-cyber-program.ch/); this shows early which areas need attention
 * collecting evidence for each control (see `assessment/evidence-requirements.md` and the scoring guidance in the questionnaire)
 * naming contacts, including the IT service provider if IT operations are outsourced
 * scheduling interviews and demonstrations

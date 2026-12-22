@@ -106,7 +106,7 @@ See [support](./support.md).
 
 ## Is the web app really free, and what happens to our data?
 
-Yes. The [ACP self-assessment web app](https://acp.videotrainer.ch/) is free and requires no registration. Your answers stay in your browser. They are not stored or transmitted to a server, and no cookies or tracking tools are used. When you close or reload the page, all entries are deleted. You can save the result as a PDF using the print function. To continue later, for the next self-assessment or for your IT service provider, you can save your progress as a file on your own device and load it again. The file shows your gaps, so treat it as confidential. It is not evidence.
+Yes. The [ACP self-assessment web app](https://www.active-cyber-program.ch/) is free and requires no registration. Your answers stay in your browser. They are not stored or transmitted to a server, and no cookies or tracking tools are used. When you close or reload the page, all entries are deleted. You can save the result as a PDF using the print function. To continue later, for the next self-assessment or for your IT service provider, you can save your progress as a file on your own device and load it again. The file shows your gaps, so treat it as confidential. It is not evidence.
 
 ## How long does the self-assessment take?
 
@@ -203,7 +203,7 @@ Certified organizations are listed in the public [ACP Certification Registry](..
 
 ## What does an assessment cost?
 
-Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services, including the official assessment by size of the organization, are on the page [support and prices](https://acp.videotrainer.ch/unterstuetzung.html) (in German).
+Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services, including the official assessment by size of the organization, are on the page [support and prices](https://www.active-cyber-program.ch/unterstuetzung.html) (in German).
 
 After a free and non-binding initial call, you receive a written offer before any work begins. Only this offer is binding. Fees do not depend on the assessment result or the certification decision.
 

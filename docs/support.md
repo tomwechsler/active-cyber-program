@@ -1,6 +1,6 @@
 # Support from Wechsler Information Solution
 
-You can use ACP without me. The framework, the questionnaire, the self-assessment guide and the [web app](https://acp.videotrainer.ch/) (in German) are freely available. The web app requires no registration and uses no cookies, and your entries stay in your browser.
+You can use ACP without me. The framework, the questionnaire, the self-assessment guide and the [web app](https://www.active-cyber-program.ch/) (in German) are freely available. The web app requires no registration and uses no cookies, and your entries stay in your browser.
 
 Sometimes an outside view helps. For this, I offer the following with Wechsler Information Solution:
 
@@ -12,7 +12,7 @@ Sometimes an outside view helps. For this, I offer the following with Wechsler I
 
 ## Prices
 
-Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services are on the page [support and prices](https://acp.videotrainer.ch/unterstuetzung.html) (in German). Only the written offer is binding.
+Wechsler Information Solution charges by effort at CHF 250 per hour excluding VAT (customers outside Switzerland: EUR 250 per hour, without Swiss VAT). Indicative prices for all services are on the page [support and prices](https://www.active-cyber-program.ch/unterstuetzung.html) (in German). Only the written offer is binding.
 
 ## For IT Service Providers
 

@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: 05eb3d039e87914a -->
+<!-- translation-of: docs/faq.md | source-sha256: 22392179fea00015 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -109,7 +109,7 @@ Siehe [Unterstützung](./support.de.md).
 
 ## Ist die Web-App wirklich kostenlos, und was geschieht mit unseren Daten?
 
-Ja. Die [Web-App zur ACP-Selbstbewertung](https://acp.videotrainer.ch/) ist kostenlos und ohne Anmeldung nutzbar. Ihre Antworten bleiben in Ihrem Browser. Sie werden weder gespeichert noch an einen Server übertragen, und es werden keine Cookies oder Tracking-Tools verwendet. Beim Schliessen oder Neuladen der Seite werden alle Eingaben gelöscht. Das Resultat können Sie über die Druckfunktion als PDF speichern. Um später weiterzumachen, für die nächste Selbstbewertung oder für Ihren IT-Dienstleister, können Sie einen Zwischenstand als Datei auf Ihrem eigenen Gerät speichern und wieder laden. Die Datei zeigt Ihre Lücken, behandeln Sie sie deshalb vertraulich. Sie ist kein Nachweis.
+Ja. Die [Web-App zur ACP-Selbstbewertung](https://www.active-cyber-program.ch/) ist kostenlos und ohne Anmeldung nutzbar. Ihre Antworten bleiben in Ihrem Browser. Sie werden weder gespeichert noch an einen Server übertragen, und es werden keine Cookies oder Tracking-Tools verwendet. Beim Schliessen oder Neuladen der Seite werden alle Eingaben gelöscht. Das Resultat können Sie über die Druckfunktion als PDF speichern. Um später weiterzumachen, für die nächste Selbstbewertung oder für Ihren IT-Dienstleister, können Sie einen Zwischenstand als Datei auf Ihrem eigenen Gerät speichern und wieder laden. Die Datei zeigt Ihre Lücken, behandeln Sie sie deshalb vertraulich. Sie ist kein Nachweis.
 
 ## Wie lange dauert die Selbstbewertung?
 
@@ -206,7 +206,7 @@ Zertifizierte Organisationen werden im öffentlichen [ACP-Zertifizierungsregiste
 
 ## Was kostet ein Assessment?
 
-Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen, auch für das offizielle Assessment nach Grösse der Organisation, finden Sie auf der Seite [Unterstützung und Preise](https://acp.videotrainer.ch/unterstuetzung.html).
+Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen, auch für das offizielle Assessment nach Grösse der Organisation, finden Sie auf der Seite [Unterstützung und Preise](https://www.active-cyber-program.ch/unterstuetzung.html).
 
 Nach einem kostenlosen und unverbindlichen Erstgespräch erhalten Sie ein schriftliches Angebot, bevor irgendeine Arbeit beginnt. Verbindlich ist erst dieses Angebot. Die Kosten hängen nicht vom Ergebnis des Assessments oder vom Zertifizierungsentscheid ab.
 

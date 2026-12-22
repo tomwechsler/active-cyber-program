@@ -1,9 +1,9 @@
-<!-- translation-of: docs/support.md | source-sha256: 0bc0b92381b0443a -->
+<!-- translation-of: docs/support.md | source-sha256: 085e67b3b1c29d8d -->
 # Unterstützung durch Wechsler Information Solution
 
 > Übersetzung der englischen Fassung (`docs/support.md`). Bei Abweichungen gilt die englische Fassung.
 
-Sie können ACP ohne mich nutzen. Framework, Fragenkatalog, Leitfaden zur Selbstbewertung und [Web-App](https://acp.videotrainer.ch/) sind frei zugänglich. Die Web-App braucht keine Anmeldung, verwendet keine Cookies, und Ihre Eingaben bleiben in Ihrem Browser.
+Sie können ACP ohne mich nutzen. Framework, Fragenkatalog, Leitfaden zur Selbstbewertung und [Web-App](https://www.active-cyber-program.ch/) sind frei zugänglich. Die Web-App braucht keine Anmeldung, verwendet keine Cookies, und Ihre Eingaben bleiben in Ihrem Browser.
 
 Manchmal hilft ein Blick von aussen. Dafür biete ich mit Wechsler Information Solution an:
 
@@ -15,7 +15,7 @@ Manchmal hilft ein Blick von aussen. Dafür biete ich mit Wechsler Information S
 
 ## Preise
 
-Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen finden Sie auf der Seite [Unterstützung und Preise](https://acp.videotrainer.ch/unterstuetzung.html). Verbindlich ist erst das schriftliche Angebot.
+Wechsler Information Solution verrechnet nach Aufwand: CHF 250.– pro Stunde exkl. MwSt. (Kunden im Ausland: EUR 250 pro Stunde, ohne Schweizer Mehrwertsteuer). Richtpreise für alle Leistungen finden Sie auf der Seite [Unterstützung und Preise](https://www.active-cyber-program.ch/unterstuetzung.html). Verbindlich ist erst das schriftliche Angebot.
 
 ## Für IT-Dienstleister
 

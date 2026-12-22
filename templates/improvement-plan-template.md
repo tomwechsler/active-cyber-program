@@ -10,7 +10,7 @@ Last updated:
 
 # How to Use This Plan
 
-1. Take the results of the ACP assessment or self-assessment: the assessment report, the completed questionnaire or the result of the [ACP self-assessment web app](https://acp.videotrainer.ch/).
+1. Take the results of the ACP assessment or self-assessment: the assessment report, the completed questionnaire or the result of the [ACP self-assessment web app](https://www.active-cyber-program.ch/).
 2. Enter one row for each control that needs improvement, with its control ID.
 3. Sort the rows into the four priority groups below and work through them in this order.
 4. Name one responsible person and a realistic due date for each action.

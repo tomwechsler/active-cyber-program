@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 262f4f6e416dc9c1 -->
+<!-- translation-of: README.md | source-sha256: 6d0be4c8fe3746d2 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://acp.videotrainer.ch/"><img src="https://img.shields.io/badge/Selbstbewertung-Web--App%20starten-2f6db3?style=for-the-badge" alt="ACP-Selbstbewertung starten"></a>
+  <a href="https://www.active-cyber-program.ch/"><img src="https://img.shields.io/badge/Selbstbewertung-Web--App%20starten-2f6db3?style=for-the-badge" alt="ACP-Selbstbewertung starten"></a>
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ Wofür ACP steht: **Cybersecurity beginnt bei der Geschäftsleitung, nicht beim 
 
 Sie müssen nicht alle Dokumente lesen, um mit ACP zu beginnen:
 
-1. Machen Sie die Selbstbewertung in der kostenlosen [Web-App](https://acp.videotrainer.ch/) (45–60 Minuten) oder mit dem [Fragenkatalog als PDF](./templates/acp-assessment-questionnaire-de.pdf).
+1. Machen Sie die Selbstbewertung in der kostenlosen [Web-App](https://www.active-cyber-program.ch/) (45–60 Minuten) oder mit dem [Fragenkatalog als PDF](./templates/acp-assessment-questionnaire-de.pdf).
 2. Planen Sie die nächsten Schritte mit dem [Massnahmenplan](./templates/improvement-plan-template.de.md).
 
 Mehr dazu im [Schnellstart in 3 Minuten](./docs/quick-start.de.md).
@@ -71,11 +71,11 @@ Wie viel ein Resultat belegt, hängt davon ab, wie es entstanden ist:
 
 | Stufe | Was es ist | Was es zeigt |
 | ----- | ---------- | ------------ |
-| Selbstbewertung | Ihre eigene Einschätzung, zum Beispiel mit der kostenlosen [Web-App](https://acp.videotrainer.ch/) | Einen Überblick und eine Gesprächsgrundlage, keinen Beweis |
+| Selbstbewertung | Ihre eigene Einschätzung, zum Beispiel mit der kostenlosen [Web-App](https://www.active-cyber-program.ch/) | Einen Überblick und eine Gesprächsgrundlage, keinen Beweis |
 | Selbstbewertung mit Nachweisen | Die Nachweise, die im [Fragenkatalog](./assessment/assessment-questionnaire.de.md) unter «Zeigen lassen» stehen, werden pro Control vorgelegt | Ein Resultat, das die andere Seite überprüfen kann, aber keine unabhängige Prüfung |
 | Offizielles ACP-Assessment | Ein autorisierter Assessor prüft die Nachweise | Ein unabhängig geprüftes Resultat und, wenn die Anforderungen erfüllt sind, die ACP-Zertifizierung |
 
-Die [Web-App](https://acp.videotrainer.ch/) braucht keine Anmeldung und verwendet keine Cookies. Alle Eingaben bleiben in Ihrem Browser und werden nicht gespeichert. Das Resultat können Sie als PDF sichern, einen Zwischenstand als Datei auf Ihrem eigenen Gerät, um ihn später wieder zu laden. Der Quellcode ist öffentlich: [github.com/tomwechsler/acp-app](https://github.com/tomwechsler/acp-app).
+Die [Web-App](https://www.active-cyber-program.ch/) braucht keine Anmeldung und verwendet keine Cookies. Alle Eingaben bleiben in Ihrem Browser und werden nicht gespeichert. Das Resultat können Sie als PDF sichern, einen Zwischenstand als Datei auf Ihrem eigenen Gerät, um ihn später wieder zu laden. Der Quellcode ist öffentlich: [github.com/tomwechsler/acp-app](https://github.com/tomwechsler/acp-app).
 
 Schritt für Schritt hilft der [Leitfaden zur Selbstbewertung](./docs/self-assessment-guide.de.md). Die nächsten Schritte planen Sie mit dem [Massnahmenplan](./templates/improvement-plan-template.de.md). Beides können Sie ohne Hilfe von aussen durchführen. Wenn Sie Unterstützung möchten, siehe [Unterstützung durch Wechsler Information Solution](./docs/support.de.md).
 
@@ -119,7 +119,7 @@ Erster ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in H
 
 | Thema | Dokumente |
 | ----- | --------- |
-| Einstieg | [Schnellstart](./docs/quick-start.de.md) auf Deutsch ([Englisch](./docs/quick-start.md)) · [Web-App](https://acp.videotrainer.ch/) |
+| Einstieg | [Schnellstart](./docs/quick-start.de.md) auf Deutsch ([Englisch](./docs/quick-start.md)) · [Web-App](https://www.active-cyber-program.ch/) |
 | Überblick | [Framework-Übersicht und Methodik](./docs/overview.md) · [Prinzipien](./framework/acp-principles.md) · [Control-Domänen](./framework/control-domains.md) · [Reifegrade](./framework/maturity-levels.md) |
 | Assessment | [Checkliste](./assessment/assessment-checklist.md) (massgebende Liste der Controls) · [Fragenkatalog](./assessment/assessment-questionnaire.de.md) auf Deutsch ([PDF](./templates/acp-assessment-questionnaire-de.pdf), Englisch: [Markdown](./assessment/assessment-questionnaire.md), [PDF](./templates/acp-assessment-questionnaire.pdf)) · [Scoring-Modell](./assessment/scoring-model.md) · [Anforderungen an Nachweise](./assessment/evidence-requirements.md) |
 | Standards | [Control-Mapping](./framework/control-mapping.md): NIS2, ISO/IEC 27001, NIST CSF 2.0, NIST AI RMF, ISO/IEC 42001, OWASP, ISO/IEC 27090, DORA |

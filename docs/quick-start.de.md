@@ -1,4 +1,4 @@
-<!-- translation-of: docs/quick-start.md | source-sha256: 54c25a894197051a -->
+<!-- translation-of: docs/quick-start.md | source-sha256: 1e72a26f68b95b0e -->
 # Schnellstart: ACP in 3 Minuten
 
 > Übersetzung der englischen Fassung (`docs/quick-start.md`). Bei Abweichungen gilt die englische Fassung.
@@ -13,7 +13,7 @@ ACP beurteilt, ob eine Organisation ihre Cybersecurity aktiv betreibt: ob Sicher
 
 **1. Standort bestimmen (45–60 Minuten)**
 
-Machen Sie die Selbstbewertung in der kostenlosen [Web-App](https://acp.videotrainer.ch/): ohne Anmeldung, ohne Cookies, und Ihre Angaben bleiben in Ihrem Browser. Am besten gemeinsam mit der Person, die Ihre IT betreut, intern oder beim IT-Dienstleister. Lieber auf Papier? Nehmen Sie den [Fragenkatalog als PDF](../templates/acp-assessment-questionnaire-de.pdf).
+Machen Sie die Selbstbewertung in der kostenlosen [Web-App](https://www.active-cyber-program.ch/): ohne Anmeldung, ohne Cookies, und Ihre Angaben bleiben in Ihrem Browser. Am besten gemeinsam mit der Person, die Ihre IT betreut, intern oder beim IT-Dienstleister. Lieber auf Papier? Nehmen Sie den [Fragenkatalog als PDF](../templates/acp-assessment-questionnaire-de.pdf).
 
 **2. Resultat besprechen**
 

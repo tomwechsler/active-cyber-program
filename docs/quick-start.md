@@ -10,7 +10,7 @@ ACP assesses whether an organization actively manages its cybersecurity: whether
 
 **1. Find out where you stand (45–60 minutes)**
 
-Do the self-assessment in the free [web app](https://acp.videotrainer.ch/) (in German): no registration, no cookies, and your entries stay in your browser. Ideally, do it together with the person who looks after your IT, internally or at your IT service provider. Prefer paper? Use the [questionnaire as a PDF](../templates/acp-assessment-questionnaire.pdf).
+Do the self-assessment in the free [web app](https://www.active-cyber-program.ch/) (in German): no registration, no cookies, and your entries stay in your browser. Ideally, do it together with the person who looks after your IT, internally or at your IT service provider. Prefer paper? Use the [questionnaire as a PDF](../templates/acp-assessment-questionnaire.pdf).
 
 **2. Discuss the result**
 

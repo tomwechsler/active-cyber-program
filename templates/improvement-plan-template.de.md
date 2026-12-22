@@ -1,4 +1,4 @@
-<!-- translation-of: templates/improvement-plan-template.md | source-sha256: 68873bfb600f5612 -->
+<!-- translation-of: templates/improvement-plan-template.md | source-sha256: 0977abcb1a217fb4 -->
 # ACP-Massnahmenplan
 
 > Übersetzung der englischen Fassung (`templates/improvement-plan-template.md`). Bei Abweichungen gilt die englische Fassung.
@@ -13,7 +13,7 @@ Zuletzt aktualisiert:
 
 # So verwenden Sie diesen Plan
 
-1. Nehmen Sie die Ergebnisse des ACP-Assessments oder der Selbstbewertung zur Hand: den Assessment-Bericht, den ausgefüllten Fragenkatalog oder das Ergebnis der [ACP-Web-App zur Selbstbewertung](https://acp.videotrainer.ch/).
+1. Nehmen Sie die Ergebnisse des ACP-Assessments oder der Selbstbewertung zur Hand: den Assessment-Bericht, den ausgefüllten Fragenkatalog oder das Ergebnis der [ACP-Web-App zur Selbstbewertung](https://www.active-cyber-program.ch/).
 2. Erfassen Sie für jedes Control, das verbessert werden muss, eine Zeile mit der Control-ID.
 3. Ordnen Sie die Zeilen den vier Prioritätsgruppen unten zu und arbeiten Sie diese in dieser Reihenfolge ab.
 4. Legen Sie für jede Massnahme eine verantwortliche Person und einen realistischen Termin fest.
