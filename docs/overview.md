@@ -120,6 +120,7 @@ The steps from the first contact to the certification decision are described in 
 
 * **Structured evaluation:** cybersecurity is evaluated using clearly defined domains and controls, which supports consistent assessments.
 * **Evidence-based assessment:** assessments rely on documented evidence and operational validation rather than assumptions.
+* **Recognized audit principles:** assessments are guided by the principles of auditing in ISO 19011 and, for information security, by ISO/IEC 27007. The scoring model and maturity levels are ACP's own. See the [methodological basis](./assessment-process.md#methodological-basis).
 * **Practical applicability:** the methodology is applicable to organizations of different sizes and industries; requirements are applied proportionately to small organizations.
 * **Continuous improvement:** organizations are encouraged to use assessment results to strengthen their cybersecurity programs over time.
 

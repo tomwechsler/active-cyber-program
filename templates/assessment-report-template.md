@@ -59,7 +59,9 @@ The ACP assessment was performed using the following methods:
 
 The evaluation follows the ACP assessment checklist, the ACP assessment questionnaire and the ACP scoring model (`assessment/scoring-model.md`).
 
-Control scores and the corresponding evidence references are documented in the completed ACP assessment questionnaire, which is attached to this report.
+Evidence was checked by sampling, with a focus on the knock-out controls, the critical domains and the most important processes, data and systems. Control scores and the corresponding evidence references, including the samples, are documented in the completed ACP assessment questionnaire, which is attached to this report.
+
+Closing meeting (date and participants):  
 
 ---
 
@@ -132,11 +134,19 @@ List of recommended improvements identified during the assessment, with the affe
 
 ---
 
+# Limitations and Diverging Opinions
+
+Limitations of the assessment, for example evidence or systems that could not be reviewed, or persons who were not available:  
+
+Diverging opinions between the assessor and the organization that remained after the closing meeting:  
+
+---
+
 # Conclusion
 
 Based on the performed evaluation, the organization demonstrates the level of cybersecurity maturity described in this report.
 
-The results reflect the cybersecurity posture of the organization at the time of the assessment.
+The results are based on samples and reflect the cybersecurity posture of the organization at the time of the assessment.
 
 ---
 

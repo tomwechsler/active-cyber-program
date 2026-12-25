@@ -23,7 +23,7 @@ All ACP assessments are currently performed by Tom Wechsler (Wechsler Informatio
 | 3. Preparation | Self-assessment, evidence, contacts and schedule | Organization, supported by the assessor |
 | 4. Assessment | Documentation review, interviews and technical validation | Assessor, with the organization |
 | 5. Scoring | Every control is scored based on verified evidence | Assessor |
-| 6. Assessment report | Results, strengths and improvement recommendations | Assessor |
+| 6. Assessment report | Closing meeting on the preliminary results, then the report with results, strengths and improvement recommendations | Assessor |
 | 7. Certification decision | Granted, Pending or Not Granted | Wechsler Information Solution |
 | 8. Certificate and registry | Certificate, ACP Trust Label and registry entry | Wechsler Information Solution |
 | 9. Validity period | Annual confirmation and notifications | Organization |
@@ -104,6 +104,10 @@ Technical validation confirms that controls are not only documented but operatio
 * verification of access controls
 * review of backup and restore tests
 
+## Sampling
+
+Evidence is checked by sampling, for example selected user accounts, systems or backup records. Samples focus on the knock-out controls, the critical domains and the most important processes, data and systems. The samples are recorded with the evidence references in the completed questionnaire. Sampling cannot detect every weakness.
+
 ---
 
 # 5. Scoring
@@ -119,6 +123,8 @@ Each control is scored according to `assessment/scoring-model.md`:
 
 # 6. Assessment Report
 
+At the end of the assessment, the assessor presents the preliminary results in a closing meeting. The organization can correct factual errors. Diverging opinions that remain are recorded in the report.
+
 The assessor prepares an **ACP Assessment Report** (`templates/assessment-report-template.md`). The completed questionnaire with the control scores and evidence references is attached.
 
 The report includes:
@@ -128,6 +134,7 @@ The report includes:
 * results of the critical domain and knock-out checks
 * identified strengths
 * improvement recommendations with the affected control IDs
+* limitations of the assessment and diverging opinions, if any
 
 The organization can plan the recommended improvements with `templates/improvement-plan-template.md`.
 
@@ -171,6 +178,24 @@ See `docs/certification.md`.
 To renew the certification, the organization completes a reassessment before the certification expires. A reassessment may also be useful after significant changes or after major improvement measures.
 
 The reassessment follows the same process and verifies that controls remain active, improvements have been implemented and new risks are addressed.
+
+---
+
+# Methodological Basis
+
+ACP assessments are guided by the principles of auditing in ISO 19011 (Guidelines for auditing management systems). For information security, ISO/IEC 27007 (Guidelines for information security management systems auditing) provides additional guidance. This applies to assessments, follow-up reviews and reassessments.
+
+An ACP assessment is not an audit under these standards. They describe how audits are planned and conducted, not how maturity is scored. Control scores, maturity levels and knock-out controls are defined by ACP itself in `assessment/scoring-model.md`.
+
+| Principle (ISO 19011, clause 4) | How ACP applies it |
+| ------------------------------- | ------------------ |
+| Integrity | Assessors follow the published ACP rules and sign a confidentiality and impartiality declaration. The organization may influence the result only by providing evidence. |
+| Fair presentation | The report shows strengths and gaps, the limitations of the assessment and any diverging opinions. The rationale for the certification decision is documented, and the decision may be appealed. |
+| Due professional care | Assessors meet the qualification requirements in `docs/governance.md`. The scoring guidance supports their judgement but does not replace it. Requirements are applied proportionately to small organizations. |
+| Confidentiality | Where possible, sensitive evidence is shown instead of being handed over. Secrets are never provided as evidence (see Confidentiality below). |
+| Independence | A 24-month cooling-off period applies after consulting, a conflict of interest declaration is made before each assessment, and fees do not depend on the result. Currently, one person performs the assessments and makes the certification decisions (see `docs/governance.md`). |
+| Evidence-based approach | Only verified evidence is considered; a control without evidence is scored 0. Evidence is checked by sampling, and the samples are recorded. |
+| Risk-based approach | Assessment effort and samples focus on the knock-out controls, the critical domains and the most important processes, data and systems. The assessor may designate additional critical domains based on the organization's risk profile. |
 
 ---
 

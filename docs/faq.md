@@ -130,9 +130,11 @@ See also the [self-assessment guide](./self-assessment-guide.md).
 
 ## How does an official assessment work?
 
-After a free initial call, the scope is agreed in writing. You prepare with the self-assessment and collect evidence. The assessment itself consists of document review, interviews and technical demonstrations. You receive a report with scores, strengths and improvement recommendations, followed by the certification decision.
+After a free initial call, the scope is agreed in writing. You prepare with the self-assessment and collect evidence. The assessment itself consists of document review, interviews and technical demonstrations. In a closing meeting, the preliminary results are presented to you, and you can correct factual errors. You then receive a report with scores, strengths and improvement recommendations, followed by the certification decision.
 
-See the [assessment and certification process](./assessment-process.md).
+The assessment is guided by the principles of auditing in ISO 19011 and ISO/IEC 27007, but it is not an audit under these standards.
+
+See the [assessment and certification process](./assessment-process.md) and its [methodological basis](./assessment-process.md#methodological-basis).
 
 ## Is the assessment performed remotely or on site?
 

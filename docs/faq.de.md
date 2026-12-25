@@ -1,4 +1,4 @@
-<!-- translation-of: docs/faq.md | source-sha256: 22392179fea00015 -->
+<!-- translation-of: docs/faq.md | source-sha256: 31a22b0751cd3757 -->
 # ACP – Häufige Fragen
 
 > Übersetzung der englischen Fassung (`docs/faq.md`). Bei Abweichungen gilt die englische Fassung.
@@ -133,9 +133,11 @@ Siehe auch den [Leitfaden zur Selbstbewertung](./self-assessment-guide.de.md).
 
 ## Wie läuft ein offizielles Assessment ab?
 
-Nach einem kostenlosen Erstgespräch wird der Umfang schriftlich vereinbart. Sie bereiten sich mit der Selbstbewertung vor und stellen die Nachweise zusammen. Das Assessment selbst besteht aus der Prüfung von Unterlagen, Gesprächen und technischen Vorführungen. Sie erhalten einen Bericht mit Bewertungen, Stärken und Verbesserungsempfehlungen, danach folgt der Zertifizierungsentscheid.
+Nach einem kostenlosen Erstgespräch wird der Umfang schriftlich vereinbart. Sie bereiten sich mit der Selbstbewertung vor und stellen die Nachweise zusammen. Das Assessment selbst besteht aus der Prüfung von Unterlagen, Gesprächen und technischen Vorführungen. In einer Schlussbesprechung werden Ihnen die vorläufigen Ergebnisse vorgestellt, und Sie können Sachfehler richtigstellen. Anschliessend erhalten Sie einen Bericht mit Bewertungen, Stärken und Verbesserungsempfehlungen, danach folgt der Zertifizierungsentscheid.
 
-Siehe [Assessment- und Zertifizierungsprozess](./assessment-process.md) (Englisch).
+Das Assessment orientiert sich an den Auditgrundsätzen von ISO 19011 und ISO/IEC 27007, ist aber kein Audit nach diesen Normen.
+
+Siehe [Assessment- und Zertifizierungsprozess](./assessment-process.md) mit der [methodischen Grundlage](./assessment-process.md#methodological-basis) (Englisch).
 
 ## Findet das Assessment remote oder vor Ort statt?
 
