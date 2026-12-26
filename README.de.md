@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 6d0be4c8fe3746d2 -->
+<!-- translation-of: README.md | source-sha256: 18a89b6d5889522e -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.7.2-blue" alt="Framework-Version ACP 2.7.2">
+  <img src="https://img.shields.io/badge/framework-ACP%202.7.3-blue" alt="Framework-Version ACP 2.7.3">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="Lizenz CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Herausgeber Wechsler Information Solution">
@@ -153,7 +153,7 @@ active-cyber-program/
 
 ## Version, Feedback und Kontakt
 
-Aktuelle Version: **ACP Framework Version 2.7.2**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
+Aktuelle Version: **ACP Framework Version 2.7.3**. Änderungen sind im [CHANGELOG.md](./CHANGELOG.md) (Englisch) dokumentiert. Das Framework wird auf Basis neuer Bedrohungen, der Erfahrungen aus Assessments und der Rückmeldungen aus der Praxis weiterentwickelt.
 
 Fragen, Anregungen und Erfahrungen aus der Praxis sind willkommen: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 

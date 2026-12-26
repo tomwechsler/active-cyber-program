@@ -6,6 +6,28 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.7.3] - 2026-12-26
+
+Methodological basis of the assessment process. This version also records the changes published between 19 and 25 December 2026 without a version number. Controls, guiding questions and scoring guidance of the authoritative English version, knock-out controls, scoring rules and certification requirements are unchanged. Assessments lead to the same scores as under version 2.7.2.
+
+### Added
+- Assessment process, methodological basis: ACP assessments are guided by the principles of auditing in ISO 19011 and, for information security, by ISO/IEC 27007. A table shows how ACP applies the seven principles. An ACP assessment is not an audit under these standards; the scoring model and maturity levels are ACP's own.
+- Assessment process: evidence is checked by sampling, with a focus on the knock-out controls, the critical domains and the most important processes, data and systems. At the end of the assessment, the preliminary results are presented in a closing meeting, in which the organization can correct factual errors; diverging opinions that remain are recorded in the report.
+- Assessment report template: sampling, closing meeting (date and participants) and a new section "Limitations and Diverging Opinions"; the conclusion states that the results are based on samples
+- Overview and FAQ (English and German): short note on the methodological basis and the closing meeting
+
+### Changed
+- Links to the self-assessment web app use its new address www.active-cyber-program.ch (README, FAQ, quick start, self-assessment guide, support page, overview, assessment process and improvement plan template; English and German)
+- Author page (English and German): the certifications "Certified ISO 27001 Lead Implementer" and "Certified ISO 27001 Internal Controls Architect (CICA)" are listed
+- Support page (English and German): "initial call" ("Erstgespräch") used consistently
+- Version references, examples and registry refer to framework version 2.7.3; questionnaire PDFs regenerated
+
+### Fixed
+- Glossary (English and German): the example for "Control" matches the title of 4.3 ("Multi-factor authentication is enforced", "Multi-Faktor-Authentifizierung ist erzwungen")
+- German questionnaire: guiding question 3 of 4.3 follows the English text more closely ("Beschränken sich die Ausnahmen auf Dienste ohne MFA-Unterstützung, …")
+
+---
+
 ## [2.7.2] - 2026-12-19
 
 Clarification of knock-out control 4.3. Its title now states what the guidance has required since 2.7, and the questionnaire states when an exception to the MFA requirement is acceptable. Other controls, the knock-out list, scoring rules and certification requirements are unchanged. In individual cases with exceptions, 4.3 may be scored differently than under version 2.7.1.
