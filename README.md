@@ -106,8 +106,6 @@ Organizations that meet the requirements receive the ACP Certification for 24 mo
 
 The ACP Certification is issued only by Wechsler Information Solution. It is not accredited and does not constitute ISO/IEC 27001 certification or NIS2 compliance. Anyone may use the framework for internal assessments, but may not issue ACP certifications.
 
-The first ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. The company supports its customers with self-assessments based on ACP.
-
 [Assessment and certification process](./docs/assessment-process.md) · [Certification rules](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Certification Registry](./certifications/registry.md) · [ACP partners](./docs/partners.md)
 
 ---

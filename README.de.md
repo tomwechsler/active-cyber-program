@@ -1,4 +1,4 @@
-<!-- translation-of: README.md | source-sha256: 18a89b6d5889522e -->
+<!-- translation-of: README.md | source-sha256: cadad4c226abdc39 -->
 <p align="center">
   <img src="assets/acp-logo.png" alt="Active Cyber Program (ACP)" width="280">
 </p>
@@ -108,8 +108,6 @@ Die Controls sind NIS2, ISO/IEC 27001:2022 und NIST CSF 2.0 zugeordnet, für die
 Organisationen, die die Anforderungen erfüllen, erhalten die ACP-Zertifizierung für 24 Monate und dürfen das ACP Trust Label verwenden. In dieser Zeit reichen sie eine jährliche Bestätigung ein und melden wesentliche Änderungen und Sicherheitsvorfälle.
 
 Die ACP-Zertifizierung stellt ausschliesslich Wechsler Information Solution aus. Sie ist nicht akkreditiert und ist weder eine ISO/IEC-27001-Zertifizierung noch ein Nachweis der NIS2-Konformität. Alle dürfen das Framework für interne Assessments nutzen, aber keine ACP-Zertifizierungen ausstellen.
-
-Erster ACP-Partner ist [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen (Deutschland). Das Unternehmen begleitet seine Kunden bei der Selbstbewertung nach ACP.
 
 [Ablauf von Assessment und Zertifizierung](./docs/assessment-process.md) · [Zertifizierungsregeln](./docs/certification.md) · [Trust Label](./docs/trust-label.md) · [Zertifizierungsregister](./certifications/registry.md) · [ACP-Partner](./docs/partners.de.md)
 

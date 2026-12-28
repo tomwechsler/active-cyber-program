@@ -84,7 +84,7 @@ See the warnings of [BACS](https://www.bacs.admin.ch/de/26-ki-agenten-2-de) (in 
 
 ## Who is behind ACP?
 
-ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler. The first ACP partner is [crOSS Technologies](https://cross-technologies.de/) in Hüttlingen, Germany. Its assessors can perform official assessments once they have been authorized. Certification decisions are always made by Wechsler Information Solution.
+ACP is developed and maintained by Wechsler Information Solution, Oberbuchsiten, Switzerland. Assessments are currently performed by Tom Wechsler. ACP partners can perform official assessments once their assessors have been authorized. Certification decisions are always made by Wechsler Information Solution.
 
 See [author](./author.md), [ACP partners](./partners.md) and [governance](./governance.md).
 

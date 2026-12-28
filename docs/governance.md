@@ -44,7 +44,7 @@ Only assessments performed under the authority of **Wechsler Information Solutio
 
 ACP assessments are conducted by authorized assessors following the ACP methodology.
 
-**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). The first ACP partner, crOSS Technologies, has no authorized assessors yet (see ACP Partners below).
+**Current situation:** All ACP assessments are currently performed by Tom Wechsler (Wechsler Information Solution). No ACP partner has authorized assessors yet (see ACP Partners below).
 
 Assessors may include:
 
