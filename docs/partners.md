@@ -11,6 +11,7 @@ This page lists the current partners. Only organizations listed here are ACP par
 | Partner | Location | Partner since | Official ACP assessments |
 | ------- | -------- | ------------- | ------------------------ |
 | [crOSS Technologies UG (haftungsbeschränkt)](https://cross-technologies.de/) | Hüttlingen, Germany | December 2026 | Not yet: possible once its assessors have been authorized |
+| [Hacking-Kurse](https://hacking-kurse.de/) | Berlin, Germany | December 2026 | Not yet: possible once its assessors have been authorized |
 
 ---
 

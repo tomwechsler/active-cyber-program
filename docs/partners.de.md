@@ -1,4 +1,4 @@
-<!-- translation-of: docs/partners.md | source-sha256: 846f494031dc5afc -->
+<!-- translation-of: docs/partners.md | source-sha256: a3666603410104e2 -->
 # ACP-Partner
 
 > Übersetzung der englischen Fassung (`docs/partners.md`). Bei Abweichungen gilt die englische Fassung.
@@ -14,6 +14,7 @@ Diese Seite führt die aktuellen Partner auf. Nur die hier aufgeführten Organis
 | Partner | Ort | Partner seit | Offizielle ACP-Assessments |
 | ------- | --- | ------------ | -------------------------- |
 | [crOSS Technologies UG (haftungsbeschränkt)](https://cross-technologies.de/) | Hüttlingen, Deutschland | Dezember 2026 | Noch nicht: möglich, sobald die Assessoren autorisiert sind |
+| [Hacking-Kurse](https://hacking-kurse.de/) | Berlin, Deutschland | Dezember 2026 | Noch nicht: möglich, sobald die Assessoren autorisiert sind |
 
 ---
 
