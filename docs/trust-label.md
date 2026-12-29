@@ -1,8 +1,8 @@
 # ACP Trust Label
 
-The **ACP Trust Label** allows organizations to publicly demonstrate that they operate an **Active Cyber Program (ACP)**.
+The **ACP Trust Label** in the variant **ACP Certified** allows organizations to publicly demonstrate that they operate an **Active Cyber Program (ACP)**.
 
-The label communicates that the organization has successfully completed an ACP assessment and holds a valid **ACP Certification**.
+This variant communicates that the organization has successfully completed an ACP assessment and holds a valid **ACP Certification**. The variant **ACP Partner** identifies ACP partners and does not indicate a certification (see Label Variants).
 
 ---
 

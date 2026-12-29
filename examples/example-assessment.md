@@ -15,9 +15,9 @@ Industry: Software Services
 Employees: 85  
 Headquarters: Munich, Germany  
 
-Assessment Date: 14 December 2026  
+Assessment Date: 11 January 2027  
 Assessment Scope: Corporate IT infrastructure and operational processes  
-Framework Version: ACP 2.7.3  
+Framework Version: ACP 2.7.4  
 
 ---
 

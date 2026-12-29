@@ -66,7 +66,7 @@ Controls marked **[KO]** are knock-out controls. A score of 0 in a knock-out con
 4.3 Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts **[KO]**  
 4.4 Privileged accounts are restricted and monitored **[KO]**  
 4.5 Access rights are reviewed periodically  
-4.6 User accounts are removed when employees leave  
+4.6 User accounts are disabled when employees leave  
 
 ---
 
@@ -89,7 +89,7 @@ Controls marked **[KO]** are knock-out controls. A score of 0 in a knock-out con
 6.3 Disk encryption is enabled on endpoints  
 6.4 Endpoint updates are automatically deployed  
 6.5 Mobile devices are managed securely  
-6.6 Lost or stolen devices can be remotely controlled or wiped  
+6.6 Lost or stolen devices can be remotely locked or wiped  
 
 ---
 

@@ -6,6 +6,28 @@ The purpose of this changelog is to provide transparency regarding updates to th
 
 ---
 
+## [2.7.4] - 2026-12-29
+
+Clarification of the titles of controls 4.6 and 6.6: they now state what the scoring guidance already requires. This version also records the changes published on 27 and 28 December 2026 without a version number. Guiding questions and scoring guidance, knock-out controls, scoring rules and certification requirements are unchanged. Assessments lead to the same scores as under version 2.7.3.
+
+### Added
+- Partner page (English and German): a second ACP partner is listed
+
+### Changed
+- Control 4.6, title in all documents: "User accounts are disabled when employees leave" (previously "User accounts are removed when employees leave"). The scoring guidance requires that accounts are disabled no later than the last working day.
+- Control 6.6, title in all documents: "Lost or stolen devices can be remotely locked or wiped" (previously "Lost or stolen devices can be remotely controlled or wiped"). The guiding questions and the scoring guidance refer to locking and wiping.
+- Partners are named only on the partner page: the README, FAQ, assessment process and governance no longer name individual partners (English and German)
+- Author page (English and German): the ISO 27001 certification is listed as "Certified ISO 27001 Lead Implementer and Lead Auditor"
+- README (English and German): for management, ACP shows what has been implemented with the cybersecurity budget and where the next investment is most needed; for IT service providers, ACP is described as "one common framework" instead of "one common standard"
+- Trust label: the introduction refers to the variant ACP Certified; the variant ACP Partner does not indicate a certification
+- Control mapping: the note on the draft of the NIST SI RMF 2.0 states the comment deadline as a date ("NIST requested comments by 8 February 2027")
+- Version references and registry refer to framework version 2.7.4; questionnaire PDFs regenerated
+
+### Fixed
+- Example assessment, example certification and registry example: the dates follow the release of the framework version they refer to (assessment on 11 January 2027, certification on 18 January 2027)
+
+---
+
 ## [2.7.3] - 2026-12-26
 
 Methodological basis of the assessment process. This version also records the changes published between 19 and 25 December 2026 without a version number. Controls, guiding questions and scoring guidance of the authoritative English version, knock-out controls, scoring rules and certification requirements are unchanged. Assessments lead to the same scores as under version 2.7.2.

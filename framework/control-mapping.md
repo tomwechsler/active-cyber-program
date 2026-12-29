@@ -29,7 +29,7 @@ The mapping helps organizations to:
 * DORA is not shown in the domain tables because its articles are broader than individual controls. The [DORA overview](#dora-overview) lists the ACP controls for each DORA article.
 * Control IDs refer to the ACP assessment checklist (`assessment/assessment-checklist.md`). Titles of the referenced requirements are listed in the reference index at the end of this document.
 * Amendment 1:2024 to ISO/IEC 27001:2022 adds climate change as a topic to clauses 4.1 and 4.2. The clause and control numbers used in this mapping remain unchanged.
-* On 9 December 2026, NIST published the initial public draft of the first revision of the AI RMF, renamed Super Intelligence Risk Management Framework (SI RMF) 2.0 ([NIST page](https://www.nist.gov/itl/ai-risk-management-framework)). Comments are open until 8 February 2027. Until the final version is published, ACP refers to AI RMF 1.0 and will then review the mapping of Domain 11.
+* On 9 December 2026, NIST published the initial public draft of the first revision of the AI RMF, renamed Super Intelligence Risk Management Framework (SI RMF) 2.0 ([NIST page](https://www.nist.gov/itl/ai-risk-management-framework)). NIST requested comments by 8 February 2027. Until the final version is published, ACP refers to AI RMF 1.0 and will then review the mapping of Domain 11.
 
 ## Notation
 
@@ -102,7 +102,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 4.3 | Multi-factor authentication is enforced for all logins reachable from the internet and for administrative accounts **[KO]** | Art. 21(2)(j) | A.5.17, A.8.5 | PR.AA-03 |
 | 4.4 | Privileged accounts are restricted and monitored **[KO]** | Art. 21(2)(i) | A.5.17, A.8.2, A.8.18 | PR.AA-05, DE.CM-03 |
 | 4.5 | Access rights are reviewed periodically | Art. 21(2)(i) | A.5.18 | PR.AA-05 |
-| 4.6 | User accounts are removed when employees leave | Art. 21(2)(i) | A.5.11, A.5.18, A.6.5 | PR.AA-01, PR.AA-05 |
+| 4.6 | User accounts are disabled when employees leave | Art. 21(2)(i) | A.5.11, A.5.18, A.6.5 | PR.AA-01, PR.AA-05 |
 
 ---
 
@@ -129,7 +129,7 @@ For third-party AI services, see also NIST AI RMF GOVERN 6 and MANAGE 3.
 | 6.3 | Disk encryption is enabled on endpoints | Art. 21(2)(h) | A.8.1, A.8.24 | PR.DS-01 |
 | 6.4 | Endpoint updates are automatically deployed | Art. 21(2)(e), Art. 21(2)(g) | A.8.8 | PR.PS-02 |
 | 6.5 | Mobile devices are managed securely | Art. 21(2)(g) | A.6.7, A.8.1 | PR.PS-01 |
-| 6.6 | Lost or stolen devices can be remotely controlled or wiped | Art. 21(2)(g) | A.7.9, A.7.14, A.8.1, A.8.10 | PR.DS-01, PR.PS-03 |
+| 6.6 | Lost or stolen devices can be remotely locked or wiped | Art. 21(2)(g) | A.7.9, A.7.14, A.8.1, A.8.10 | PR.DS-01, PR.PS-03 |
 
 ---
 

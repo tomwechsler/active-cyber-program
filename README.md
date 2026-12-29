@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/framework-ACP%202.7.3-blue" alt="Framework version ACP 2.7.3">
+  <img src="https://img.shields.io/badge/framework-ACP%202.7.4-blue" alt="Framework version ACP 2.7.4">
   <img src="https://img.shields.io/badge/license-CC%20BY--ND%204.0-lightgrey" alt="License CC BY-ND 4.0">
   <img src="https://img.shields.io/badge/region-DACH-lightgrey" alt="Region DACH">
   <img src="https://img.shields.io/badge/maintainer-Wechsler%20Information%20Solution-darkblue" alt="Maintainer Wechsler Information Solution">
@@ -46,7 +46,7 @@ More in the [3-minute quick start](./docs/quick-start.md) ([German](./docs/quick
 **Management and CEOs**
 
 * See without an IT background what has been implemented, where gaps remain and whether the most important safeguards, such as multi-factor authentication, patching and backups, are in place.
-* See what the cybersecurity budget has achieved and where the next investment will have the greatest effect.
+* See what has been implemented with the cybersecurity budget and where the next investment is most needed.
 
 **IT managers**
 
@@ -56,7 +56,7 @@ More in the [3-minute quick start](./docs/quick-start.md) ([German](./docs/quick
 **IT service providers**
 
 * Show customers control by control that the agreed security measures are implemented and working, with evidence such as MFA settings, patch reports or restore tests.
-* Use one common standard instead of individual checklists, mapped to ISO/IEC 27001, NIS2 and NIST CSF 2.0.
+* Use one common framework instead of individual checklists, mapped to ISO/IEC 27001, NIS2 and NIST CSF 2.0.
 
 ACP shows the implementation status of cybersecurity. It does not check every individual configuration setting, does not measure costs or cost-efficiency and does not guarantee the absence of security incidents.
 
@@ -148,7 +148,7 @@ active-cyber-program/
 
 ## Version, Feedback and Contact
 
-Current version: **ACP Framework Version 2.7.3**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
+Current version: **ACP Framework Version 2.7.4**. Changes are documented in [CHANGELOG.md](./CHANGELOG.md). The framework evolves based on new threats, assessment experience and feedback from practice.
 
 Questions, suggestions and experience from practice are welcome: [training@videotrainer.ch](mailto:training@videotrainer.ch)
 
